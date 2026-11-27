@@ -511,6 +511,26 @@
       `;
       const container = document.getElementById("zen-sdf-container");
       initThreeSdfViewer(container, entry, null, { fullWindow: true });
+    } else if (entry.kind === "audio") {
+      els.zenMediaStage.innerHTML = `
+        <div style="display:flex; flex-direction:column; align-items:center; gap:1.2rem; color:var(--copy); width:min(90vw, 960px);">
+          <img src="${escapeHtml(resolveAssetUrl(entry.poster || entry.thumb))}" alt="Waveform of ${escapeHtml(entry.title)}" style="width:100%; max-height:50vh; object-fit:contain;" />
+          <audio src="${escapeHtml(mediaUrl)}" controls autoplay crossorigin="anonymous" style="width:100%; max-width:640px;"></audio>
+          <h2 style="font-size:1.25rem; margin:0; text-align:center;">${escapeHtml(entry.title)}</h2>
+        </div>
+      `;
+    } else if (entry.kind === "patch") {
+      const openUrl = entry.open_url || cardinalOpenUrl(resolveAbsoluteUrl(entry.media));
+      els.zenMediaStage.innerHTML = `
+        <div style="display:flex; flex-direction:column; align-items:center; gap:1.2rem; color:var(--copy); width:min(90vw, 1100px);">
+          <img src="${escapeHtml(resolveAssetUrl(entry.poster || entry.thumb))}" alt="Diagram of ${escapeHtml(entry.title)}" style="width:100%; max-height:60vh; object-fit:contain;" />
+          <h2 style="font-size:1.25rem; margin:0; text-align:center;">${escapeHtml(entry.title)}</h2>
+          <div style="display:flex; gap:0.6rem;">
+            <a class="btn-small btn-small--primary" href="${escapeHtml(openUrl)}" target="_blank" rel="noopener">▶ Open in Cardinal</a>
+            <a class="btn-small" href="${escapeHtml(mediaUrl)}" download>↓ Download .vcv</a>
+          </div>
+        </div>
+      `;
     } else {
       els.zenMediaStage.innerHTML = `
         <div style="display:flex; flex-direction:column; align-items:center; gap:1rem; color:var(--copy);">
