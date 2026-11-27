@@ -1,5 +1,313 @@
 [
   {
+    "id": "achmed-1926-acrobats",
+    "type": "item",
+    "title": "Die Abenteuer des Prinzen Achmed (The Adventures of Prince Achmed) (1926) · Acrobats at the Caliph's birthday",
+    "kind": "video",
+    "status": "published",
+    "summary": "Silhouette acrobats stack into a human tower before the palace. Public domain in the US only.",
+    "tags": [
+      "person",
+      "group",
+      "fullbody",
+      "silhouette",
+      "side",
+      "movement",
+      "jump",
+      "tinted",
+      "color",
+      "early-film",
+      "animation",
+      "archival",
+      "silent",
+      "short",
+      "landscape-format",
+      "static-camera"
+    ],
+    "keywords": [
+      "Die Abenteuer des Prinzen Achmed",
+      "1926",
+      "excerpt",
+      "US public domain only"
+    ],
+    "collections": [
+      "earlyfilm"
+    ],
+    "demos": [
+      "segmentation",
+      "motion-trails",
+      "optical-flow"
+    ],
+    "date": "1926",
+    "creators": [
+      "Lotte Reiniger"
+    ],
+    "creator_roles": [
+      {
+        "name": "Lotte Reiniger",
+        "role": "director"
+      }
+    ],
+    "rights": {
+      "status": "public-domain",
+      "license": "PD-US-expired",
+      "license_url": "https://en.wikipedia.org/wiki/Template:PD-US-expired"
+    },
+    "credit": "Lotte Reiniger, 1926. Die Abenteuer des Prinzen Achmed (The Adventures of Prince Achmed). Excerpt 313–335 s. BFI National Archive (tinted print) / English Wikipedia. Public domain in the United States.",
+    "source_url": "https://en.wikipedia.org/wiki/File:The_Adventures_of_Prince_Achmed_(1926).webm",
+    "archive": "BFI National Archive (tinted print) / English Wikipedia",
+    "thumb": "items/achmed-1926-acrobats/thumb.webp",
+    "poster": "items/achmed-1926-acrobats/poster.webp",
+    "media": "items/achmed-1926-acrobats/media.webm",
+    "video_media": "items/achmed-1926-acrobats/media.webm",
+    "proxy": "items/achmed-1926-acrobats/proxy.webm",
+    "original": "items/achmed-1926-acrobats/original.webm",
+    "width": 630,
+    "height": 480,
+    "aspect_ratio": "4:3",
+    "duration": 22.0,
+    "fps": 24.0,
+    "frames": null,
+    "triangles": null,
+    "splats": null,
+    "formula": null,
+    "math_type": null,
+    "bvh": null,
+    "bytes": 1303769,
+    "url": "https://languel.github.io/mediatheque/items/achmed-1926-acrobats/media.webm",
+    "added": "2026-11-27"
+  },
+  {
+    "id": "achmed-1926-bird-maidens",
+    "type": "item",
+    "title": "Die Abenteuer des Prinzen Achmed (The Adventures of Prince Achmed) (1926) · The bird-maidens land at the lake",
+    "kind": "video",
+    "status": "published",
+    "summary": "Bird-maidens fly down to the lake of Wak-Wak and turn into women. Public domain in the US only.",
+    "tags": [
+      "person",
+      "group",
+      "animal",
+      "silhouette",
+      "movement",
+      "tinted",
+      "color",
+      "early-film",
+      "animation",
+      "archival",
+      "silent",
+      "short",
+      "landscape-format",
+      "cuts"
+    ],
+    "keywords": [
+      "Die Abenteuer des Prinzen Achmed",
+      "1926",
+      "excerpt",
+      "US public domain only"
+    ],
+    "collections": [
+      "earlyfilm"
+    ],
+    "demos": [
+      "segmentation",
+      "motion-trails",
+      "optical-flow"
+    ],
+    "date": "1926",
+    "creators": [
+      "Lotte Reiniger"
+    ],
+    "creator_roles": [
+      {
+        "name": "Lotte Reiniger",
+        "role": "director"
+      }
+    ],
+    "rights": {
+      "status": "public-domain",
+      "license": "PD-US-expired",
+      "license_url": "https://en.wikipedia.org/wiki/Template:PD-US-expired"
+    },
+    "credit": "Lotte Reiniger, 1926. Die Abenteuer des Prinzen Achmed (The Adventures of Prince Achmed). Excerpt 953–975 s. BFI National Archive (tinted print) / English Wikipedia. Public domain in the United States.",
+    "source_url": "https://en.wikipedia.org/wiki/File:The_Adventures_of_Prince_Achmed_(1926).webm",
+    "archive": "BFI National Archive (tinted print) / English Wikipedia",
+    "thumb": "items/achmed-1926-bird-maidens/thumb.webp",
+    "poster": "items/achmed-1926-bird-maidens/poster.webp",
+    "media": "items/achmed-1926-bird-maidens/media.webm",
+    "video_media": "items/achmed-1926-bird-maidens/media.webm",
+    "proxy": "items/achmed-1926-bird-maidens/proxy.webm",
+    "original": "items/achmed-1926-bird-maidens/original.webm",
+    "width": 630,
+    "height": 480,
+    "aspect_ratio": "4:3",
+    "duration": 22.0,
+    "fps": 24.0,
+    "frames": null,
+    "triangles": null,
+    "splats": null,
+    "formula": null,
+    "math_type": null,
+    "bvh": null,
+    "bytes": 2561294,
+    "url": "https://languel.github.io/mediatheque/items/achmed-1926-bird-maidens/media.webm",
+    "added": "2026-11-27"
+  },
+  {
+    "id": "achmed-1926-flying-horse",
+    "type": "item",
+    "title": "Die Abenteuer des Prinzen Achmed (The Adventures of Prince Achmed) (1926) · Achmed on the flying horse",
+    "kind": "video",
+    "status": "published",
+    "summary": "Prince Achmed rides the magic horse through a starry sky. Public domain in the US only.",
+    "tags": [
+      "person",
+      "animal",
+      "silhouette",
+      "movement",
+      "tinted",
+      "color",
+      "early-film",
+      "animation",
+      "archival",
+      "silent",
+      "short",
+      "landscape-format",
+      "cuts",
+      "fast"
+    ],
+    "keywords": [
+      "Die Abenteuer des Prinzen Achmed",
+      "1926",
+      "excerpt",
+      "US public domain only"
+    ],
+    "collections": [
+      "earlyfilm"
+    ],
+    "demos": [
+      "segmentation",
+      "tracking",
+      "optical-flow"
+    ],
+    "date": "1926",
+    "creators": [
+      "Lotte Reiniger"
+    ],
+    "creator_roles": [
+      {
+        "name": "Lotte Reiniger",
+        "role": "director"
+      }
+    ],
+    "rights": {
+      "status": "public-domain",
+      "license": "PD-US-expired",
+      "license_url": "https://en.wikipedia.org/wiki/Template:PD-US-expired"
+    },
+    "credit": "Lotte Reiniger, 1926. Die Abenteuer des Prinzen Achmed (The Adventures of Prince Achmed). Excerpt 676–698 s. BFI National Archive (tinted print) / English Wikipedia. Public domain in the United States.",
+    "source_url": "https://en.wikipedia.org/wiki/File:The_Adventures_of_Prince_Achmed_(1926).webm",
+    "archive": "BFI National Archive (tinted print) / English Wikipedia",
+    "thumb": "items/achmed-1926-flying-horse/thumb.webp",
+    "poster": "items/achmed-1926-flying-horse/poster.webp",
+    "media": "items/achmed-1926-flying-horse/media.webm",
+    "video_media": "items/achmed-1926-flying-horse/media.webm",
+    "proxy": "items/achmed-1926-flying-horse/proxy.webm",
+    "original": "items/achmed-1926-flying-horse/original.webm",
+    "width": 630,
+    "height": 480,
+    "aspect_ratio": "4:3",
+    "duration": 22.0,
+    "fps": 24.0,
+    "frames": null,
+    "triangles": null,
+    "splats": null,
+    "formula": null,
+    "math_type": null,
+    "bvh": null,
+    "bytes": 1498085,
+    "url": "https://languel.github.io/mediatheque/items/achmed-1926-flying-horse/media.webm",
+    "added": "2026-11-27"
+  },
+  {
+    "id": "achmed-1926-spirits-dance",
+    "type": "item",
+    "title": "Die Abenteuer des Prinzen Achmed (The Adventures of Prince Achmed) (1926) · The spirits dance in Pari Banu's palace",
+    "kind": "video",
+    "status": "published",
+    "summary": "Under a great chandelier, the spirit-women of Wak-Wak dance around Achmed. Public domain in the US only.",
+    "tags": [
+      "person",
+      "group",
+      "fullbody",
+      "silhouette",
+      "dance",
+      "movement",
+      "tinted",
+      "color",
+      "early-film",
+      "animation",
+      "archival",
+      "silent",
+      "short",
+      "landscape-format",
+      "static-camera",
+      "slow"
+    ],
+    "keywords": [
+      "Die Abenteuer des Prinzen Achmed",
+      "1926",
+      "excerpt",
+      "US public domain only"
+    ],
+    "collections": [
+      "earlyfilm"
+    ],
+    "demos": [
+      "segmentation",
+      "motion-trails",
+      "optical-flow"
+    ],
+    "date": "1926",
+    "creators": [
+      "Lotte Reiniger"
+    ],
+    "creator_roles": [
+      {
+        "name": "Lotte Reiniger",
+        "role": "director"
+      }
+    ],
+    "rights": {
+      "status": "public-domain",
+      "license": "PD-US-expired",
+      "license_url": "https://en.wikipedia.org/wiki/Template:PD-US-expired"
+    },
+    "credit": "Lotte Reiniger, 1926. Die Abenteuer des Prinzen Achmed (The Adventures of Prince Achmed). Excerpt 812–832 s. BFI National Archive (tinted print) / English Wikipedia. Public domain in the United States.",
+    "source_url": "https://en.wikipedia.org/wiki/File:The_Adventures_of_Prince_Achmed_(1926).webm",
+    "archive": "BFI National Archive (tinted print) / English Wikipedia",
+    "thumb": "items/achmed-1926-spirits-dance/thumb.webp",
+    "poster": "items/achmed-1926-spirits-dance/poster.webp",
+    "media": "items/achmed-1926-spirits-dance/media.webm",
+    "video_media": "items/achmed-1926-spirits-dance/media.webm",
+    "proxy": "items/achmed-1926-spirits-dance/proxy.webm",
+    "original": "items/achmed-1926-spirits-dance/original.webm",
+    "width": 630,
+    "height": 480,
+    "aspect_ratio": "4:3",
+    "duration": 20.0,
+    "fps": 24.0,
+    "frames": null,
+    "triangles": null,
+    "splats": null,
+    "formula": null,
+    "math_type": null,
+    "bvh": null,
+    "bytes": 1556067,
+    "url": "https://languel.github.io/mediatheque/items/achmed-1926-spirits-dance/media.webm",
+    "added": "2026-11-27"
+  },
+  {
     "id": "andre-breton",
     "type": "item",
     "title": "André Breton in Tinted Spectacles (Photomaton, c. 1929)",
@@ -478,6 +786,85 @@
     "bytes": 511872,
     "url": "https://languel.github.io/mediatheque/items/baldus-pont-du-gard-1861/media.webp",
     "added": "2026-11-01"
+  },
+  {
+    "id": "caligari-1920-cesare-awakens",
+    "type": "item",
+    "title": "Das Cabinet des Dr. Caligari (The Cabinet of Dr. Caligari) (1920) · Cesare awakens",
+    "kind": "video",
+    "status": "published",
+    "summary": "Conrad Veidt as the somnambulist Cesare, in close-up, slowly opens his eyes.",
+    "tags": [
+      "person",
+      "single",
+      "face",
+      "closeup",
+      "front",
+      "slow",
+      "tinted",
+      "silent",
+      "early-film",
+      "archival",
+      "short",
+      "landscape-format",
+      "color",
+      "static-camera"
+    ],
+    "keywords": [
+      "Das Cabinet des Dr. Caligari",
+      "1920",
+      "excerpt"
+    ],
+    "collections": [
+      "earlyfilm"
+    ],
+    "demos": [
+      "face-mesh",
+      "face-expression"
+    ],
+    "date": "1920",
+    "creators": [
+      "Robert Wiene",
+      "Conrad Veidt"
+    ],
+    "creator_roles": [
+      {
+        "name": "Robert Wiene",
+        "role": "director"
+      },
+      {
+        "name": "Conrad Veidt",
+        "role": "performer"
+      }
+    ],
+    "rights": {
+      "status": "public-domain",
+      "license": "PD-old-70-expired",
+      "license_url": "https://commons.wikimedia.org/wiki/Template:PD-old-70-expired"
+    },
+    "credit": "Robert Wiene, 1920. Das Cabinet des Dr. Caligari (The Cabinet of Dr. Caligari). Excerpt 1112–1136 s. Friedrich Wilhelm Murnau Foundation (2014 4K restoration) / Wikimedia Commons. Public domain.",
+    "source_url": "https://commons.wikimedia.org/wiki/File:The_Cabinet_of_Dr._Caligari_(1920).webm",
+    "archive": "Friedrich Wilhelm Murnau Foundation (2014 4K restoration) / Wikimedia Commons",
+    "thumb": "items/caligari-1920-cesare-awakens/thumb.webp",
+    "poster": "items/caligari-1920-cesare-awakens/poster.webp",
+    "media": "items/caligari-1920-cesare-awakens/media.webm",
+    "video_media": "items/caligari-1920-cesare-awakens/media.webm",
+    "proxy": "items/caligari-1920-cesare-awakens/proxy.webm",
+    "original": "items/caligari-1920-cesare-awakens/original.webm",
+    "width": 640,
+    "height": 480,
+    "aspect_ratio": "4:3",
+    "duration": 24.024,
+    "fps": 23.98,
+    "frames": null,
+    "triangles": null,
+    "splats": null,
+    "formula": null,
+    "math_type": null,
+    "bvh": null,
+    "bytes": 668252,
+    "url": "https://languel.github.io/mediatheque/items/caligari-1920-cesare-awakens/media.webm",
+    "added": "2026-11-27"
   },
   {
     "id": "cmu-ballet-arabesque-05-03",
@@ -6199,6 +6586,328 @@
     "added": "2026-10-24"
   },
   {
+    "id": "metropolis-1927-machine-becomes-maria",
+    "type": "item",
+    "title": "Metropolis (1927) · The machine becomes Maria",
+    "kind": "video",
+    "status": "published",
+    "summary": "Rotwang's robot takes on Maria's face: rings of light, then Brigitte Helm's face, eyes closed, then open. Public domain in the US only.",
+    "tags": [
+      "person",
+      "single",
+      "face",
+      "closeup",
+      "front",
+      "bw",
+      "silent",
+      "early-film",
+      "archival",
+      "short",
+      "landscape-format",
+      "cuts",
+      "movement"
+    ],
+    "keywords": [
+      "Metropolis",
+      "1927",
+      "excerpt",
+      "US public domain only"
+    ],
+    "collections": [
+      "earlyfilm"
+    ],
+    "demos": [
+      "face-mesh",
+      "face-expression",
+      "optical-flow"
+    ],
+    "date": "1927",
+    "creators": [
+      "Fritz Lang",
+      "Brigitte Helm"
+    ],
+    "creator_roles": [
+      {
+        "name": "Fritz Lang",
+        "role": "director"
+      },
+      {
+        "name": "Brigitte Helm",
+        "role": "performer"
+      }
+    ],
+    "rights": {
+      "status": "public-domain",
+      "license": "PD-US-expired",
+      "license_url": "https://en.wikipedia.org/wiki/Template:PD-US-expired"
+    },
+    "credit": "Fritz Lang, 1927. Metropolis. Excerpt 4964–4987 s. Friedrich Wilhelm Murnau Foundation (2010 restoration) / English Wikipedia. Public domain in the United States.",
+    "source_url": "https://en.wikipedia.org/wiki/File:Metropolis_(1927).webm",
+    "archive": "Friedrich Wilhelm Murnau Foundation (2010 restoration) / English Wikipedia",
+    "thumb": "items/metropolis-1927-machine-becomes-maria/thumb.webp",
+    "poster": "items/metropolis-1927-machine-becomes-maria/poster.webp",
+    "media": "items/metropolis-1927-machine-becomes-maria/media.webm",
+    "video_media": "items/metropolis-1927-machine-becomes-maria/media.webm",
+    "proxy": "items/metropolis-1927-machine-becomes-maria/proxy.webm",
+    "original": "items/metropolis-1927-machine-becomes-maria/original.webm",
+    "width": 640,
+    "height": 480,
+    "aspect_ratio": "4:3",
+    "duration": 23.0,
+    "fps": 24.0,
+    "frames": null,
+    "triangles": null,
+    "splats": null,
+    "formula": null,
+    "math_type": null,
+    "bvh": null,
+    "bytes": 987641,
+    "url": "https://languel.github.io/mediatheque/items/metropolis-1927-machine-becomes-maria/media.webm",
+    "added": "2026-11-27"
+  },
+  {
+    "id": "metropolis-1927-maria-dance",
+    "type": "item",
+    "title": "Metropolis (1927) · The false Maria's dance",
+    "kind": "video",
+    "status": "published",
+    "summary": "Brigitte Helm's dance before the men of the club, cut with their staring faces. Public domain in the US only.",
+    "tags": [
+      "person",
+      "single",
+      "fullbody",
+      "dance",
+      "movement",
+      "fast",
+      "cuts",
+      "bw",
+      "silent",
+      "early-film",
+      "archival",
+      "short",
+      "landscape-format"
+    ],
+    "keywords": [
+      "Metropolis",
+      "1927",
+      "excerpt",
+      "US public domain only"
+    ],
+    "collections": [
+      "earlyfilm"
+    ],
+    "demos": [
+      "pose",
+      "segmentation",
+      "motion-trails",
+      "face-mesh"
+    ],
+    "date": "1927",
+    "creators": [
+      "Fritz Lang",
+      "Brigitte Helm"
+    ],
+    "creator_roles": [
+      {
+        "name": "Fritz Lang",
+        "role": "director"
+      },
+      {
+        "name": "Brigitte Helm",
+        "role": "performer"
+      }
+    ],
+    "rights": {
+      "status": "public-domain",
+      "license": "PD-US-expired",
+      "license_url": "https://en.wikipedia.org/wiki/Template:PD-US-expired"
+    },
+    "credit": "Fritz Lang, 1927. Metropolis. Excerpt 5370–5394 s. Friedrich Wilhelm Murnau Foundation (2010 restoration) / English Wikipedia. Public domain in the United States.",
+    "source_url": "https://en.wikipedia.org/wiki/File:Metropolis_(1927).webm",
+    "archive": "Friedrich Wilhelm Murnau Foundation (2010 restoration) / English Wikipedia",
+    "thumb": "items/metropolis-1927-maria-dance/thumb.webp",
+    "poster": "items/metropolis-1927-maria-dance/poster.webp",
+    "media": "items/metropolis-1927-maria-dance/media.webm",
+    "video_media": "items/metropolis-1927-maria-dance/media.webm",
+    "proxy": "items/metropolis-1927-maria-dance/proxy.webm",
+    "original": "items/metropolis-1927-maria-dance/original.webm",
+    "width": 640,
+    "height": 480,
+    "aspect_ratio": "4:3",
+    "duration": 24.0,
+    "fps": 24.0,
+    "frames": null,
+    "triangles": null,
+    "splats": null,
+    "formula": null,
+    "math_type": null,
+    "bvh": null,
+    "bytes": 1752266,
+    "url": "https://languel.github.io/mediatheque/items/metropolis-1927-maria-dance/media.webm",
+    "added": "2026-11-27"
+  },
+  {
+    "id": "metropolis-1927-maria-rises",
+    "type": "item",
+    "title": "Metropolis (1927) · Maria rises and opens her veil",
+    "kind": "video",
+    "status": "published",
+    "summary": "The false Maria rises from a glass vessel on stage and spreads her veil. Public domain in the US only.",
+    "tags": [
+      "person",
+      "single",
+      "fullbody",
+      "front",
+      "dance",
+      "movement",
+      "slow",
+      "bw",
+      "silent",
+      "early-film",
+      "archival",
+      "short",
+      "landscape-format",
+      "cuts"
+    ],
+    "keywords": [
+      "Metropolis",
+      "1927",
+      "excerpt",
+      "US public domain only"
+    ],
+    "collections": [
+      "earlyfilm"
+    ],
+    "demos": [
+      "pose",
+      "segmentation"
+    ],
+    "date": "1927",
+    "creators": [
+      "Fritz Lang",
+      "Brigitte Helm"
+    ],
+    "creator_roles": [
+      {
+        "name": "Fritz Lang",
+        "role": "director"
+      },
+      {
+        "name": "Brigitte Helm",
+        "role": "performer"
+      }
+    ],
+    "rights": {
+      "status": "public-domain",
+      "license": "PD-US-expired",
+      "license_url": "https://en.wikipedia.org/wiki/Template:PD-US-expired"
+    },
+    "credit": "Fritz Lang, 1927. Metropolis. Excerpt 5291–5306 s. Friedrich Wilhelm Murnau Foundation (2010 restoration) / English Wikipedia. Public domain in the United States.",
+    "source_url": "https://en.wikipedia.org/wiki/File:Metropolis_(1927).webm",
+    "archive": "Friedrich Wilhelm Murnau Foundation (2010 restoration) / English Wikipedia",
+    "thumb": "items/metropolis-1927-maria-rises/thumb.webp",
+    "poster": "items/metropolis-1927-maria-rises/poster.webp",
+    "media": "items/metropolis-1927-maria-rises/media.webm",
+    "video_media": "items/metropolis-1927-maria-rises/media.webm",
+    "proxy": "items/metropolis-1927-maria-rises/proxy.webm",
+    "original": "items/metropolis-1927-maria-rises/original.webm",
+    "width": 640,
+    "height": 480,
+    "aspect_ratio": "4:3",
+    "duration": 15.0,
+    "fps": 24.0,
+    "frames": null,
+    "triangles": null,
+    "splats": null,
+    "formula": null,
+    "math_type": null,
+    "bvh": null,
+    "bytes": 703806,
+    "url": "https://languel.github.io/mediatheque/items/metropolis-1927-maria-rises/media.webm",
+    "added": "2026-11-27"
+  },
+  {
+    "id": "metropolis-1927-maria-wink",
+    "type": "item",
+    "title": "Metropolis (1927) · Maria's wink",
+    "kind": "video",
+    "status": "published",
+    "summary": "The false Maria, in close-up, winks. Public domain in the US only.",
+    "tags": [
+      "person",
+      "single",
+      "face",
+      "closeup",
+      "front",
+      "bw",
+      "silent",
+      "early-film",
+      "archival",
+      "short",
+      "landscape-format",
+      "cuts",
+      "movement",
+      "slow",
+      "static-camera"
+    ],
+    "keywords": [
+      "Metropolis",
+      "1927",
+      "excerpt",
+      "US public domain only"
+    ],
+    "collections": [
+      "earlyfilm"
+    ],
+    "demos": [
+      "face-mesh",
+      "face-expression"
+    ],
+    "date": "1927",
+    "creators": [
+      "Fritz Lang",
+      "Brigitte Helm"
+    ],
+    "creator_roles": [
+      {
+        "name": "Fritz Lang",
+        "role": "director"
+      },
+      {
+        "name": "Brigitte Helm",
+        "role": "performer"
+      }
+    ],
+    "rights": {
+      "status": "public-domain",
+      "license": "PD-US-expired",
+      "license_url": "https://en.wikipedia.org/wiki/Template:PD-US-expired"
+    },
+    "credit": "Fritz Lang, 1927. Metropolis. Excerpt 5123.5–5131.5 s. Friedrich Wilhelm Murnau Foundation (2010 restoration) / English Wikipedia. Public domain in the United States.",
+    "source_url": "https://en.wikipedia.org/wiki/File:Metropolis_(1927).webm",
+    "archive": "Friedrich Wilhelm Murnau Foundation (2010 restoration) / English Wikipedia",
+    "thumb": "items/metropolis-1927-maria-wink/thumb.webp",
+    "poster": "items/metropolis-1927-maria-wink/poster.webp",
+    "media": "items/metropolis-1927-maria-wink/media.webm",
+    "video_media": "items/metropolis-1927-maria-wink/media.webm",
+    "proxy": "items/metropolis-1927-maria-wink/proxy.webm",
+    "original": "items/metropolis-1927-maria-wink/original.webm",
+    "width": 640,
+    "height": 480,
+    "aspect_ratio": "4:3",
+    "duration": 8.0,
+    "fps": 24.0,
+    "frames": null,
+    "triangles": null,
+    "splats": null,
+    "formula": null,
+    "math_type": null,
+    "bvh": null,
+    "bytes": 194552,
+    "url": "https://languel.github.io/mediatheque/items/metropolis-1927-maria-wink/media.webm",
+    "added": "2026-11-27"
+  },
+  {
     "id": "mh-4-gallery",
     "type": "item",
     "title": "Memorial Hall 4th Floor Gallery (3D Scan GLB)",
@@ -6741,6 +7450,326 @@
     "added": "2026-10-18",
     "plate": "189",
     "sequence": "Animal Locomotion (1887)"
+  },
+  {
+    "id": "nosferatu-1922-knock-grins",
+    "type": "item",
+    "title": "Nosferatu, eine Symphonie des Grauens (1922) · Knock grins",
+    "kind": "video",
+    "status": "published",
+    "summary": "The estate agent Knock leans in and leers, with a glimpse of Hutter at the door.",
+    "tags": [
+      "person",
+      "single",
+      "face",
+      "closeup",
+      "front",
+      "tinted",
+      "silent",
+      "early-film",
+      "archival",
+      "short",
+      "cuts",
+      "landscape-format",
+      "color",
+      "movement",
+      "slow"
+    ],
+    "keywords": [
+      "Nosferatu, eine Symphonie des Grauens",
+      "1922",
+      "excerpt"
+    ],
+    "collections": [
+      "earlyfilm"
+    ],
+    "demos": [
+      "face-mesh",
+      "face-expression"
+    ],
+    "date": "1922",
+    "creators": [
+      "F. W. Murnau",
+      "Max Schreck"
+    ],
+    "creator_roles": [
+      {
+        "name": "F. W. Murnau",
+        "role": "director"
+      },
+      {
+        "name": "Max Schreck",
+        "role": "performer"
+      }
+    ],
+    "rights": {
+      "status": "public-domain",
+      "license": "PD-old-70-expired",
+      "license_url": "https://commons.wikimedia.org/wiki/Template:PD-old-70-expired"
+    },
+    "credit": "F. W. Murnau, 1922. Nosferatu, eine Symphonie des Grauens. Excerpt 420–437 s. Friedrich Wilhelm Murnau Foundation (2006 restoration) / Wikimedia Commons. Public domain.",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Nosferatu_(1922).webm",
+    "archive": "Friedrich Wilhelm Murnau Foundation (2006 restoration) / Wikimedia Commons",
+    "thumb": "items/nosferatu-1922-knock-grins/thumb.webp",
+    "poster": "items/nosferatu-1922-knock-grins/poster.webp",
+    "media": "items/nosferatu-1922-knock-grins/media.webm",
+    "video_media": "items/nosferatu-1922-knock-grins/media.webm",
+    "proxy": "items/nosferatu-1922-knock-grins/proxy.webm",
+    "original": "items/nosferatu-1922-knock-grins/original.webm",
+    "width": 640,
+    "height": 480,
+    "aspect_ratio": "4:3",
+    "duration": 17.017,
+    "fps": 17.98,
+    "frames": null,
+    "triangles": null,
+    "splats": null,
+    "formula": null,
+    "math_type": null,
+    "bvh": null,
+    "bytes": 1038640,
+    "url": "https://languel.github.io/mediatheque/items/nosferatu-1922-knock-grins/media.webm",
+    "added": "2026-11-27"
+  },
+  {
+    "id": "nosferatu-1922-orlok-at-dawn",
+    "type": "item",
+    "title": "Nosferatu, eine Symphonie des Grauens (1922) · Orlok at dawn",
+    "kind": "video",
+    "status": "published",
+    "summary": "The rooster crows; Orlok lifts his face from Ellen's bed.",
+    "tags": [
+      "person",
+      "single",
+      "face",
+      "upper-body",
+      "front",
+      "tinted",
+      "silent",
+      "early-film",
+      "archival",
+      "short",
+      "cuts",
+      "landscape-format",
+      "color",
+      "movement",
+      "slow"
+    ],
+    "keywords": [
+      "Nosferatu, eine Symphonie des Grauens",
+      "1922",
+      "excerpt"
+    ],
+    "collections": [
+      "earlyfilm"
+    ],
+    "demos": [
+      "face-mesh",
+      "face-expression",
+      "pose"
+    ],
+    "date": "1922",
+    "creators": [
+      "F. W. Murnau",
+      "Max Schreck"
+    ],
+    "creator_roles": [
+      {
+        "name": "F. W. Murnau",
+        "role": "director"
+      },
+      {
+        "name": "Max Schreck",
+        "role": "performer"
+      }
+    ],
+    "rights": {
+      "status": "public-domain",
+      "license": "PD-old-70-expired",
+      "license_url": "https://commons.wikimedia.org/wiki/Template:PD-old-70-expired"
+    },
+    "credit": "F. W. Murnau, 1922. Nosferatu, eine Symphonie des Grauens. Excerpt 5303–5323 s. Friedrich Wilhelm Murnau Foundation (2006 restoration) / Wikimedia Commons. Public domain.",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Nosferatu_(1922).webm",
+    "archive": "Friedrich Wilhelm Murnau Foundation (2006 restoration) / Wikimedia Commons",
+    "thumb": "items/nosferatu-1922-orlok-at-dawn/thumb.webp",
+    "poster": "items/nosferatu-1922-orlok-at-dawn/poster.webp",
+    "media": "items/nosferatu-1922-orlok-at-dawn/media.webm",
+    "video_media": "items/nosferatu-1922-orlok-at-dawn/media.webm",
+    "proxy": "items/nosferatu-1922-orlok-at-dawn/proxy.webm",
+    "original": "items/nosferatu-1922-orlok-at-dawn/original.webm",
+    "width": 640,
+    "height": 480,
+    "aspect_ratio": "4:3",
+    "duration": 20.02,
+    "fps": 17.98,
+    "frames": null,
+    "triangles": null,
+    "splats": null,
+    "formula": null,
+    "math_type": null,
+    "bvh": null,
+    "bytes": 897891,
+    "url": "https://languel.github.io/mediatheque/items/nosferatu-1922-orlok-at-dawn/media.webm",
+    "added": "2026-11-27"
+  },
+  {
+    "id": "nosferatu-1922-orlok-doorway",
+    "type": "item",
+    "title": "Nosferatu, eine Symphonie des Grauens (1922) · Orlok in the doorway",
+    "kind": "video",
+    "status": "published",
+    "summary": "Count Orlok appears in an arched doorway and slowly comes forward.",
+    "tags": [
+      "person",
+      "single",
+      "fullbody",
+      "front",
+      "slow",
+      "tinted",
+      "silent",
+      "early-film",
+      "archival",
+      "short",
+      "cuts",
+      "landscape-format",
+      "color",
+      "movement",
+      "static-camera"
+    ],
+    "keywords": [
+      "Nosferatu, eine Symphonie des Grauens",
+      "1922",
+      "excerpt"
+    ],
+    "collections": [
+      "earlyfilm"
+    ],
+    "demos": [
+      "pose",
+      "segmentation"
+    ],
+    "date": "1922",
+    "creators": [
+      "F. W. Murnau",
+      "Max Schreck"
+    ],
+    "creator_roles": [
+      {
+        "name": "F. W. Murnau",
+        "role": "director"
+      },
+      {
+        "name": "Max Schreck",
+        "role": "performer"
+      }
+    ],
+    "rights": {
+      "status": "public-domain",
+      "license": "PD-old-70-expired",
+      "license_url": "https://commons.wikimedia.org/wiki/Template:PD-old-70-expired"
+    },
+    "credit": "F. W. Murnau, 1922. Nosferatu, eine Symphonie des Grauens. Excerpt 2007–2033 s. Friedrich Wilhelm Murnau Foundation (2006 restoration) / Wikimedia Commons. Public domain.",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Nosferatu_(1922).webm",
+    "archive": "Friedrich Wilhelm Murnau Foundation (2006 restoration) / Wikimedia Commons",
+    "thumb": "items/nosferatu-1922-orlok-doorway/thumb.webp",
+    "poster": "items/nosferatu-1922-orlok-doorway/poster.webp",
+    "media": "items/nosferatu-1922-orlok-doorway/media.webm",
+    "video_media": "items/nosferatu-1922-orlok-doorway/media.webm",
+    "proxy": "items/nosferatu-1922-orlok-doorway/proxy.webm",
+    "original": "items/nosferatu-1922-orlok-doorway/original.webm",
+    "width": 640,
+    "height": 480,
+    "aspect_ratio": "4:3",
+    "duration": 26.026,
+    "fps": 17.98,
+    "frames": null,
+    "triangles": null,
+    "splats": null,
+    "formula": null,
+    "math_type": null,
+    "bvh": null,
+    "bytes": 1201986,
+    "url": "https://languel.github.io/mediatheque/items/nosferatu-1922-orlok-doorway/media.webm",
+    "added": "2026-11-27"
+  },
+  {
+    "id": "nosferatu-1922-shadow-on-the-stairs",
+    "type": "item",
+    "title": "Nosferatu, eine Symphonie des Grauens (1922) · The shadow on the stairs",
+    "kind": "video",
+    "status": "published",
+    "summary": "Orlok's shadow climbs the stairs and reaches for the door.",
+    "tags": [
+      "person",
+      "single",
+      "silhouette",
+      "side",
+      "slow",
+      "tinted",
+      "silent",
+      "early-film",
+      "archival",
+      "short",
+      "cuts",
+      "landscape-format",
+      "color",
+      "movement"
+    ],
+    "keywords": [
+      "Nosferatu, eine Symphonie des Grauens",
+      "1922",
+      "excerpt"
+    ],
+    "collections": [
+      "earlyfilm"
+    ],
+    "demos": [
+      "segmentation",
+      "optical-flow"
+    ],
+    "date": "1922",
+    "creators": [
+      "F. W. Murnau",
+      "Max Schreck"
+    ],
+    "creator_roles": [
+      {
+        "name": "F. W. Murnau",
+        "role": "director"
+      },
+      {
+        "name": "Max Schreck",
+        "role": "performer"
+      }
+    ],
+    "rights": {
+      "status": "public-domain",
+      "license": "PD-old-70-expired",
+      "license_url": "https://commons.wikimedia.org/wiki/Template:PD-old-70-expired"
+    },
+    "credit": "F. W. Murnau, 1922. Nosferatu, eine Symphonie des Grauens. Excerpt 5215–5229 s. Friedrich Wilhelm Murnau Foundation (2006 restoration) / Wikimedia Commons. Public domain.",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Nosferatu_(1922).webm",
+    "archive": "Friedrich Wilhelm Murnau Foundation (2006 restoration) / Wikimedia Commons",
+    "thumb": "items/nosferatu-1922-shadow-on-the-stairs/thumb.webp",
+    "poster": "items/nosferatu-1922-shadow-on-the-stairs/poster.webp",
+    "media": "items/nosferatu-1922-shadow-on-the-stairs/media.webm",
+    "video_media": "items/nosferatu-1922-shadow-on-the-stairs/media.webm",
+    "proxy": "items/nosferatu-1922-shadow-on-the-stairs/proxy.webm",
+    "original": "items/nosferatu-1922-shadow-on-the-stairs/original.webm",
+    "width": 640,
+    "height": 480,
+    "aspect_ratio": "4:3",
+    "duration": 14.014,
+    "fps": 17.98,
+    "frames": null,
+    "triangles": null,
+    "splats": null,
+    "formula": null,
+    "math_type": null,
+    "bvh": null,
+    "bytes": 1009236,
+    "url": "https://languel.github.io/mediatheque/items/nosferatu-1922-shadow-on-the-stairs/media.webm",
+    "added": "2026-11-27"
   },
   {
     "id": "osullivan-canyon-de-chelly-1873",

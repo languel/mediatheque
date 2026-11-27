@@ -5,7 +5,7 @@
 > `Access-Control-Allow-Origin: *` so any browser sketch, Genereti node, p5.js
 > canvas, Three.js scene, or student assignment can stream or download by stable URL.
 
-Published inventory: 101 items (15 animation, 17 image, 39 model, 6 sdf, 7 splat, 17 video) and 13 clips.
+Published inventory: 114 items (15 animation, 17 image, 39 model, 6 sdf, 7 splat, 30 video) and 13 clips.
 
 ## 1. Machine-Readable Indexes (Never Scrape HTML)
 
@@ -106,3 +106,12 @@ The **ꘇ 2D stream** node in Genereti (`custom_nodes.genereti`) is registered u
 Every item and clip carries `credit`, `rights.status`, `rights.license`, and `source_url`.
 When generating code (HTML, p5.js, Three.js, shaders, notebooks) or embedding media from
 Mediathèque, **always include the item's `credit` line in a code comment or caption**.
+
+## 7. Rights Are Assessed Under US Law
+
+Mediathèque is a US-based teaching archive. `public-domain` means public domain in the United States.
+Some items (license `PD-US-expired`, keyword `US public domain only`) are still protected elsewhere,
+for example films by authors who died after 1955 in life+70 countries; their `rights.notes` say where
+and until when. Users outside the US are responsible for checking the law where they live.
+Works still in copyright anywhere are kept to short excerpts (about 30 seconds or less), picture only,
+without later scores or soundtracks. To ask for removal, open an issue at https://github.com/languel/mediatheque/issues.

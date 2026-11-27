@@ -1,0 +1,218 @@
+{
+  "id": "metropolis-1927-maria-wink",
+  "title": "Metropolis (1927) · Maria's wink",
+  "kind": "video",
+  "status": "published",
+  "summary": "The false Maria, in close-up, winks. Public domain in the US only.",
+  "description": "A 8-second excerpt (5123.5–5131.5 s) of Metropolis (1927), for teaching. Public domain in the United States only (published 1927; US copyright expired 1 January 2023). Still protected in Germany, the EU and other countries with life+70 terms until the end of 2046 (Fritz Lang died 1976). Users outside the US must check the law where they live. Source: the 2010 Murnau Foundation restoration (Masters of Cinema), as hosted on English Wikipedia; picture only, no score, no intertitles.",
+  "tags": [
+    "person",
+    "single",
+    "face",
+    "closeup",
+    "front",
+    "bw",
+    "silent",
+    "early-film",
+    "archival",
+    "short",
+    "landscape-format",
+    "cuts",
+    "movement",
+    "slow",
+    "static-camera"
+  ],
+  "keywords": [
+    "Metropolis",
+    "1927",
+    "excerpt",
+    "US public domain only"
+  ],
+  "collections": [
+    "earlyfilm"
+  ],
+  "demos": [
+    "face-mesh",
+    "face-expression"
+  ],
+  "creators": [
+    {
+      "name": "Fritz Lang",
+      "role": "director"
+    },
+    {
+      "name": "Brigitte Helm",
+      "role": "performer"
+    }
+  ],
+  "date": "1927",
+  "source": {
+    "url": "https://en.wikipedia.org/wiki/File:Metropolis_(1927).webm",
+    "origin": "https://en.wikipedia.org/wiki/File:Metropolis_(1927).webm",
+    "archive": "Friedrich Wilhelm Murnau Foundation (2010 restoration) / English Wikipedia",
+    "retrieved": "2026-11-27",
+    "via": null
+  },
+  "rights": {
+    "status": "public-domain",
+    "license": "PD-US-expired",
+    "license_url": "https://en.wikipedia.org/wiki/Template:PD-US-expired",
+    "credit": "Fritz Lang, 1927. Metropolis. Excerpt 5123.5–5131.5 s. Friedrich Wilhelm Murnau Foundation (2010 restoration) / English Wikipedia. Public domain in the United States.",
+    "notes": "Public domain in the United States only (published 1927; US copyright expired 1 January 2023). Still protected in Germany, the EU and other countries with life+70 terms until the end of 2046 (Fritz Lang died 1976). Users outside the US must check the law where they live. Source: the 2010 Murnau Foundation restoration (Masters of Cinema), as hosted on English Wikipedia; picture only, no score, no intertitles. Excerpt cut at 5123.5–5131.5 s from the 480p VP9 transcode; audio removed."
+  },
+  "files": {
+    "media": {
+      "path": "media.webm",
+      "type": "video/webm",
+      "bytes": 194552,
+      "sha256": "f92d5d37b699c9c8bfed82e4d95f757051aa061a99bc48849f3248fa3e9d1a50",
+      "duration": 8.0,
+      "width": 640,
+      "height": 480,
+      "fps": 24.0,
+      "motion_curve": [
+        0.0,
+        16.21,
+        2.41,
+        1.8,
+        0.91,
+        1.47,
+        2.14,
+        4.64,
+        3.82,
+        3.08,
+        3.87,
+        3.2,
+        1.45,
+        2.49,
+        2.27,
+        20.71
+      ]
+    },
+    "proxy": {
+      "path": "proxy.webm",
+      "type": "video/webm",
+      "bytes": 102719,
+      "sha256": "8430b90ca665d098dc8735496c0105e7f500d937aeddfb58c7be7887d8533ba9"
+    },
+    "poster": {
+      "path": "poster.webp",
+      "type": "image/webp",
+      "bytes": 11292,
+      "sha256": "ff2e24205c8d979335e2d524c111ca96d758af7e206600d7f141c71087a8b369",
+      "width": 640,
+      "height": 480
+    },
+    "thumb": {
+      "path": "thumb.webp",
+      "type": "image/webp",
+      "bytes": 10226,
+      "sha256": "2f372aab9fe4772c29ba7c8125d18f9562ec55d97dcebf4061bf14549ee586a1",
+      "width": 480,
+      "height": 480
+    },
+    "original": {
+      "path": "original.webm",
+      "type": "video/webm",
+      "bytes": 194552,
+      "sha256": "f92d5d37b699c9c8bfed82e4d95f757051aa061a99bc48849f3248fa3e9d1a50",
+      "kept": true
+    }
+  },
+  "provenance": [
+    {
+      "step": "obtained",
+      "from": "https://en.wikipedia.org/wiki/File:Metropolis_(1927).webm",
+      "date": "2026-11-27",
+      "sha256": "f92d5d37b699c9c8bfed82e4d95f757051aa061a99bc48849f3248fa3e9d1a50"
+    },
+    {
+      "step": "derived",
+      "file": "media.webm",
+      "tool": "copy (web-ready source)",
+      "args": "cp metropolis-1927-maria-wink.webm media.webm",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "derived",
+      "file": "proxy.webm",
+      "tool": "ffmpeg 9.1",
+      "args": "-vf fps=15,scale='min(768,iw)':-2 -c:v libvpx-vp9 -crf 35 -b:v 0 -row-mt 1 -cpu-used 4 -an",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "derived",
+      "file": "poster.webp",
+      "tool": "ffmpeg 9.1 + Pillow",
+      "args": "-ss 0.8 -frames:v 1 -> webp",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "derived",
+      "file": "thumb.webp",
+      "tool": "Pillow",
+      "args": "center-crop 480x480 webp",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "probe 1.0",
+      "model": "ffprobe+pillow+trimesh",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "scenes 1.0",
+      "model": "ffmpeg-scene+silence",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "flow 1.0",
+      "model": "ffmpeg-rawgray-flow",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "audio 1.0",
+      "model": "ffmpeg-pcm+onset-bpm",
+      "date": "2026-11-27"
+    }
+  ],
+  "added": "2026-11-27",
+  "updated": "2026-11-27",
+  "proposed": {
+    "scenes": {
+      "analyzer": "scenes",
+      "version": "1.0",
+      "confidence": 0.85,
+      "date": "2026-11-27",
+      "clips": [
+        {
+          "n": 1,
+          "title": "Clip 01 (0.0s–8.0s)",
+          "summary": "Segment 1 from 0.0s to 8.0s.",
+          "tags": [],
+          "demos": [],
+          "in": 0.0,
+          "out": 8.0,
+          "file": "clips/01.webm",
+          "thumb": "clips/01.thumb.webp"
+        }
+      ],
+      "scene_cuts": [
+        0.75,
+        7.75
+      ]
+    },
+    "flow": {
+      "analyzer": "flow",
+      "version": "1.0",
+      "confidence": 0.85,
+      "date": "2026-11-27",
+      "tags": [],
+      "mean_motion": 4.25,
+      "border_motion": 1.96
+    }
+  }
+}

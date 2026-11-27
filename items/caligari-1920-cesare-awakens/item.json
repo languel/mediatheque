@@ -1,0 +1,195 @@
+{
+  "id": "caligari-1920-cesare-awakens",
+  "title": "Das Cabinet des Dr. Caligari (The Cabinet of Dr. Caligari) (1920) · Cesare awakens",
+  "kind": "video",
+  "status": "published",
+  "summary": "Conrad Veidt as the somnambulist Cesare, in close-up, slowly opens his eyes.",
+  "description": "A 24-second excerpt (1112–1136 s) of Das Cabinet des Dr. Caligari (The Cabinet of Dr. Caligari) (1920), for teaching. Public domain in the US and in the EU (authors died before 1956). Source: the 2014 Murnau Foundation restoration, as hosted on Wikimedia Commons; picture only, no score.",
+  "tags": [
+    "person",
+    "single",
+    "face",
+    "closeup",
+    "front",
+    "slow",
+    "tinted",
+    "silent",
+    "early-film",
+    "archival",
+    "short",
+    "landscape-format",
+    "color",
+    "static-camera"
+  ],
+  "keywords": [
+    "Das Cabinet des Dr. Caligari",
+    "1920",
+    "excerpt"
+  ],
+  "collections": [
+    "earlyfilm"
+  ],
+  "demos": [
+    "face-mesh",
+    "face-expression"
+  ],
+  "creators": [
+    {
+      "name": "Robert Wiene",
+      "role": "director"
+    },
+    {
+      "name": "Conrad Veidt",
+      "role": "performer"
+    }
+  ],
+  "date": "1920",
+  "source": {
+    "url": "https://commons.wikimedia.org/wiki/File:The_Cabinet_of_Dr._Caligari_(1920).webm",
+    "origin": "https://commons.wikimedia.org/wiki/File:The_Cabinet_of_Dr._Caligari_(1920).webm",
+    "archive": "Friedrich Wilhelm Murnau Foundation (2014 4K restoration) / Wikimedia Commons",
+    "retrieved": "2026-11-27",
+    "via": null
+  },
+  "rights": {
+    "status": "public-domain",
+    "license": "PD-old-70-expired",
+    "license_url": "https://commons.wikimedia.org/wiki/Template:PD-old-70-expired",
+    "credit": "Robert Wiene, 1920. Das Cabinet des Dr. Caligari (The Cabinet of Dr. Caligari). Excerpt 1112–1136 s. Friedrich Wilhelm Murnau Foundation (2014 4K restoration) / Wikimedia Commons. Public domain.",
+    "notes": "Public domain in the US and in the EU (authors died before 1956). Source: the 2014 Murnau Foundation restoration, as hosted on Wikimedia Commons; picture only, no score. Excerpt cut at 1112–1136 s from the 480p VP9 transcode; audio removed."
+  },
+  "files": {
+    "media": {
+      "path": "media.webm",
+      "type": "video/webm",
+      "bytes": 668252,
+      "sha256": "e6139aec7cd78da48425fdd1fd58381f01488fa60fafb655f796e3b207d58bba",
+      "duration": 24.024,
+      "width": 640,
+      "height": 480,
+      "fps": 23.98,
+      "motion_curve": [
+        0.31,
+        0.34,
+        0.4,
+        0.46,
+        0.31,
+        0.47,
+        0.59,
+        0.34,
+        0.37,
+        0.59,
+        0.68,
+        0.45,
+        0.48,
+        0.36,
+        0.48,
+        0.43
+      ]
+    },
+    "proxy": {
+      "path": "proxy.webm",
+      "type": "video/webm",
+      "bytes": 297396,
+      "sha256": "9a18b68246367b15822571904396e9e30ed2dc771c7f9fec316da2600d578145"
+    },
+    "poster": {
+      "path": "poster.webp",
+      "type": "image/webp",
+      "bytes": 33222,
+      "sha256": "02534348d65f5bd11643ee479757e78223c7bcb4ffb8dc0bab295fdca33ef6cf",
+      "width": 640,
+      "height": 480
+    },
+    "thumb": {
+      "path": "thumb.webp",
+      "type": "image/webp",
+      "bytes": 30042,
+      "sha256": "f93a016d9bd989861b151b5b4bf4fa1d5eab91627089afc40b5cb05061e3c561",
+      "width": 480,
+      "height": 480
+    },
+    "original": {
+      "path": "original.webm",
+      "type": "video/webm",
+      "bytes": 668252,
+      "sha256": "e6139aec7cd78da48425fdd1fd58381f01488fa60fafb655f796e3b207d58bba",
+      "kept": true
+    }
+  },
+  "provenance": [
+    {
+      "step": "obtained",
+      "from": "https://commons.wikimedia.org/wiki/File:The_Cabinet_of_Dr._Caligari_(1920).webm",
+      "date": "2026-11-27",
+      "sha256": "e6139aec7cd78da48425fdd1fd58381f01488fa60fafb655f796e3b207d58bba"
+    },
+    {
+      "step": "derived",
+      "file": "media.webm",
+      "tool": "copy (web-ready source)",
+      "args": "cp caligari-1920-cesare-awakens.webm media.webm",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "derived",
+      "file": "proxy.webm",
+      "tool": "ffmpeg 9.1",
+      "args": "-vf fps=15,scale='min(768,iw)':-2 -c:v libvpx-vp9 -crf 35 -b:v 0 -row-mt 1 -cpu-used 4 -an",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "derived",
+      "file": "poster.webp",
+      "tool": "ffmpeg 9.1 + Pillow",
+      "args": "-ss 2.4 -frames:v 1 -> webp",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "derived",
+      "file": "thumb.webp",
+      "tool": "Pillow",
+      "args": "center-crop 480x480 webp",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "probe 1.0",
+      "model": "ffprobe+pillow+trimesh",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "scenes 1.0",
+      "model": "ffmpeg-scene+silence",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "flow 1.0",
+      "model": "ffmpeg-rawgray-flow",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "audio 1.0",
+      "model": "ffmpeg-pcm+onset-bpm",
+      "date": "2026-11-27"
+    }
+  ],
+  "added": "2026-11-27",
+  "updated": "2026-11-27",
+  "proposed": {
+    "flow": {
+      "analyzer": "flow",
+      "version": "1.0",
+      "confidence": 0.85,
+      "date": "2026-11-27",
+      "tags": [
+        "still"
+      ],
+      "mean_motion": 0.44,
+      "border_motion": 0.13
+    }
+  }
+}

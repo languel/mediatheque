@@ -1,0 +1,319 @@
+{
+  "id": "metropolis-1927-maria-dance",
+  "title": "Metropolis (1927) · The false Maria's dance",
+  "kind": "video",
+  "status": "published",
+  "summary": "Brigitte Helm's dance before the men of the club, cut with their staring faces. Public domain in the US only.",
+  "description": "A 24-second excerpt (5370–5394 s) of Metropolis (1927), for teaching. Public domain in the United States only (published 1927; US copyright expired 1 January 2023). Still protected in Germany, the EU and other countries with life+70 terms until the end of 2046 (Fritz Lang died 1976). Users outside the US must check the law where they live. Source: the 2010 Murnau Foundation restoration (Masters of Cinema), as hosted on English Wikipedia; picture only, no score, no intertitles.",
+  "tags": [
+    "person",
+    "single",
+    "fullbody",
+    "dance",
+    "movement",
+    "fast",
+    "cuts",
+    "bw",
+    "silent",
+    "early-film",
+    "archival",
+    "short",
+    "landscape-format"
+  ],
+  "keywords": [
+    "Metropolis",
+    "1927",
+    "excerpt",
+    "US public domain only"
+  ],
+  "collections": [
+    "earlyfilm"
+  ],
+  "demos": [
+    "pose",
+    "segmentation",
+    "motion-trails",
+    "face-mesh"
+  ],
+  "creators": [
+    {
+      "name": "Fritz Lang",
+      "role": "director"
+    },
+    {
+      "name": "Brigitte Helm",
+      "role": "performer"
+    }
+  ],
+  "date": "1927",
+  "source": {
+    "url": "https://en.wikipedia.org/wiki/File:Metropolis_(1927).webm",
+    "origin": "https://en.wikipedia.org/wiki/File:Metropolis_(1927).webm",
+    "archive": "Friedrich Wilhelm Murnau Foundation (2010 restoration) / English Wikipedia",
+    "retrieved": "2026-11-27",
+    "via": null
+  },
+  "rights": {
+    "status": "public-domain",
+    "license": "PD-US-expired",
+    "license_url": "https://en.wikipedia.org/wiki/Template:PD-US-expired",
+    "credit": "Fritz Lang, 1927. Metropolis. Excerpt 5370–5394 s. Friedrich Wilhelm Murnau Foundation (2010 restoration) / English Wikipedia. Public domain in the United States.",
+    "notes": "Public domain in the United States only (published 1927; US copyright expired 1 January 2023). Still protected in Germany, the EU and other countries with life+70 terms until the end of 2046 (Fritz Lang died 1976). Users outside the US must check the law where they live. Source: the 2010 Murnau Foundation restoration (Masters of Cinema), as hosted on English Wikipedia; picture only, no score, no intertitles. Excerpt cut at 5370–5394 s from the 480p VP9 transcode; audio removed."
+  },
+  "files": {
+    "media": {
+      "path": "media.webm",
+      "type": "video/webm",
+      "bytes": 1752266,
+      "sha256": "0ee158aa51eb9562edb4763183d510bb045a9044dc4fd56b06476a5bf45150da",
+      "duration": 24.0,
+      "width": 640,
+      "height": 480,
+      "fps": 24.0,
+      "motion_curve": [
+        6.93,
+        15.98,
+        10.59,
+        13.98,
+        25.17,
+        13.75,
+        31.54,
+        24.27,
+        11.63,
+        16.98,
+        4.37,
+        35.63,
+        31.8,
+        13.92,
+        41.63,
+        46.09
+      ]
+    },
+    "proxy": {
+      "path": "proxy.webm",
+      "type": "video/webm",
+      "bytes": 960052,
+      "sha256": "ab1a8dcbcfc85318e606b480ad77926e904b940461cb0e4e3cf3984cc4aca7cc"
+    },
+    "poster": {
+      "path": "poster.webp",
+      "type": "image/webp",
+      "bytes": 9702,
+      "sha256": "5bc464289de1580b1e7dd7720830619c828e73e8d4f9c07ccb879d37473a20c4",
+      "width": 640,
+      "height": 480
+    },
+    "thumb": {
+      "path": "thumb.webp",
+      "type": "image/webp",
+      "bytes": 7972,
+      "sha256": "8a692cd3a8142c9999291fa9fa82f9ec36152fe100eb5652589720877cf48f4c",
+      "width": 480,
+      "height": 480
+    },
+    "original": {
+      "path": "original.webm",
+      "type": "video/webm",
+      "bytes": 1752266,
+      "sha256": "0ee158aa51eb9562edb4763183d510bb045a9044dc4fd56b06476a5bf45150da",
+      "kept": true
+    }
+  },
+  "provenance": [
+    {
+      "step": "obtained",
+      "from": "https://en.wikipedia.org/wiki/File:Metropolis_(1927).webm",
+      "date": "2026-11-27",
+      "sha256": "0ee158aa51eb9562edb4763183d510bb045a9044dc4fd56b06476a5bf45150da"
+    },
+    {
+      "step": "derived",
+      "file": "media.webm",
+      "tool": "copy (web-ready source)",
+      "args": "cp metropolis-1927-maria-dance.webm media.webm",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "derived",
+      "file": "proxy.webm",
+      "tool": "ffmpeg 9.1",
+      "args": "-vf fps=15,scale='min(768,iw)':-2 -c:v libvpx-vp9 -crf 35 -b:v 0 -row-mt 1 -cpu-used 4 -an",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "derived",
+      "file": "poster.webp",
+      "tool": "ffmpeg 9.1 + Pillow",
+      "args": "-ss 2.4 -frames:v 1 -> webp",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "derived",
+      "file": "thumb.webp",
+      "tool": "Pillow",
+      "args": "center-crop 480x480 webp",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "probe 1.0",
+      "model": "ffprobe+pillow+trimesh",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "scenes 1.0",
+      "model": "ffmpeg-scene+silence",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "flow 1.0",
+      "model": "ffmpeg-rawgray-flow",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "audio 1.0",
+      "model": "ffmpeg-pcm+onset-bpm",
+      "date": "2026-11-27"
+    }
+  ],
+  "added": "2026-11-27",
+  "updated": "2026-11-27",
+  "proposed": {
+    "scenes": {
+      "analyzer": "scenes",
+      "version": "1.0",
+      "confidence": 0.85,
+      "date": "2026-11-27",
+      "clips": [
+        {
+          "n": 1,
+          "title": "Clip 01 (0.0s–3.6s)",
+          "summary": "Segment 1 from 0.0s to 3.6s.",
+          "tags": [],
+          "demos": [],
+          "in": 0.0,
+          "out": 3.58,
+          "file": "clips/01.webm",
+          "thumb": "clips/01.thumb.webp"
+        },
+        {
+          "n": 2,
+          "title": "Clip 02 (3.6s–6.3s)",
+          "summary": "Segment 2 from 3.6s to 6.3s.",
+          "tags": [],
+          "demos": [],
+          "in": 3.58,
+          "out": 6.33,
+          "file": "clips/02.webm",
+          "thumb": "clips/02.thumb.webp"
+        },
+        {
+          "n": 3,
+          "title": "Clip 03 (6.3s–8.4s)",
+          "summary": "Segment 3 from 6.3s to 8.4s.",
+          "tags": [],
+          "demos": [],
+          "in": 6.33,
+          "out": 8.42,
+          "file": "clips/03.webm",
+          "thumb": "clips/03.thumb.webp"
+        },
+        {
+          "n": 4,
+          "title": "Clip 04 (8.4s–11.8s)",
+          "summary": "Segment 4 from 8.4s to 11.8s.",
+          "tags": [],
+          "demos": [],
+          "in": 8.42,
+          "out": 11.79,
+          "file": "clips/04.webm",
+          "thumb": "clips/04.thumb.webp"
+        },
+        {
+          "n": 5,
+          "title": "Clip 05 (11.8s–14.1s)",
+          "summary": "Segment 5 from 11.8s to 14.1s.",
+          "tags": [],
+          "demos": [],
+          "in": 11.79,
+          "out": 14.08,
+          "file": "clips/05.webm",
+          "thumb": "clips/05.thumb.webp"
+        },
+        {
+          "n": 6,
+          "title": "Clip 06 (14.1s–17.0s)",
+          "summary": "Segment 6 from 14.1s to 17.0s.",
+          "tags": [],
+          "demos": [],
+          "in": 14.08,
+          "out": 17.0,
+          "file": "clips/06.webm",
+          "thumb": "clips/06.thumb.webp"
+        },
+        {
+          "n": 7,
+          "title": "Clip 07 (17.0s–19.9s)",
+          "summary": "Segment 7 from 17.0s to 19.9s.",
+          "tags": [],
+          "demos": [],
+          "in": 17.0,
+          "out": 19.92,
+          "file": "clips/07.webm",
+          "thumb": "clips/07.thumb.webp"
+        },
+        {
+          "n": 8,
+          "title": "Clip 08 (19.9s–22.3s)",
+          "summary": "Segment 8 from 19.9s to 22.3s.",
+          "tags": [],
+          "demos": [],
+          "in": 19.92,
+          "out": 22.29,
+          "file": "clips/08.webm",
+          "thumb": "clips/08.thumb.webp"
+        },
+        {
+          "n": 9,
+          "title": "Clip 09 (22.3s–24.0s)",
+          "summary": "Segment 9 from 22.3s to 24.0s.",
+          "tags": [],
+          "demos": [],
+          "in": 22.29,
+          "out": 24.0,
+          "file": "clips/09.webm",
+          "thumb": "clips/09.thumb.webp"
+        }
+      ],
+      "scene_cuts": [
+        3.58,
+        5.08,
+        6.33,
+        8.42,
+        10.29,
+        11.79,
+        14.08,
+        15.12,
+        17.0,
+        18.46,
+        19.92,
+        21.04,
+        22.29
+      ]
+    },
+    "flow": {
+      "analyzer": "flow",
+      "version": "1.0",
+      "confidence": 0.85,
+      "date": "2026-11-27",
+      "tags": [
+        "moving-camera"
+      ],
+      "mean_motion": 21.2,
+      "border_motion": 13.65
+    }
+  }
+}

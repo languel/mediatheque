@@ -1,0 +1,253 @@
+{
+  "id": "metropolis-1927-machine-becomes-maria",
+  "title": "Metropolis (1927) · The machine becomes Maria",
+  "kind": "video",
+  "status": "published",
+  "summary": "Rotwang's robot takes on Maria's face: rings of light, then Brigitte Helm's face, eyes closed, then open. Public domain in the US only.",
+  "description": "A 23-second excerpt (4964–4987 s) of Metropolis (1927), for teaching. Public domain in the United States only (published 1927; US copyright expired 1 January 2023). Still protected in Germany, the EU and other countries with life+70 terms until the end of 2046 (Fritz Lang died 1976). Users outside the US must check the law where they live. Source: the 2010 Murnau Foundation restoration (Masters of Cinema), as hosted on English Wikipedia; picture only, no score, no intertitles.",
+  "tags": [
+    "person",
+    "single",
+    "face",
+    "closeup",
+    "front",
+    "bw",
+    "silent",
+    "early-film",
+    "archival",
+    "short",
+    "landscape-format",
+    "cuts",
+    "movement"
+  ],
+  "keywords": [
+    "Metropolis",
+    "1927",
+    "excerpt",
+    "US public domain only"
+  ],
+  "collections": [
+    "earlyfilm"
+  ],
+  "demos": [
+    "face-mesh",
+    "face-expression",
+    "optical-flow"
+  ],
+  "creators": [
+    {
+      "name": "Fritz Lang",
+      "role": "director"
+    },
+    {
+      "name": "Brigitte Helm",
+      "role": "performer"
+    }
+  ],
+  "date": "1927",
+  "source": {
+    "url": "https://en.wikipedia.org/wiki/File:Metropolis_(1927).webm",
+    "origin": "https://en.wikipedia.org/wiki/File:Metropolis_(1927).webm",
+    "archive": "Friedrich Wilhelm Murnau Foundation (2010 restoration) / English Wikipedia",
+    "retrieved": "2026-11-27",
+    "via": null
+  },
+  "rights": {
+    "status": "public-domain",
+    "license": "PD-US-expired",
+    "license_url": "https://en.wikipedia.org/wiki/Template:PD-US-expired",
+    "credit": "Fritz Lang, 1927. Metropolis. Excerpt 4964–4987 s. Friedrich Wilhelm Murnau Foundation (2010 restoration) / English Wikipedia. Public domain in the United States.",
+    "notes": "Public domain in the United States only (published 1927; US copyright expired 1 January 2023). Still protected in Germany, the EU and other countries with life+70 terms until the end of 2046 (Fritz Lang died 1976). Users outside the US must check the law where they live. Source: the 2010 Murnau Foundation restoration (Masters of Cinema), as hosted on English Wikipedia; picture only, no score, no intertitles. Excerpt cut at 4964–4987 s from the 480p VP9 transcode; audio removed."
+  },
+  "files": {
+    "media": {
+      "path": "media.webm",
+      "type": "video/webm",
+      "bytes": 987641,
+      "sha256": "7afd2bdc88194bd05c44b4ac8c131aa4fa9090cee76415b08181cb20f496478b",
+      "duration": 23.0,
+      "width": 640,
+      "height": 480,
+      "fps": 24.0,
+      "motion_curve": [
+        18.33,
+        25.42,
+        32.1,
+        25.2,
+        23.56,
+        22.33,
+        17.64,
+        6.59,
+        2.09,
+        0.98,
+        8.31,
+        1.51,
+        3.15,
+        6.38,
+        7.84,
+        1.53
+      ]
+    },
+    "proxy": {
+      "path": "proxy.webm",
+      "type": "video/webm",
+      "bytes": 522775,
+      "sha256": "ad98a376d3b2576f9d60f6b8e1c241262569a857aeb62261ba17646b75461858"
+    },
+    "poster": {
+      "path": "poster.webp",
+      "type": "image/webp",
+      "bytes": 18926,
+      "sha256": "43ba30e883af3d9b230c3c2adf35ba9195c22369c6625d9b2e4930eaf41eeb36",
+      "width": 640,
+      "height": 480
+    },
+    "thumb": {
+      "path": "thumb.webp",
+      "type": "image/webp",
+      "bytes": 14978,
+      "sha256": "cc8dabe8d205daea488c17e0c92a52fe205060a15d392e888d95079399dbae02",
+      "width": 480,
+      "height": 480
+    },
+    "original": {
+      "path": "original.webm",
+      "type": "video/webm",
+      "bytes": 987641,
+      "sha256": "7afd2bdc88194bd05c44b4ac8c131aa4fa9090cee76415b08181cb20f496478b",
+      "kept": true
+    }
+  },
+  "provenance": [
+    {
+      "step": "obtained",
+      "from": "https://en.wikipedia.org/wiki/File:Metropolis_(1927).webm",
+      "date": "2026-11-27",
+      "sha256": "7afd2bdc88194bd05c44b4ac8c131aa4fa9090cee76415b08181cb20f496478b"
+    },
+    {
+      "step": "derived",
+      "file": "media.webm",
+      "tool": "copy (web-ready source)",
+      "args": "cp metropolis-1927-machine-becomes-maria.webm media.webm",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "derived",
+      "file": "proxy.webm",
+      "tool": "ffmpeg 9.1",
+      "args": "-vf fps=15,scale='min(768,iw)':-2 -c:v libvpx-vp9 -crf 35 -b:v 0 -row-mt 1 -cpu-used 4 -an",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "derived",
+      "file": "poster.webp",
+      "tool": "ffmpeg 9.1 + Pillow",
+      "args": "-ss 2.3 -frames:v 1 -> webp",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "derived",
+      "file": "thumb.webp",
+      "tool": "Pillow",
+      "args": "center-crop 480x480 webp",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "probe 1.0",
+      "model": "ffprobe+pillow+trimesh",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "scenes 1.0",
+      "model": "ffmpeg-scene+silence",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "flow 1.0",
+      "model": "ffmpeg-rawgray-flow",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "audio 1.0",
+      "model": "ffmpeg-pcm+onset-bpm",
+      "date": "2026-11-27"
+    }
+  ],
+  "added": "2026-11-27",
+  "updated": "2026-11-27",
+  "proposed": {
+    "scenes": {
+      "analyzer": "scenes",
+      "version": "1.0",
+      "confidence": 0.85,
+      "date": "2026-11-27",
+      "clips": [
+        {
+          "n": 1,
+          "title": "Clip 01 (0.0s–2.4s)",
+          "summary": "Segment 1 from 0.0s to 2.4s.",
+          "tags": [],
+          "demos": [],
+          "in": 0.0,
+          "out": 2.38,
+          "file": "clips/01.webm",
+          "thumb": "clips/01.thumb.webp"
+        },
+        {
+          "n": 2,
+          "title": "Clip 02 (2.4s–13.8s)",
+          "summary": "Segment 2 from 2.4s to 13.8s.",
+          "tags": [],
+          "demos": [],
+          "in": 2.38,
+          "out": 13.75,
+          "file": "clips/02.webm",
+          "thumb": "clips/02.thumb.webp"
+        },
+        {
+          "n": 3,
+          "title": "Clip 03 (13.8s–17.8s)",
+          "summary": "Segment 3 from 13.8s to 17.8s.",
+          "tags": [],
+          "demos": [],
+          "in": 13.75,
+          "out": 17.83,
+          "file": "clips/03.webm",
+          "thumb": "clips/03.thumb.webp"
+        },
+        {
+          "n": 4,
+          "title": "Clip 04 (17.8s–23.0s)",
+          "summary": "Segment 4 from 17.8s to 23.0s.",
+          "tags": [],
+          "demos": [],
+          "in": 17.83,
+          "out": 23.0,
+          "file": "clips/04.webm",
+          "thumb": "clips/04.thumb.webp"
+        }
+      ],
+      "scene_cuts": [
+        2.38,
+        13.75,
+        17.83
+      ]
+    },
+    "flow": {
+      "analyzer": "flow",
+      "version": "1.0",
+      "confidence": 0.85,
+      "date": "2026-11-27",
+      "tags": [
+        "moving-camera"
+      ],
+      "mean_motion": 13.07,
+      "border_motion": 11.07
+    }
+  }
+}

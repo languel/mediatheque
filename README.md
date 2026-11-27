@@ -81,3 +81,13 @@ Serve the repository root with any static HTTP server:
 python3 -m http.server 8000
 # Open http://localhost:8000/site/
 ```
+
+## Rights
+
+Mediathèque is a US-based personal and teaching archive, and its rights are assessed under US law. Every item says what it is and where it came from (`rights` and `source` in its `item.json`, shown in the gallery).
+
+- **Public domain** means public domain in the United States. Most items are public domain almost everywhere. Some are public domain in the US only: they carry the license `PD-US-expired` and the keyword `US public domain only`, and their notes say where they are still protected and until when. If you are outside the US, check the law where you live before reusing them.
+- **Excerpts, not whole works**, for anything still protected somewhere: short clips (about 30 seconds or less), picture only, with no later scores or soundtracks.
+- **Credit** every item you use with its `credit` line.
+- **Removal:** if you hold rights in something here and want it taken down, [open an issue](https://github.com/languel/mediatheque/issues) and it will be removed promptly.
+

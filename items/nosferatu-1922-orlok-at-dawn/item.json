@@ -1,0 +1,229 @@
+{
+  "id": "nosferatu-1922-orlok-at-dawn",
+  "title": "Nosferatu, eine Symphonie des Grauens (1922) · Orlok at dawn",
+  "kind": "video",
+  "status": "published",
+  "summary": "The rooster crows; Orlok lifts his face from Ellen's bed.",
+  "description": "A 20-second excerpt (5303–5323 s) of Nosferatu, eine Symphonie des Grauens (1922), for teaching. Public domain in the US and in the EU (authors died before 1956). Source: the 2006 Murnau Foundation restoration, as hosted on Wikimedia Commons; picture only, no score.",
+  "tags": [
+    "person",
+    "single",
+    "face",
+    "upper-body",
+    "front",
+    "tinted",
+    "silent",
+    "early-film",
+    "archival",
+    "short",
+    "cuts",
+    "landscape-format",
+    "color",
+    "movement",
+    "slow"
+  ],
+  "keywords": [
+    "Nosferatu, eine Symphonie des Grauens",
+    "1922",
+    "excerpt"
+  ],
+  "collections": [
+    "earlyfilm"
+  ],
+  "demos": [
+    "face-mesh",
+    "face-expression",
+    "pose"
+  ],
+  "creators": [
+    {
+      "name": "F. W. Murnau",
+      "role": "director"
+    },
+    {
+      "name": "Max Schreck",
+      "role": "performer"
+    }
+  ],
+  "date": "1922",
+  "source": {
+    "url": "https://commons.wikimedia.org/wiki/File:Nosferatu_(1922).webm",
+    "origin": "https://commons.wikimedia.org/wiki/File:Nosferatu_(1922).webm",
+    "archive": "Friedrich Wilhelm Murnau Foundation (2006 restoration) / Wikimedia Commons",
+    "retrieved": "2026-11-27",
+    "via": null
+  },
+  "rights": {
+    "status": "public-domain",
+    "license": "PD-old-70-expired",
+    "license_url": "https://commons.wikimedia.org/wiki/Template:PD-old-70-expired",
+    "credit": "F. W. Murnau, 1922. Nosferatu, eine Symphonie des Grauens. Excerpt 5303–5323 s. Friedrich Wilhelm Murnau Foundation (2006 restoration) / Wikimedia Commons. Public domain.",
+    "notes": "Public domain in the US and in the EU (authors died before 1956). Source: the 2006 Murnau Foundation restoration, as hosted on Wikimedia Commons; picture only, no score. Excerpt cut at 5303–5323 s from the 480p VP9 transcode; audio removed."
+  },
+  "files": {
+    "media": {
+      "path": "media.webm",
+      "type": "video/webm",
+      "bytes": 897891,
+      "sha256": "09dbb9b68097d4ba026ec8db59b30272fd3b8ae6d63bf6497cc5e78f4b9ea474",
+      "duration": 20.02,
+      "width": 640,
+      "height": 480,
+      "fps": 17.98,
+      "motion_curve": [
+        8.78,
+        10.48,
+        4.86,
+        9.69,
+        3.8,
+        3.9,
+        5.32,
+        4.31,
+        5.07,
+        4.05,
+        3.67,
+        4.22,
+        3.04,
+        4.34,
+        4.24,
+        3.0
+      ]
+    },
+    "proxy": {
+      "path": "proxy.webm",
+      "type": "video/webm",
+      "bytes": 494200,
+      "sha256": "b17975ef31224ccc0367ae033c64e31ed770051102fe14c24e2ef6aad16dac0e"
+    },
+    "poster": {
+      "path": "poster.webp",
+      "type": "image/webp",
+      "bytes": 12438,
+      "sha256": "2555668b51b7802ad5a45f212d37a3442e1060f0978ecd10e02ddf750391982f",
+      "width": 640,
+      "height": 480
+    },
+    "thumb": {
+      "path": "thumb.webp",
+      "type": "image/webp",
+      "bytes": 9268,
+      "sha256": "006ff57e73088e69abe45ede4c585bc7bce2333b48612d16839a8e7993b2226f",
+      "width": 480,
+      "height": 480
+    },
+    "original": {
+      "path": "original.webm",
+      "type": "video/webm",
+      "bytes": 897891,
+      "sha256": "09dbb9b68097d4ba026ec8db59b30272fd3b8ae6d63bf6497cc5e78f4b9ea474",
+      "kept": true
+    }
+  },
+  "provenance": [
+    {
+      "step": "obtained",
+      "from": "https://commons.wikimedia.org/wiki/File:Nosferatu_(1922).webm",
+      "date": "2026-11-27",
+      "sha256": "09dbb9b68097d4ba026ec8db59b30272fd3b8ae6d63bf6497cc5e78f4b9ea474"
+    },
+    {
+      "step": "derived",
+      "file": "media.webm",
+      "tool": "copy (web-ready source)",
+      "args": "cp nosferatu-1922-orlok-at-dawn.webm media.webm",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "derived",
+      "file": "proxy.webm",
+      "tool": "ffmpeg 9.1",
+      "args": "-vf fps=15,scale='min(768,iw)':-2 -c:v libvpx-vp9 -crf 35 -b:v 0 -row-mt 1 -cpu-used 4 -an",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "derived",
+      "file": "poster.webp",
+      "tool": "ffmpeg 9.1 + Pillow",
+      "args": "-ss 2.0 -frames:v 1 -> webp",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "derived",
+      "file": "thumb.webp",
+      "tool": "Pillow",
+      "args": "center-crop 480x480 webp",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "probe 1.0",
+      "model": "ffprobe+pillow+trimesh",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "scenes 1.0",
+      "model": "ffmpeg-scene+silence",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "flow 1.0",
+      "model": "ffmpeg-rawgray-flow",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "audio 1.0",
+      "model": "ffmpeg-pcm+onset-bpm",
+      "date": "2026-11-27"
+    }
+  ],
+  "added": "2026-11-27",
+  "updated": "2026-11-27",
+  "proposed": {
+    "scenes": {
+      "analyzer": "scenes",
+      "version": "1.0",
+      "confidence": 0.85,
+      "date": "2026-11-27",
+      "clips": [
+        {
+          "n": 1,
+          "title": "Clip 01 (0.0s–2.9s)",
+          "summary": "Segment 1 from 0.0s to 2.9s.",
+          "tags": [],
+          "demos": [],
+          "in": 0.0,
+          "out": 2.89,
+          "file": "clips/01.webm",
+          "thumb": "clips/01.thumb.webp"
+        },
+        {
+          "n": 2,
+          "title": "Clip 02 (2.9s–20.0s)",
+          "summary": "Segment 2 from 2.9s to 20.0s.",
+          "tags": [],
+          "demos": [],
+          "in": 2.89,
+          "out": 20.02,
+          "file": "clips/02.webm",
+          "thumb": "clips/02.thumb.webp"
+        }
+      ],
+      "scene_cuts": [
+        0.67,
+        2.89
+      ]
+    },
+    "flow": {
+      "analyzer": "flow",
+      "version": "1.0",
+      "confidence": 0.85,
+      "date": "2026-11-27",
+      "tags": [],
+      "mean_motion": 5.26,
+      "border_motion": 4.33
+    }
+  }
+}

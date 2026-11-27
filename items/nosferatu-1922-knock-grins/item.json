@@ -1,0 +1,240 @@
+{
+  "id": "nosferatu-1922-knock-grins",
+  "title": "Nosferatu, eine Symphonie des Grauens (1922) · Knock grins",
+  "kind": "video",
+  "status": "published",
+  "summary": "The estate agent Knock leans in and leers, with a glimpse of Hutter at the door.",
+  "description": "A 17-second excerpt (420–437 s) of Nosferatu, eine Symphonie des Grauens (1922), for teaching. Public domain in the US and in the EU (authors died before 1956). Source: the 2006 Murnau Foundation restoration, as hosted on Wikimedia Commons; picture only, no score.",
+  "tags": [
+    "person",
+    "single",
+    "face",
+    "closeup",
+    "front",
+    "tinted",
+    "silent",
+    "early-film",
+    "archival",
+    "short",
+    "cuts",
+    "landscape-format",
+    "color",
+    "movement",
+    "slow"
+  ],
+  "keywords": [
+    "Nosferatu, eine Symphonie des Grauens",
+    "1922",
+    "excerpt"
+  ],
+  "collections": [
+    "earlyfilm"
+  ],
+  "demos": [
+    "face-mesh",
+    "face-expression"
+  ],
+  "creators": [
+    {
+      "name": "F. W. Murnau",
+      "role": "director"
+    },
+    {
+      "name": "Max Schreck",
+      "role": "performer"
+    }
+  ],
+  "date": "1922",
+  "source": {
+    "url": "https://commons.wikimedia.org/wiki/File:Nosferatu_(1922).webm",
+    "origin": "https://commons.wikimedia.org/wiki/File:Nosferatu_(1922).webm",
+    "archive": "Friedrich Wilhelm Murnau Foundation (2006 restoration) / Wikimedia Commons",
+    "retrieved": "2026-11-27",
+    "via": null
+  },
+  "rights": {
+    "status": "public-domain",
+    "license": "PD-old-70-expired",
+    "license_url": "https://commons.wikimedia.org/wiki/Template:PD-old-70-expired",
+    "credit": "F. W. Murnau, 1922. Nosferatu, eine Symphonie des Grauens. Excerpt 420–437 s. Friedrich Wilhelm Murnau Foundation (2006 restoration) / Wikimedia Commons. Public domain.",
+    "notes": "Public domain in the US and in the EU (authors died before 1956). Source: the 2006 Murnau Foundation restoration, as hosted on Wikimedia Commons; picture only, no score. Excerpt cut at 420–437 s from the 480p VP9 transcode; audio removed."
+  },
+  "files": {
+    "media": {
+      "path": "media.webm",
+      "type": "video/webm",
+      "bytes": 1038640,
+      "sha256": "1a37fed3767cafa0d7cccf4b635f7e4b41061c60809ceb586fb65b1207e5bd1f",
+      "duration": 17.017,
+      "width": 640,
+      "height": 480,
+      "fps": 17.98,
+      "motion_curve": [
+        3.28,
+        3.95,
+        9.05,
+        3.77,
+        4.53,
+        4.35,
+        12.45,
+        6.29,
+        3.91,
+        5.07,
+        4.37,
+        4.36,
+        3.42,
+        5.15,
+        2.9,
+        3.81
+      ]
+    },
+    "proxy": {
+      "path": "proxy.webm",
+      "type": "video/webm",
+      "bytes": 566150,
+      "sha256": "95ef0ebad0438a6e7b7b87f5c6da65e48e4df4f41186d1588a3f3d741cf5fb1b"
+    },
+    "poster": {
+      "path": "poster.webp",
+      "type": "image/webp",
+      "bytes": 30858,
+      "sha256": "ba341222fd376fb8266e673b96e55adbc8b96dd819f54c8951f2fe8508dafd54",
+      "width": 640,
+      "height": 480
+    },
+    "thumb": {
+      "path": "thumb.webp",
+      "type": "image/webp",
+      "bytes": 24610,
+      "sha256": "2dc6ae43a6af877b67cb746876b9f5772e537be4b1e816bfdd62127eeb3529eb",
+      "width": 480,
+      "height": 480
+    },
+    "original": {
+      "path": "original.webm",
+      "type": "video/webm",
+      "bytes": 1038640,
+      "sha256": "1a37fed3767cafa0d7cccf4b635f7e4b41061c60809ceb586fb65b1207e5bd1f",
+      "kept": true
+    }
+  },
+  "provenance": [
+    {
+      "step": "obtained",
+      "from": "https://commons.wikimedia.org/wiki/File:Nosferatu_(1922).webm",
+      "date": "2026-11-27",
+      "sha256": "1a37fed3767cafa0d7cccf4b635f7e4b41061c60809ceb586fb65b1207e5bd1f"
+    },
+    {
+      "step": "derived",
+      "file": "media.webm",
+      "tool": "copy (web-ready source)",
+      "args": "cp nosferatu-1922-knock-grins.webm media.webm",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "derived",
+      "file": "proxy.webm",
+      "tool": "ffmpeg 9.1",
+      "args": "-vf fps=15,scale='min(768,iw)':-2 -c:v libvpx-vp9 -crf 35 -b:v 0 -row-mt 1 -cpu-used 4 -an",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "derived",
+      "file": "poster.webp",
+      "tool": "ffmpeg 9.1 + Pillow",
+      "args": "-ss 1.7 -frames:v 1 -> webp",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "derived",
+      "file": "thumb.webp",
+      "tool": "Pillow",
+      "args": "center-crop 480x480 webp",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "probe 1.0",
+      "model": "ffprobe+pillow+trimesh",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "scenes 1.0",
+      "model": "ffmpeg-scene+silence",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "flow 1.0",
+      "model": "ffmpeg-rawgray-flow",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "audio 1.0",
+      "model": "ffmpeg-pcm+onset-bpm",
+      "date": "2026-11-27"
+    }
+  ],
+  "added": "2026-11-27",
+  "updated": "2026-11-27",
+  "proposed": {
+    "scenes": {
+      "analyzer": "scenes",
+      "version": "1.0",
+      "confidence": 0.85,
+      "date": "2026-11-27",
+      "clips": [
+        {
+          "n": 1,
+          "title": "Clip 01 (0.0s–3.6s)",
+          "summary": "Segment 1 from 0.0s to 3.6s.",
+          "tags": [],
+          "demos": [],
+          "in": 0.0,
+          "out": 3.56,
+          "file": "clips/01.webm",
+          "thumb": "clips/01.thumb.webp"
+        },
+        {
+          "n": 2,
+          "title": "Clip 02 (3.6s–7.6s)",
+          "summary": "Segment 2 from 3.6s to 7.6s.",
+          "tags": [],
+          "demos": [],
+          "in": 3.56,
+          "out": 7.56,
+          "file": "clips/02.webm",
+          "thumb": "clips/02.thumb.webp"
+        },
+        {
+          "n": 3,
+          "title": "Clip 03 (7.6s–17.0s)",
+          "summary": "Segment 3 from 7.6s to 17.0s.",
+          "tags": [],
+          "demos": [],
+          "in": 7.56,
+          "out": 17.02,
+          "file": "clips/03.webm",
+          "thumb": "clips/03.thumb.webp"
+        }
+      ],
+      "scene_cuts": [
+        0.06,
+        3.56,
+        7.56
+      ]
+    },
+    "flow": {
+      "analyzer": "flow",
+      "version": "1.0",
+      "confidence": 0.85,
+      "date": "2026-11-27",
+      "tags": [],
+      "mean_motion": 5.04,
+      "border_motion": 4.61
+    }
+  }
+}

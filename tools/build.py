@@ -512,6 +512,15 @@ def generate_llms_txt(
             "When generating code (HTML, p5.js, Three.js, shaders, notebooks) or embedding media from",
             "Mediathèque, **always include the item's `credit` line in a code comment or caption**.",
             "",
+            "## 7. Rights Are Assessed Under US Law",
+            "",
+            "Mediathèque is a US-based teaching archive. `public-domain` means public domain in the United States.",
+            "Some items (license `PD-US-expired`, keyword `US public domain only`) are still protected elsewhere,",
+            "for example films by authors who died after 1955 in life+70 countries; their `rights.notes` say where",
+            "and until when. Users outside the US are responsible for checking the law where they live.",
+            "Works still in copyright anywhere are kept to short excerpts (about 30 seconds or less), picture only,",
+            "without later scores or soundtracks. To ask for removal, open an issue at https://github.com/languel/mediatheque/issues.",
+            "",
         ]
     )
     return "\n".join(lines)

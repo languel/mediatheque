@@ -1,0 +1,239 @@
+{
+  "id": "achmed-1926-flying-horse",
+  "title": "Die Abenteuer des Prinzen Achmed (The Adventures of Prince Achmed) (1926) · Achmed on the flying horse",
+  "kind": "video",
+  "status": "published",
+  "summary": "Prince Achmed rides the magic horse through a starry sky. Public domain in the US only.",
+  "description": "A 22-second excerpt (676–698 s) of Die Abenteuer des Prinzen Achmed (The Adventures of Prince Achmed) (1926), for teaching. Public domain in the United States only (published 1926; US copyright expired 1 January 2022). Still protected in Germany, the EU and other countries with life+70 terms until the end of 2051 (Lotte Reiniger died 1981). Users outside the US must check the law where they live. Source: reconstruction from a BFI tinted print, as hosted on English Wikipedia; picture only, no score, no intertitles.",
+  "tags": [
+    "person",
+    "animal",
+    "silhouette",
+    "movement",
+    "tinted",
+    "color",
+    "early-film",
+    "animation",
+    "archival",
+    "silent",
+    "short",
+    "landscape-format",
+    "cuts",
+    "fast"
+  ],
+  "keywords": [
+    "Die Abenteuer des Prinzen Achmed",
+    "1926",
+    "excerpt",
+    "US public domain only"
+  ],
+  "collections": [
+    "earlyfilm"
+  ],
+  "demos": [
+    "segmentation",
+    "tracking",
+    "optical-flow"
+  ],
+  "creators": [
+    {
+      "name": "Lotte Reiniger",
+      "role": "director"
+    }
+  ],
+  "date": "1926",
+  "source": {
+    "url": "https://en.wikipedia.org/wiki/File:The_Adventures_of_Prince_Achmed_(1926).webm",
+    "origin": "https://en.wikipedia.org/wiki/File:The_Adventures_of_Prince_Achmed_(1926).webm",
+    "archive": "BFI National Archive (tinted print) / English Wikipedia",
+    "retrieved": "2026-11-27",
+    "via": null
+  },
+  "rights": {
+    "status": "public-domain",
+    "license": "PD-US-expired",
+    "license_url": "https://en.wikipedia.org/wiki/Template:PD-US-expired",
+    "credit": "Lotte Reiniger, 1926. Die Abenteuer des Prinzen Achmed (The Adventures of Prince Achmed). Excerpt 676–698 s. BFI National Archive (tinted print) / English Wikipedia. Public domain in the United States.",
+    "notes": "Public domain in the United States only (published 1926; US copyright expired 1 January 2022). Still protected in Germany, the EU and other countries with life+70 terms until the end of 2051 (Lotte Reiniger died 1981). Users outside the US must check the law where they live. Source: reconstruction from a BFI tinted print, as hosted on English Wikipedia; picture only, no score, no intertitles. Excerpt cut at 676–698 s from the 480p VP9 transcode; audio removed."
+  },
+  "files": {
+    "media": {
+      "path": "media.webm",
+      "type": "video/webm",
+      "bytes": 1498085,
+      "sha256": "f100973e0fa81daf8848c6bb670198f01d081523c75602f0bf768d606e5e2aca",
+      "duration": 22.0,
+      "width": 630,
+      "height": 480,
+      "fps": 24.0,
+      "motion_curve": [
+        23.08,
+        21.52,
+        25.4,
+        20.4,
+        28.15,
+        29.25,
+        29.44,
+        25.57,
+        21.48,
+        22.2,
+        12.21,
+        7.86,
+        17.83,
+        25.85,
+        2.79,
+        14.08
+      ]
+    },
+    "proxy": {
+      "path": "proxy.webm",
+      "type": "video/webm",
+      "bytes": 771869,
+      "sha256": "f8df0eaf359af57bfec36766a7b3f9d897c7519070002226131ca09a4ad7108e"
+    },
+    "poster": {
+      "path": "poster.webp",
+      "type": "image/webp",
+      "bytes": 20106,
+      "sha256": "fe62fda919fd7d1d93f9ce9dfe2bcdb9c4542ff30436635f01625b0539865dbe",
+      "width": 630,
+      "height": 480
+    },
+    "thumb": {
+      "path": "thumb.webp",
+      "type": "image/webp",
+      "bytes": 13958,
+      "sha256": "ea41daf5e7da18987d8ecc648206dcb11cd7b45cb32c3fe00c470ed13e4baa40",
+      "width": 480,
+      "height": 480
+    },
+    "original": {
+      "path": "original.webm",
+      "type": "video/webm",
+      "bytes": 1498085,
+      "sha256": "f100973e0fa81daf8848c6bb670198f01d081523c75602f0bf768d606e5e2aca",
+      "kept": true
+    }
+  },
+  "provenance": [
+    {
+      "step": "obtained",
+      "from": "https://en.wikipedia.org/wiki/File:The_Adventures_of_Prince_Achmed_(1926).webm",
+      "date": "2026-11-27",
+      "sha256": "f100973e0fa81daf8848c6bb670198f01d081523c75602f0bf768d606e5e2aca"
+    },
+    {
+      "step": "derived",
+      "file": "media.webm",
+      "tool": "copy (web-ready source)",
+      "args": "cp achmed-1926-flying-horse.webm media.webm",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "derived",
+      "file": "proxy.webm",
+      "tool": "ffmpeg 9.1",
+      "args": "-vf fps=15,scale='min(768,iw)':-2 -c:v libvpx-vp9 -crf 35 -b:v 0 -row-mt 1 -cpu-used 4 -an",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "derived",
+      "file": "poster.webp",
+      "tool": "ffmpeg 9.1 + Pillow",
+      "args": "-ss 2.2 -frames:v 1 -> webp",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "derived",
+      "file": "thumb.webp",
+      "tool": "Pillow",
+      "args": "center-crop 480x480 webp",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "probe 1.0",
+      "model": "ffprobe+pillow+trimesh",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "scenes 1.0",
+      "model": "ffmpeg-scene+silence",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "flow 1.0",
+      "model": "ffmpeg-rawgray-flow",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "audio 1.0",
+      "model": "ffmpeg-pcm+onset-bpm",
+      "date": "2026-11-27"
+    }
+  ],
+  "added": "2026-11-27",
+  "updated": "2026-11-27",
+  "proposed": {
+    "scenes": {
+      "analyzer": "scenes",
+      "version": "1.0",
+      "confidence": 0.85,
+      "date": "2026-11-27",
+      "clips": [
+        {
+          "n": 1,
+          "title": "Clip 01 (0.0s–16.5s)",
+          "summary": "Segment 1 from 0.0s to 16.5s.",
+          "tags": [],
+          "demos": [],
+          "in": 0.0,
+          "out": 16.46,
+          "file": "clips/01.webm",
+          "thumb": "clips/01.thumb.webp"
+        },
+        {
+          "n": 2,
+          "title": "Clip 02 (16.5s–19.5s)",
+          "summary": "Segment 2 from 16.5s to 19.5s.",
+          "tags": [],
+          "demos": [],
+          "in": 16.46,
+          "out": 19.5,
+          "file": "clips/02.webm",
+          "thumb": "clips/02.thumb.webp"
+        },
+        {
+          "n": 3,
+          "title": "Clip 03 (19.5s–22.0s)",
+          "summary": "Segment 3 from 19.5s to 22.0s.",
+          "tags": [],
+          "demos": [],
+          "in": 19.5,
+          "out": 22.0,
+          "file": "clips/03.webm",
+          "thumb": "clips/03.thumb.webp"
+        }
+      ],
+      "scene_cuts": [
+        0.42,
+        16.46,
+        19.5
+      ]
+    },
+    "flow": {
+      "analyzer": "flow",
+      "version": "1.0",
+      "confidence": 0.85,
+      "date": "2026-11-27",
+      "tags": [
+        "moving-camera"
+      ],
+      "mean_motion": 20.53,
+      "border_motion": 17.74
+    }
+  }
+}

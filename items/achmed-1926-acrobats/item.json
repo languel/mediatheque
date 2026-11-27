@@ -1,0 +1,193 @@
+{
+  "id": "achmed-1926-acrobats",
+  "title": "Die Abenteuer des Prinzen Achmed (The Adventures of Prince Achmed) (1926) · Acrobats at the Caliph's birthday",
+  "kind": "video",
+  "status": "published",
+  "summary": "Silhouette acrobats stack into a human tower before the palace. Public domain in the US only.",
+  "description": "A 22-second excerpt (313–335 s) of Die Abenteuer des Prinzen Achmed (The Adventures of Prince Achmed) (1926), for teaching. Public domain in the United States only (published 1926; US copyright expired 1 January 2022). Still protected in Germany, the EU and other countries with life+70 terms until the end of 2051 (Lotte Reiniger died 1981). Users outside the US must check the law where they live. Source: reconstruction from a BFI tinted print, as hosted on English Wikipedia; picture only, no score, no intertitles.",
+  "tags": [
+    "person",
+    "group",
+    "fullbody",
+    "silhouette",
+    "side",
+    "movement",
+    "jump",
+    "tinted",
+    "color",
+    "early-film",
+    "animation",
+    "archival",
+    "silent",
+    "short",
+    "landscape-format",
+    "static-camera"
+  ],
+  "keywords": [
+    "Die Abenteuer des Prinzen Achmed",
+    "1926",
+    "excerpt",
+    "US public domain only"
+  ],
+  "collections": [
+    "earlyfilm"
+  ],
+  "demos": [
+    "segmentation",
+    "motion-trails",
+    "optical-flow"
+  ],
+  "creators": [
+    {
+      "name": "Lotte Reiniger",
+      "role": "director"
+    }
+  ],
+  "date": "1926",
+  "source": {
+    "url": "https://en.wikipedia.org/wiki/File:The_Adventures_of_Prince_Achmed_(1926).webm",
+    "origin": "https://en.wikipedia.org/wiki/File:The_Adventures_of_Prince_Achmed_(1926).webm",
+    "archive": "BFI National Archive (tinted print) / English Wikipedia",
+    "retrieved": "2026-11-27",
+    "via": null
+  },
+  "rights": {
+    "status": "public-domain",
+    "license": "PD-US-expired",
+    "license_url": "https://en.wikipedia.org/wiki/Template:PD-US-expired",
+    "credit": "Lotte Reiniger, 1926. Die Abenteuer des Prinzen Achmed (The Adventures of Prince Achmed). Excerpt 313–335 s. BFI National Archive (tinted print) / English Wikipedia. Public domain in the United States.",
+    "notes": "Public domain in the United States only (published 1926; US copyright expired 1 January 2022). Still protected in Germany, the EU and other countries with life+70 terms until the end of 2051 (Lotte Reiniger died 1981). Users outside the US must check the law where they live. Source: reconstruction from a BFI tinted print, as hosted on English Wikipedia; picture only, no score, no intertitles. Excerpt cut at 313–335 s from the 480p VP9 transcode; audio removed."
+  },
+  "files": {
+    "media": {
+      "path": "media.webm",
+      "type": "video/webm",
+      "bytes": 1303769,
+      "sha256": "406615f283e8a9172d6642b9925a28a4c5d5899ff742b557d875b41a1947d9a3",
+      "duration": 22.0,
+      "width": 630,
+      "height": 480,
+      "fps": 24.0,
+      "motion_curve": [
+        10.17,
+        4.67,
+        13.52,
+        6.8,
+        5.2,
+        9.82,
+        10.55,
+        11.62,
+        9.89,
+        6.74,
+        8.22,
+        10.32,
+        9.82,
+        8.94,
+        11.72,
+        8.31
+      ]
+    },
+    "proxy": {
+      "path": "proxy.webm",
+      "type": "video/webm",
+      "bytes": 672741,
+      "sha256": "6e04e873d76faa44e06dc0791baaba26442fc5bb98414b31c1c37fbaf1b85a53"
+    },
+    "poster": {
+      "path": "poster.webp",
+      "type": "image/webp",
+      "bytes": 20610,
+      "sha256": "a5da52a574de63e545ddfe98aa1588ea415bd86c7d4b1beb29eabbeb6ca73ee9",
+      "width": 630,
+      "height": 480
+    },
+    "thumb": {
+      "path": "thumb.webp",
+      "type": "image/webp",
+      "bytes": 12096,
+      "sha256": "04a0e0f0e4ff17b24abdacf8148702b4f407c651be78d1a118151d4625a8bcdc",
+      "width": 480,
+      "height": 480
+    },
+    "original": {
+      "path": "original.webm",
+      "type": "video/webm",
+      "bytes": 1303769,
+      "sha256": "406615f283e8a9172d6642b9925a28a4c5d5899ff742b557d875b41a1947d9a3",
+      "kept": true
+    }
+  },
+  "provenance": [
+    {
+      "step": "obtained",
+      "from": "https://en.wikipedia.org/wiki/File:The_Adventures_of_Prince_Achmed_(1926).webm",
+      "date": "2026-11-27",
+      "sha256": "406615f283e8a9172d6642b9925a28a4c5d5899ff742b557d875b41a1947d9a3"
+    },
+    {
+      "step": "derived",
+      "file": "media.webm",
+      "tool": "copy (web-ready source)",
+      "args": "cp achmed-1926-acrobats.webm media.webm",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "derived",
+      "file": "proxy.webm",
+      "tool": "ffmpeg 9.1",
+      "args": "-vf fps=15,scale='min(768,iw)':-2 -c:v libvpx-vp9 -crf 35 -b:v 0 -row-mt 1 -cpu-used 4 -an",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "derived",
+      "file": "poster.webp",
+      "tool": "ffmpeg 9.1 + Pillow",
+      "args": "-ss 2.2 -frames:v 1 -> webp",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "derived",
+      "file": "thumb.webp",
+      "tool": "Pillow",
+      "args": "center-crop 480x480 webp",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "probe 1.0",
+      "model": "ffprobe+pillow+trimesh",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "scenes 1.0",
+      "model": "ffmpeg-scene+silence",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "flow 1.0",
+      "model": "ffmpeg-rawgray-flow",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "audio 1.0",
+      "model": "ffmpeg-pcm+onset-bpm",
+      "date": "2026-11-27"
+    }
+  ],
+  "added": "2026-11-27",
+  "updated": "2026-11-27",
+  "proposed": {
+    "flow": {
+      "analyzer": "flow",
+      "version": "1.0",
+      "confidence": 0.85,
+      "date": "2026-11-27",
+      "tags": [],
+      "mean_motion": 9.16,
+      "border_motion": 7.47
+    }
+  }
+}

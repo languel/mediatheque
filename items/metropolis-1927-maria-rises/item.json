@@ -1,0 +1,229 @@
+{
+  "id": "metropolis-1927-maria-rises",
+  "title": "Metropolis (1927) · Maria rises and opens her veil",
+  "kind": "video",
+  "status": "published",
+  "summary": "The false Maria rises from a glass vessel on stage and spreads her veil. Public domain in the US only.",
+  "description": "A 15-second excerpt (5291–5306 s) of Metropolis (1927), for teaching. Public domain in the United States only (published 1927; US copyright expired 1 January 2023). Still protected in Germany, the EU and other countries with life+70 terms until the end of 2046 (Fritz Lang died 1976). Users outside the US must check the law where they live. Source: the 2010 Murnau Foundation restoration (Masters of Cinema), as hosted on English Wikipedia; picture only, no score, no intertitles.",
+  "tags": [
+    "person",
+    "single",
+    "fullbody",
+    "front",
+    "dance",
+    "movement",
+    "slow",
+    "bw",
+    "silent",
+    "early-film",
+    "archival",
+    "short",
+    "landscape-format",
+    "cuts"
+  ],
+  "keywords": [
+    "Metropolis",
+    "1927",
+    "excerpt",
+    "US public domain only"
+  ],
+  "collections": [
+    "earlyfilm"
+  ],
+  "demos": [
+    "pose",
+    "segmentation"
+  ],
+  "creators": [
+    {
+      "name": "Fritz Lang",
+      "role": "director"
+    },
+    {
+      "name": "Brigitte Helm",
+      "role": "performer"
+    }
+  ],
+  "date": "1927",
+  "source": {
+    "url": "https://en.wikipedia.org/wiki/File:Metropolis_(1927).webm",
+    "origin": "https://en.wikipedia.org/wiki/File:Metropolis_(1927).webm",
+    "archive": "Friedrich Wilhelm Murnau Foundation (2010 restoration) / English Wikipedia",
+    "retrieved": "2026-11-27",
+    "via": null
+  },
+  "rights": {
+    "status": "public-domain",
+    "license": "PD-US-expired",
+    "license_url": "https://en.wikipedia.org/wiki/Template:PD-US-expired",
+    "credit": "Fritz Lang, 1927. Metropolis. Excerpt 5291–5306 s. Friedrich Wilhelm Murnau Foundation (2010 restoration) / English Wikipedia. Public domain in the United States.",
+    "notes": "Public domain in the United States only (published 1927; US copyright expired 1 January 2023). Still protected in Germany, the EU and other countries with life+70 terms until the end of 2046 (Fritz Lang died 1976). Users outside the US must check the law where they live. Source: the 2010 Murnau Foundation restoration (Masters of Cinema), as hosted on English Wikipedia; picture only, no score, no intertitles. Excerpt cut at 5291–5306 s from the 480p VP9 transcode; audio removed."
+  },
+  "files": {
+    "media": {
+      "path": "media.webm",
+      "type": "video/webm",
+      "bytes": 703806,
+      "sha256": "a05b5399ae65f8aed00662641c7bf4e1a6d52bde1ba5b654e602206b93a88a10",
+      "duration": 15.0,
+      "width": 640,
+      "height": 480,
+      "fps": 24.0,
+      "motion_curve": [
+        1.8,
+        2.37,
+        1.83,
+        2.06,
+        1.56,
+        14.95,
+        22.13,
+        12.88,
+        4.77,
+        2.02,
+        2.28,
+        11.25,
+        1.82,
+        1.72,
+        1.94,
+        2.68
+      ]
+    },
+    "proxy": {
+      "path": "proxy.webm",
+      "type": "video/webm",
+      "bytes": 380732,
+      "sha256": "c07c452d1dc89836c49d9ec928bcd513eda88850e4f629d9f0dda22f456a7469"
+    },
+    "poster": {
+      "path": "poster.webp",
+      "type": "image/webp",
+      "bytes": 34176,
+      "sha256": "c53ad74402f43beb154abdb8f7a9b4eef836e7f63c8c91f9b3dfef6448417722",
+      "width": 640,
+      "height": 480
+    },
+    "thumb": {
+      "path": "thumb.webp",
+      "type": "image/webp",
+      "bytes": 29308,
+      "sha256": "0b3180e18ed7a7bea5caab3eb73b6bf5c271a17b6d9d0de15510f41ec3092409",
+      "width": 480,
+      "height": 480
+    },
+    "original": {
+      "path": "original.webm",
+      "type": "video/webm",
+      "bytes": 703806,
+      "sha256": "a05b5399ae65f8aed00662641c7bf4e1a6d52bde1ba5b654e602206b93a88a10",
+      "kept": true
+    }
+  },
+  "provenance": [
+    {
+      "step": "obtained",
+      "from": "https://en.wikipedia.org/wiki/File:Metropolis_(1927).webm",
+      "date": "2026-11-27",
+      "sha256": "a05b5399ae65f8aed00662641c7bf4e1a6d52bde1ba5b654e602206b93a88a10"
+    },
+    {
+      "step": "derived",
+      "file": "media.webm",
+      "tool": "copy (web-ready source)",
+      "args": "cp metropolis-1927-maria-rises.webm media.webm",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "derived",
+      "file": "proxy.webm",
+      "tool": "ffmpeg 9.1",
+      "args": "-vf fps=15,scale='min(768,iw)':-2 -c:v libvpx-vp9 -crf 35 -b:v 0 -row-mt 1 -cpu-used 4 -an",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "derived",
+      "file": "poster.webp",
+      "tool": "ffmpeg 9.1 + Pillow",
+      "args": "-ss 1.5 -frames:v 1 -> webp",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "derived",
+      "file": "thumb.webp",
+      "tool": "Pillow",
+      "args": "center-crop 480x480 webp",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "probe 1.0",
+      "model": "ffprobe+pillow+trimesh",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "scenes 1.0",
+      "model": "ffmpeg-scene+silence",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "flow 1.0",
+      "model": "ffmpeg-rawgray-flow",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "audio 1.0",
+      "model": "ffmpeg-pcm+onset-bpm",
+      "date": "2026-11-27"
+    }
+  ],
+  "added": "2026-11-27",
+  "updated": "2026-11-27",
+  "proposed": {
+    "scenes": {
+      "analyzer": "scenes",
+      "version": "1.0",
+      "confidence": 0.85,
+      "date": "2026-11-27",
+      "clips": [
+        {
+          "n": 1,
+          "title": "Clip 01 (0.0s–5.7s)",
+          "summary": "Segment 1 from 0.0s to 5.7s.",
+          "tags": [],
+          "demos": [],
+          "in": 0.0,
+          "out": 5.71,
+          "file": "clips/01.webm",
+          "thumb": "clips/01.thumb.webp"
+        },
+        {
+          "n": 2,
+          "title": "Clip 02 (5.7s–15.0s)",
+          "summary": "Segment 2 from 5.7s to 15.0s.",
+          "tags": [],
+          "demos": [],
+          "in": 5.71,
+          "out": 15.0,
+          "file": "clips/02.webm",
+          "thumb": "clips/02.thumb.webp"
+        }
+      ],
+      "scene_cuts": [
+        0.04,
+        5.71,
+        6.75
+      ]
+    },
+    "flow": {
+      "analyzer": "flow",
+      "version": "1.0",
+      "confidence": 0.85,
+      "date": "2026-11-27",
+      "tags": [],
+      "mean_motion": 5.66,
+      "border_motion": 4.01
+    }
+  }
+}
