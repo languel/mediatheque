@@ -5,7 +5,7 @@
 > `Access-Control-Allow-Origin: *` so any browser sketch, Genereti node, p5.js
 > canvas, Three.js scene, or student assignment can stream or download by stable URL.
 
-Published inventory: 118 items (15 animation, 17 image, 39 model, 6 sdf, 7 splat, 34 video) and 18 clips.
+Published inventory: 139 items (15 animation, 21 audio, 17 image, 39 model, 6 sdf, 7 splat, 34 video) and 18 clips.
 
 ## 1. Machine-Readable Indexes (Never Scrape HTML)
 

@@ -1,0 +1,126 @@
+{
+  "id": "synth-kick",
+  "title": "Kick drum",
+  "kind": "audio",
+  "status": "published",
+  "summary": "A synthesized kick: a sine whose pitch falls from 155 Hz to 45 Hz, with a click. One-shot.",
+  "description": "A synthesized kick: a sine whose pitch falls from 155 Hz to 45 Hz, with a click. One-shot. Made from numbers by tools/synth_samples.py (no recordings). For looping and sampling, use original.wav: the mp3 adds a little silence at the start.",
+  "tags": [
+    "percussion",
+    "one-shot",
+    "mono",
+    "generated",
+    "short"
+  ],
+  "keywords": [
+    "drum",
+    "kick",
+    "bass drum",
+    "synthesized"
+  ],
+  "collections": [
+    "sound",
+    "synth"
+  ],
+  "demos": [
+    "beat"
+  ],
+  "creators": [
+    {
+      "name": "Mediathèque (tools/synth_samples.py)",
+      "role": "synthesis"
+    }
+  ],
+  "date": "2026",
+  "source": {
+    "url": "https://github.com/languel/mediatheque/blob/main/tools/synth_samples.py",
+    "origin": "tools/synth_samples.py",
+    "archive": "Mediathèque",
+    "retrieved": "2026-11-27",
+    "via": null
+  },
+  "rights": {
+    "status": "public-domain",
+    "license": "CC0-1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit": "Kick drum. Synthesized for Mediathèque, 2026. CC0.",
+    "notes": "Made for this archive from code; dedicated to the public domain (CC0 1.0)."
+  },
+  "files": {
+    "media": {
+      "path": "media.mp3",
+      "type": "audio/mpeg",
+      "bytes": 15717,
+      "sha256": "6af1298baaf1556444b2747293c8212d071a33a5b7d8b1a347546feb96943685",
+      "duration": 0.6
+    },
+    "original": {
+      "path": "original.wav",
+      "type": "audio/wav",
+      "bytes": 52964,
+      "sha256": "4e132db310c7fd3ba686a88272d1ad1775da865c3414c50c90edcb2022edf8f6",
+      "kept": true
+    },
+    "poster": {
+      "path": "poster.webp",
+      "type": "image/webp",
+      "bytes": 13680,
+      "sha256": "dad345fb57e0af5dcee44300d0ea54acc7a296c305ad2485fdc0556df0fb45ce",
+      "width": 960,
+      "height": 540
+    },
+    "thumb": {
+      "path": "thumb.webp",
+      "type": "image/webp",
+      "bytes": 7500,
+      "sha256": "ffbbac18aab9da00c92c8f4b9988632384ce25d67c9ccf074454498a5a875f49",
+      "width": 480,
+      "height": 480
+    }
+  },
+  "provenance": [
+    {
+      "step": "obtained",
+      "from": "https://github.com/languel/mediatheque/blob/main/tools/synth_samples.py",
+      "date": "2026-11-27",
+      "sha256": "4e132db310c7fd3ba686a88272d1ad1775da865c3414c50c90edcb2022edf8f6"
+    },
+    {
+      "step": "derived",
+      "file": "media.mp3",
+      "tool": "ffmpeg 9.1",
+      "args": "-vn -c:a libmp3lame -b:a 192k",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "probe 1.0",
+      "model": "ffprobe+pillow+trimesh",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "scenes 1.0",
+      "model": "ffmpeg-scene+silence",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "audio 1.0",
+      "model": "ffmpeg-pcm+onset-bpm",
+      "date": "2026-11-27"
+    }
+  ],
+  "added": "2026-11-27",
+  "updated": "2026-11-27",
+  "proposed": {
+    "audio": {
+      "analyzer": "audio",
+      "version": "1.0",
+      "confidence": 0.85,
+      "date": "2026-11-27",
+      "tags": [],
+      "rms": 0.2686
+    }
+  }
+}

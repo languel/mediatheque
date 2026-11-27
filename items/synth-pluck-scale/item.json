@@ -1,0 +1,132 @@
+{
+  "id": "synth-pluck-scale",
+  "title": "Plucked strings, C major scale",
+  "kind": "audio",
+  "status": "published",
+  "summary": "Karplus–Strong plucked strings playing C major from C3 to C4, a note every half second.",
+  "description": "Karplus–Strong plucked strings playing C major from C3 to C4, a note every half second. Made from numbers by tools/synth_samples.py (no recordings). For looping and sampling, use original.wav: the mp3 adds a little silence at the start.",
+  "tags": [
+    "music",
+    "tonal",
+    "mono",
+    "generated",
+    "short",
+    "tempo-mid"
+  ],
+  "keywords": [
+    "Karplus-Strong",
+    "pluck",
+    "scale",
+    "C major",
+    "synthesized"
+  ],
+  "collections": [
+    "sound",
+    "synth"
+  ],
+  "demos": [
+    "granular",
+    "beat"
+  ],
+  "creators": [
+    {
+      "name": "Mediathèque (tools/synth_samples.py)",
+      "role": "synthesis"
+    }
+  ],
+  "date": "2026",
+  "source": {
+    "url": "https://github.com/languel/mediatheque/blob/main/tools/synth_samples.py",
+    "origin": "tools/synth_samples.py",
+    "archive": "Mediathèque",
+    "retrieved": "2026-11-27",
+    "via": null
+  },
+  "rights": {
+    "status": "public-domain",
+    "license": "CC0-1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit": "Plucked strings, C major scale. Synthesized for Mediathèque, 2026. CC0.",
+    "notes": "Made for this archive from code; dedicated to the public domain (CC0 1.0)."
+  },
+  "files": {
+    "media": {
+      "path": "media.mp3",
+      "type": "audio/mpeg",
+      "bytes": 145493,
+      "sha256": "d0b4dda3796af9b7ee8be757babd5ed3668624b02927682bc980ca7d78e5a893",
+      "duration": 6.0
+    },
+    "original": {
+      "path": "original.wav",
+      "type": "audio/wav",
+      "bytes": 529244,
+      "sha256": "f80535ef33ff8d836e78421e3071e7f69252b6f1edca25cfa7f909cbc7aca259",
+      "kept": true
+    },
+    "poster": {
+      "path": "poster.webp",
+      "type": "image/webp",
+      "bytes": 13562,
+      "sha256": "d3e958baa613b6f014a0070138c402a4299506d8795a979e22a00db9e8c633b5",
+      "width": 960,
+      "height": 540
+    },
+    "thumb": {
+      "path": "thumb.webp",
+      "type": "image/webp",
+      "bytes": 6242,
+      "sha256": "df1e9cb097dbe5959aa5c5779861b409a9a68d3e339c0aaccd59a67932a202ac",
+      "width": 480,
+      "height": 480
+    }
+  },
+  "provenance": [
+    {
+      "step": "obtained",
+      "from": "https://github.com/languel/mediatheque/blob/main/tools/synth_samples.py",
+      "date": "2026-11-27",
+      "sha256": "f80535ef33ff8d836e78421e3071e7f69252b6f1edca25cfa7f909cbc7aca259"
+    },
+    {
+      "step": "derived",
+      "file": "media.mp3",
+      "tool": "ffmpeg 9.1",
+      "args": "-vn -c:a libmp3lame -b:a 192k",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "probe 1.0",
+      "model": "ffprobe+pillow+trimesh",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "scenes 1.0",
+      "model": "ffmpeg-scene+silence",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "audio 1.0",
+      "model": "ffmpeg-pcm+onset-bpm",
+      "date": "2026-11-27"
+    }
+  ],
+  "added": "2026-11-27",
+  "updated": "2026-11-27",
+  "bpm": 120.0,
+  "proposed": {
+    "audio": {
+      "analyzer": "audio",
+      "version": "1.0",
+      "confidence": 0.85,
+      "date": "2026-11-27",
+      "tags": [
+        "steady-beat"
+      ],
+      "rms": 0.1146
+    }
+  }
+}

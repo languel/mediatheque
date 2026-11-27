@@ -1,0 +1,126 @@
+{
+  "id": "synth-pink-noise",
+  "title": "Pink noise",
+  "kind": "audio",
+  "status": "published",
+  "summary": "5 seconds of pink noise: equal energy in every octave, falling 3 dB per octave. Loops seamlessly.",
+  "description": "5 seconds of pink noise: equal energy in every octave, falling 3 dB per octave. Loops seamlessly. Made from numbers by tools/synth_samples.py (no recordings). For looping and sampling, use original.wav: the mp3 adds a little silence at the start.",
+  "tags": [
+    "noise",
+    "loop",
+    "mono",
+    "generated",
+    "short"
+  ],
+  "keywords": [
+    "noise",
+    "pink noise",
+    "synthesized"
+  ],
+  "collections": [
+    "sound",
+    "synth"
+  ],
+  "demos": [
+    "audio-reactive",
+    "convolution"
+  ],
+  "creators": [
+    {
+      "name": "Mediathèque (tools/synth_samples.py)",
+      "role": "synthesis"
+    }
+  ],
+  "date": "2026",
+  "source": {
+    "url": "https://github.com/languel/mediatheque/blob/main/tools/synth_samples.py",
+    "origin": "tools/synth_samples.py",
+    "archive": "Mediathèque",
+    "retrieved": "2026-11-27",
+    "via": null
+  },
+  "rights": {
+    "status": "public-domain",
+    "license": "CC0-1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit": "Pink noise. Synthesized for Mediathèque, 2026. CC0.",
+    "notes": "Made for this archive from code; dedicated to the public domain (CC0 1.0)."
+  },
+  "files": {
+    "media": {
+      "path": "media.mp3",
+      "type": "audio/mpeg",
+      "bytes": 121670,
+      "sha256": "71faa33d2b438f2e968e80871e282551f675e80d43197f7dbfda4b3276adb4e3",
+      "duration": 5.0
+    },
+    "original": {
+      "path": "original.wav",
+      "type": "audio/wav",
+      "bytes": 441044,
+      "sha256": "2f0c3fd31be71851717d5dd874a4e06d31d08181cc8dd9d58a72bd8a92dd3e70",
+      "kept": true
+    },
+    "poster": {
+      "path": "poster.webp",
+      "type": "image/webp",
+      "bytes": 18864,
+      "sha256": "a214bec5f7e6f43e4a26a21dc5422c5bfc385f40d8651445ab1a46351e42dbbb",
+      "width": 960,
+      "height": 540
+    },
+    "thumb": {
+      "path": "thumb.webp",
+      "type": "image/webp",
+      "bytes": 8784,
+      "sha256": "5c4974745b2791df319e7276c2175677bcb28704f0969add9a91359740369927",
+      "width": 480,
+      "height": 480
+    }
+  },
+  "provenance": [
+    {
+      "step": "obtained",
+      "from": "https://github.com/languel/mediatheque/blob/main/tools/synth_samples.py",
+      "date": "2026-11-27",
+      "sha256": "2f0c3fd31be71851717d5dd874a4e06d31d08181cc8dd9d58a72bd8a92dd3e70"
+    },
+    {
+      "step": "derived",
+      "file": "media.mp3",
+      "tool": "ffmpeg 9.1",
+      "args": "-vn -c:a libmp3lame -b:a 192k",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "probe 1.0",
+      "model": "ffprobe+pillow+trimesh",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "scenes 1.0",
+      "model": "ffmpeg-scene+silence",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "audio 1.0",
+      "model": "ffmpeg-pcm+onset-bpm",
+      "date": "2026-11-27"
+    }
+  ],
+  "added": "2026-11-27",
+  "updated": "2026-11-27",
+  "proposed": {
+    "audio": {
+      "analyzer": "audio",
+      "version": "1.0",
+      "confidence": 0.85,
+      "date": "2026-11-27",
+      "tags": [],
+      "rms": 0.1839
+    }
+  }
+}

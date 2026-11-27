@@ -1,0 +1,125 @@
+{
+  "id": "synth-snare",
+  "title": "Snare drum",
+  "kind": "audio",
+  "status": "published",
+  "summary": "A synthesized snare: two tones and a burst of high-passed noise. One-shot.",
+  "description": "A synthesized snare: two tones and a burst of high-passed noise. One-shot. Made from numbers by tools/synth_samples.py (no recordings). For looping and sampling, use original.wav: the mp3 adds a little silence at the start.",
+  "tags": [
+    "percussion",
+    "one-shot",
+    "mono",
+    "generated",
+    "short"
+  ],
+  "keywords": [
+    "drum",
+    "snare",
+    "synthesized"
+  ],
+  "collections": [
+    "sound",
+    "synth"
+  ],
+  "demos": [
+    "beat"
+  ],
+  "creators": [
+    {
+      "name": "Mediathèque (tools/synth_samples.py)",
+      "role": "synthesis"
+    }
+  ],
+  "date": "2026",
+  "source": {
+    "url": "https://github.com/languel/mediatheque/blob/main/tools/synth_samples.py",
+    "origin": "tools/synth_samples.py",
+    "archive": "Mediathèque",
+    "retrieved": "2026-11-27",
+    "via": null
+  },
+  "rights": {
+    "status": "public-domain",
+    "license": "CC0-1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit": "Snare drum. Synthesized for Mediathèque, 2026. CC0.",
+    "notes": "Made for this archive from code; dedicated to the public domain (CC0 1.0)."
+  },
+  "files": {
+    "media": {
+      "path": "media.mp3",
+      "type": "audio/mpeg",
+      "bytes": 11329,
+      "sha256": "8371b9d12ade24d552ea7a1bb779bffc4937b087e08438a4e6f50cd25a19cf3b",
+      "duration": 0.4
+    },
+    "original": {
+      "path": "original.wav",
+      "type": "audio/wav",
+      "bytes": 35324,
+      "sha256": "5f5ac2269a32ea2ba222caedaa69fced91962ab69a875099999125495c8aae27",
+      "kept": true
+    },
+    "poster": {
+      "path": "poster.webp",
+      "type": "image/webp",
+      "bytes": 7772,
+      "sha256": "1d130d850836e3256f2f8706fe40be21f0556d36023e3f9242cf2c369e26d358",
+      "width": 960,
+      "height": 540
+    },
+    "thumb": {
+      "path": "thumb.webp",
+      "type": "image/webp",
+      "bytes": 3938,
+      "sha256": "3716e55452d6a4af73a9bfaec4a4b10e1451d74ce352d57cdb4386b6160f1dac",
+      "width": 480,
+      "height": 480
+    }
+  },
+  "provenance": [
+    {
+      "step": "obtained",
+      "from": "https://github.com/languel/mediatheque/blob/main/tools/synth_samples.py",
+      "date": "2026-11-27",
+      "sha256": "5f5ac2269a32ea2ba222caedaa69fced91962ab69a875099999125495c8aae27"
+    },
+    {
+      "step": "derived",
+      "file": "media.mp3",
+      "tool": "ffmpeg 9.1",
+      "args": "-vn -c:a libmp3lame -b:a 192k",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "probe 1.0",
+      "model": "ffprobe+pillow+trimesh",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "scenes 1.0",
+      "model": "ffmpeg-scene+silence",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "audio 1.0",
+      "model": "ffmpeg-pcm+onset-bpm",
+      "date": "2026-11-27"
+    }
+  ],
+  "added": "2026-11-27",
+  "updated": "2026-11-27",
+  "proposed": {
+    "audio": {
+      "analyzer": "audio",
+      "version": "1.0",
+      "confidence": 0.85,
+      "date": "2026-11-27",
+      "tags": [],
+      "rms": 0.0379
+    }
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "id": "synth-fm-bell",
+  "title": "FM bell, C5",
+  "kind": "audio",
+  "status": "published",
+  "summary": "A two-operator FM bell at C5 (523 Hz), modulator at 1.4 times the carrier, the brightness fading faster than the sound. 4 s.",
+  "description": "A two-operator FM bell at C5 (523 Hz), modulator at 1.4 times the carrier, the brightness fading faster than the sound. 4 s. Made from numbers by tools/synth_samples.py (no recordings). For looping and sampling, use original.wav: the mp3 adds a little silence at the start.",
+  "tags": [
+    "one-shot",
+    "tonal",
+    "mono",
+    "generated",
+    "short"
+  ],
+  "keywords": [
+    "FM synthesis",
+    "bell",
+    "C5",
+    "synthesized"
+  ],
+  "collections": [
+    "sound",
+    "synth"
+  ],
+  "demos": [
+    "granular",
+    "midi"
+  ],
+  "creators": [
+    {
+      "name": "Mediathèque (tools/synth_samples.py)",
+      "role": "synthesis"
+    }
+  ],
+  "date": "2026",
+  "source": {
+    "url": "https://github.com/languel/mediatheque/blob/main/tools/synth_samples.py",
+    "origin": "tools/synth_samples.py",
+    "archive": "Mediathèque",
+    "retrieved": "2026-11-27",
+    "via": null
+  },
+  "rights": {
+    "status": "public-domain",
+    "license": "CC0-1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit": "FM bell, C5. Synthesized for Mediathèque, 2026. CC0.",
+    "notes": "Made for this archive from code; dedicated to the public domain (CC0 1.0)."
+  },
+  "files": {
+    "media": {
+      "path": "media.mp3",
+      "type": "audio/mpeg",
+      "bytes": 97846,
+      "sha256": "eae1e5d2b736af0c59c46a35ff99094ea2fc00a5a59f0c9c2e73442a2a45212f",
+      "duration": 4.0
+    },
+    "original": {
+      "path": "original.wav",
+      "type": "audio/wav",
+      "bytes": 352844,
+      "sha256": "f5db81be19a7d9a1dea2678f8355c9b8335a5ba4c0726e418c601ade9a203a69",
+      "kept": true
+    },
+    "poster": {
+      "path": "poster.webp",
+      "type": "image/webp",
+      "bytes": 4768,
+      "sha256": "9b188d094419f5d7a99b457a84c0b89eb598f72e55dee310d205fd34d318b821",
+      "width": 960,
+      "height": 540
+    },
+    "thumb": {
+      "path": "thumb.webp",
+      "type": "image/webp",
+      "bytes": 2688,
+      "sha256": "37fd3ee9602715937ffae018e93cfc79ee8b583f18628e124f951c5eb4f19a38",
+      "width": 480,
+      "height": 480
+    }
+  },
+  "provenance": [
+    {
+      "step": "obtained",
+      "from": "https://github.com/languel/mediatheque/blob/main/tools/synth_samples.py",
+      "date": "2026-11-27",
+      "sha256": "f5db81be19a7d9a1dea2678f8355c9b8335a5ba4c0726e418c601ade9a203a69"
+    },
+    {
+      "step": "derived",
+      "file": "media.mp3",
+      "tool": "ffmpeg 9.1",
+      "args": "-vn -c:a libmp3lame -b:a 192k",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "probe 1.0",
+      "model": "ffprobe+pillow+trimesh",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "scenes 1.0",
+      "model": "ffmpeg-scene+silence",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "audio 1.0",
+      "model": "ffmpeg-pcm+onset-bpm",
+      "date": "2026-11-27"
+    }
+  ],
+  "added": "2026-11-27",
+  "updated": "2026-11-27",
+  "proposed": {
+    "scenes": {
+      "analyzer": "scenes",
+      "version": "1.0",
+      "confidence": 0.85,
+      "date": "2026-11-27",
+      "clips": [
+        {
+          "n": 1,
+          "title": "Clip 01 (0.0s–3.5s)",
+          "summary": "Segment 1 from 0.0s to 3.5s.",
+          "tags": [],
+          "demos": [],
+          "in": 0.0,
+          "out": 3.48,
+          "file": "clips/01.webm",
+          "thumb": "clips/01.thumb.webp"
+        },
+        {
+          "n": 2,
+          "title": "Clip 02 (3.5s–4.0s)",
+          "summary": "Segment 2 from 3.5s to 4.0s.",
+          "tags": [],
+          "demos": [],
+          "in": 3.48,
+          "out": 4.0,
+          "file": "clips/02.webm",
+          "thumb": "clips/02.thumb.webp"
+        }
+      ],
+      "silence_splits": [
+        3.48
+      ]
+    },
+    "audio": {
+      "analyzer": "audio",
+      "version": "1.0",
+      "confidence": 0.85,
+      "date": "2026-11-27",
+      "tags": [],
+      "rms": 0.1934
+    }
+  }
+}

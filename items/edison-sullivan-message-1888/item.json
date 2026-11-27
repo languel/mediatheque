@@ -1,0 +1,165 @@
+{
+  "id": "edison-sullivan-message-1888",
+  "title": "Arthur Sullivan's message to Edison (wax cylinder, 1888)",
+  "kind": "audio",
+  "status": "published",
+  "summary": "Arthur Sullivan's after-dinner message to Edison, spoken into a phonograph in London, 5 October 1888.",
+  "description": "Recorded by George Gouraud at a phonograph party in London: Sullivan, astonished and a little frightened by the invention, says so. 1 min 34 s of speech on a wax cylinder. From the Thomas Edison National Historical Park.",
+  "tags": [
+    "speech",
+    "voice",
+    "archival",
+    "mono",
+    "noise"
+  ],
+  "keywords": [
+    "Edison",
+    "phonograph",
+    "wax cylinder",
+    "Arthur Sullivan",
+    "speech"
+  ],
+  "collections": [
+    "sound"
+  ],
+  "demos": [
+    "speech-to-text",
+    "granular",
+    "convolution"
+  ],
+  "creators": [
+    {
+      "name": "George Gouraud",
+      "role": "recordist"
+    },
+    {
+      "name": "Arthur Sullivan",
+      "role": "speaker"
+    }
+  ],
+  "date": "1888-10-05",
+  "source": {
+    "url": "https://commons.wikimedia.org/wiki/File:Arthur_Sullivan_-_wax_cylinder_recording.ogg",
+    "origin": "https://commons.wikimedia.org/wiki/File:Arthur_Sullivan_-_wax_cylinder_recording.ogg",
+    "archive": "Thomas Edison National Historical Park / Wikimedia Commons",
+    "retrieved": "2026-11-27",
+    "via": null
+  },
+  "rights": {
+    "status": "public-domain",
+    "license": "PD-US-expired",
+    "license_url": "https://commons.wikimedia.org/wiki/Template:PD-US-expired",
+    "credit": "George Gouraud, 1888. Arthur Sullivan's message to Edison. Thomas Edison National Historical Park / Wikimedia Commons. Public domain.",
+    "notes": "Public domain. Used in the Artist Model Studio sound lessons."
+  },
+  "files": {
+    "media": {
+      "path": "media.mp3",
+      "type": "audio/mpeg",
+      "bytes": 2261412,
+      "sha256": "8defbb15103dd3e5140386bb034d9ec76e8b6eb8838723d8d24aeeb87e0c73aa",
+      "duration": 94.171
+    },
+    "original": {
+      "path": "original.ogg",
+      "type": "audio/ogg",
+      "bytes": 668459,
+      "sha256": "6409cb50832f3c156ad417980e282c68535c7ac41b22e3ada552f3a3a68a6883",
+      "kept": true
+    },
+    "poster": {
+      "path": "poster.webp",
+      "type": "image/webp",
+      "bytes": 15216,
+      "sha256": "09010d4ef2b9659f9f7c16261b4f898190c75629fa5a6180118ad02ad541f7cf",
+      "width": 960,
+      "height": 540
+    },
+    "thumb": {
+      "path": "thumb.webp",
+      "type": "image/webp",
+      "bytes": 7886,
+      "sha256": "897c546637c1ea3f0bf2534dca780cb0eb7fb8db0121e8e5a437be9b69fcdf5f",
+      "width": 480,
+      "height": 480
+    }
+  },
+  "provenance": [
+    {
+      "step": "obtained",
+      "from": "https://commons.wikimedia.org/wiki/File:Arthur_Sullivan_-_wax_cylinder_recording.ogg",
+      "date": "2026-11-27",
+      "sha256": "6409cb50832f3c156ad417980e282c68535c7ac41b22e3ada552f3a3a68a6883"
+    },
+    {
+      "step": "derived",
+      "file": "media.mp3",
+      "tool": "ffmpeg 9.1",
+      "args": "-vn -c:a libmp3lame -b:a 192k",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "probe 1.0",
+      "model": "ffprobe+pillow+trimesh",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "scenes 1.0",
+      "model": "ffmpeg-scene+silence",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "audio 1.0",
+      "model": "ffmpeg-pcm+onset-bpm",
+      "date": "2026-11-27"
+    }
+  ],
+  "added": "2026-11-27",
+  "updated": "2026-11-27",
+  "proposed": {
+    "scenes": {
+      "analyzer": "scenes",
+      "version": "1.0",
+      "confidence": 0.85,
+      "date": "2026-11-27",
+      "clips": [
+        {
+          "n": 1,
+          "title": "Clip 01 (0.0s–91.3s)",
+          "summary": "Segment 1 from 0.0s to 91.3s.",
+          "tags": [],
+          "demos": [],
+          "in": 0.0,
+          "out": 91.26,
+          "file": "clips/01.webm",
+          "thumb": "clips/01.thumb.webp"
+        },
+        {
+          "n": 2,
+          "title": "Clip 02 (91.3s–94.2s)",
+          "summary": "Segment 2 from 91.3s to 94.2s.",
+          "tags": [],
+          "demos": [],
+          "in": 91.26,
+          "out": 94.17,
+          "file": "clips/02.webm",
+          "thumb": "clips/02.thumb.webp"
+        }
+      ],
+      "silence_splits": [
+        91.26
+      ]
+    },
+    "audio": {
+      "analyzer": "audio",
+      "version": "1.0",
+      "confidence": 0.85,
+      "date": "2026-11-27",
+      "tags": [],
+      "rms": 0.0885
+    }
+  }
+}

@@ -1,0 +1,175 @@
+{
+  "id": "voyager-jupiter-magnetic-waves-1979",
+  "title": "Voyager: Jupiter's magnetic field as sound (1979)",
+  "kind": "audio",
+  "status": "published",
+  "summary": "Plasma waves recorded by Voyager as it passed Jupiter in March 1979, as sound: the first 2 minutes.",
+  "description": "The audio track of NASA's 'Jupiter Magnetic Waves' video (first 2 minutes, mono), extracted for the Artist Model Studio sound lessons.",
+  "tags": [
+    "sfx",
+    "field-recording",
+    "archival",
+    "mono",
+    "drone"
+  ],
+  "keywords": [
+    "Voyager",
+    "Jupiter",
+    "magnetosphere",
+    "plasma waves",
+    "sonification"
+  ],
+  "collections": [
+    "sound",
+    "space"
+  ],
+  "demos": [
+    "sonification",
+    "granular",
+    "audio-reactive"
+  ],
+  "creators": [
+    {
+      "name": "NASA/JPL-Caltech",
+      "role": "producer"
+    }
+  ],
+  "date": "1979",
+  "source": {
+    "url": "https://commons.wikimedia.org/wiki/File:Jupiter_Magnetic_Waves.webm",
+    "origin": "https://commons.wikimedia.org/wiki/File:Jupiter_Magnetic_Waves.webm",
+    "archive": "NASA / Wikimedia Commons (audio extracted from the video)",
+    "retrieved": "2026-11-27",
+    "via": null
+  },
+  "rights": {
+    "status": "public-domain",
+    "license": "PD-USGov-NASA",
+    "license_url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-NASA",
+    "credit": "NASA/JPL-Caltech, 1979. Voyager. Wikimedia Commons. Public domain.",
+    "notes": "Public domain. Audio extracted from the Commons video for the Artist Model Studio sound lessons."
+  },
+  "files": {
+    "media": {
+      "path": "media.mp3",
+      "type": "audio/mpeg",
+      "bytes": 960428,
+      "sha256": "331bcc7434a8492eee3b1dc68dc3218947ffa95491987b39036870d23d5db86f",
+      "duration": 120.0
+    },
+    "original": {
+      "path": "original.mp3",
+      "type": "audio/mpeg",
+      "bytes": 960428,
+      "sha256": "331bcc7434a8492eee3b1dc68dc3218947ffa95491987b39036870d23d5db86f",
+      "kept": true
+    },
+    "poster": {
+      "path": "poster.webp",
+      "type": "image/webp",
+      "bytes": 15856,
+      "sha256": "386f47d34f733528ca8c6bae16ad240db523d7692f0c2bf349adbbeda61ba025",
+      "width": 960,
+      "height": 540
+    },
+    "thumb": {
+      "path": "thumb.webp",
+      "type": "image/webp",
+      "bytes": 7432,
+      "sha256": "5869b2fc2c55da68c6b83edfbfabd40fbbbe7ff6c34de7dceb8b45045da34116",
+      "width": 480,
+      "height": 480
+    }
+  },
+  "provenance": [
+    {
+      "step": "obtained",
+      "from": "https://commons.wikimedia.org/wiki/File:Jupiter_Magnetic_Waves.webm",
+      "date": "2026-11-27",
+      "sha256": "331bcc7434a8492eee3b1dc68dc3218947ffa95491987b39036870d23d5db86f"
+    },
+    {
+      "step": "derived",
+      "file": "media.mp3",
+      "tool": "copy",
+      "args": "cp mp3",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "probe 1.0",
+      "model": "ffprobe+pillow+trimesh",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "scenes 1.0",
+      "model": "ffmpeg-scene+silence",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "audio 1.0",
+      "model": "ffmpeg-pcm+onset-bpm",
+      "date": "2026-11-27"
+    }
+  ],
+  "added": "2026-11-27",
+  "updated": "2026-11-27",
+  "proposed": {
+    "scenes": {
+      "analyzer": "scenes",
+      "version": "1.0",
+      "confidence": 0.85,
+      "date": "2026-11-27",
+      "clips": [
+        {
+          "n": 1,
+          "title": "Clip 01 (0.0s–3.9s)",
+          "summary": "Segment 1 from 0.0s to 3.9s.",
+          "tags": [],
+          "demos": [],
+          "in": 0.0,
+          "out": 3.89,
+          "file": "clips/01.webm",
+          "thumb": "clips/01.thumb.webp"
+        },
+        {
+          "n": 2,
+          "title": "Clip 02 (3.9s–8.2s)",
+          "summary": "Segment 2 from 3.9s to 8.2s.",
+          "tags": [],
+          "demos": [],
+          "in": 3.89,
+          "out": 8.19,
+          "file": "clips/02.webm",
+          "thumb": "clips/02.thumb.webp"
+        },
+        {
+          "n": 3,
+          "title": "Clip 03 (8.2s–120.0s)",
+          "summary": "Segment 3 from 8.2s to 120.0s.",
+          "tags": [],
+          "demos": [],
+          "in": 8.19,
+          "out": 120.0,
+          "file": "clips/03.webm",
+          "thumb": "clips/03.thumb.webp"
+        }
+      ],
+      "silence_splits": [
+        3.89,
+        8.19,
+        119.6
+      ]
+    },
+    "audio": {
+      "analyzer": "audio",
+      "version": "1.0",
+      "confidence": 0.85,
+      "date": "2026-11-27",
+      "tags": [],
+      "rms": 0.0246
+    }
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "id": "synth-brown-noise",
+  "title": "Brown noise",
+  "kind": "audio",
+  "status": "published",
+  "summary": "5 seconds of brown (red) noise: falling 6 dB per octave, a deep rumble. Loops seamlessly.",
+  "description": "5 seconds of brown (red) noise: falling 6 dB per octave, a deep rumble. Loops seamlessly. Made from numbers by tools/synth_samples.py (no recordings). For looping and sampling, use original.wav: the mp3 adds a little silence at the start.",
+  "tags": [
+    "noise",
+    "loop",
+    "mono",
+    "generated",
+    "short",
+    "drone"
+  ],
+  "keywords": [
+    "noise",
+    "brown noise",
+    "red noise",
+    "synthesized"
+  ],
+  "collections": [
+    "sound",
+    "synth"
+  ],
+  "demos": [
+    "audio-reactive"
+  ],
+  "creators": [
+    {
+      "name": "Mediathèque (tools/synth_samples.py)",
+      "role": "synthesis"
+    }
+  ],
+  "date": "2026",
+  "source": {
+    "url": "https://github.com/languel/mediatheque/blob/main/tools/synth_samples.py",
+    "origin": "tools/synth_samples.py",
+    "archive": "Mediathèque",
+    "retrieved": "2026-11-27",
+    "via": null
+  },
+  "rights": {
+    "status": "public-domain",
+    "license": "CC0-1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit": "Brown noise. Synthesized for Mediathèque, 2026. CC0.",
+    "notes": "Made for this archive from code; dedicated to the public domain (CC0 1.0)."
+  },
+  "files": {
+    "media": {
+      "path": "media.mp3",
+      "type": "audio/mpeg",
+      "bytes": 121670,
+      "sha256": "424456f482d77b0221dd555604fc06175c17f561b473b5796db9fae86719f371",
+      "duration": 5.0
+    },
+    "original": {
+      "path": "original.wav",
+      "type": "audio/wav",
+      "bytes": 441044,
+      "sha256": "43ee4d1f17da55bef97eb1c155e2f72888a426458bb433abdbecd6aa4b17c2c3",
+      "kept": true
+    },
+    "poster": {
+      "path": "poster.webp",
+      "type": "image/webp",
+      "bytes": 14828,
+      "sha256": "76c862e98f85829a377725d88fa9b6c4628221bafd92198b4c6478f8f3ac688a",
+      "width": 960,
+      "height": 540
+    },
+    "thumb": {
+      "path": "thumb.webp",
+      "type": "image/webp",
+      "bytes": 7734,
+      "sha256": "db359587e080f44009128f3d2aeddd0cd3fae90d5078fd619f0be059cb53fb40",
+      "width": 480,
+      "height": 480
+    }
+  },
+  "provenance": [
+    {
+      "step": "obtained",
+      "from": "https://github.com/languel/mediatheque/blob/main/tools/synth_samples.py",
+      "date": "2026-11-27",
+      "sha256": "43ee4d1f17da55bef97eb1c155e2f72888a426458bb433abdbecd6aa4b17c2c3"
+    },
+    {
+      "step": "derived",
+      "file": "media.mp3",
+      "tool": "ffmpeg 9.1",
+      "args": "-vn -c:a libmp3lame -b:a 192k",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "probe 1.0",
+      "model": "ffprobe+pillow+trimesh",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "scenes 1.0",
+      "model": "ffmpeg-scene+silence",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "audio 1.0",
+      "model": "ffmpeg-pcm+onset-bpm",
+      "date": "2026-11-27"
+    }
+  ],
+  "added": "2026-11-27",
+  "updated": "2026-11-27",
+  "proposed": {
+    "audio": {
+      "analyzer": "audio",
+      "version": "1.0",
+      "confidence": 0.85,
+      "date": "2026-11-27",
+      "tags": [],
+      "rms": 0.331
+    }
+  }
+}

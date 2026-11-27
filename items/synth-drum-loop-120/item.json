@@ -1,0 +1,132 @@
+{
+  "id": "synth-drum-loop-120",
+  "title": "Drum loop, 120 bpm",
+  "kind": "audio",
+  "status": "published",
+  "summary": "Two bars at 120 bpm, exactly 4 seconds: kick on 1 and 3, snare on 2 and 4, eighth-note hats. Seamless.",
+  "description": "Two bars at 120 bpm, exactly 4 seconds: kick on 1 and 3, snare on 2 and 4, eighth-note hats. Seamless. Made from numbers by tools/synth_samples.py (no recordings). For looping and sampling, use original.wav: the mp3 adds a little silence at the start.",
+  "tags": [
+    "percussion",
+    "loop",
+    "steady-beat",
+    "tempo-mid",
+    "mono",
+    "generated",
+    "short"
+  ],
+  "keywords": [
+    "drum loop",
+    "120 bpm",
+    "4/4",
+    "synthesized"
+  ],
+  "collections": [
+    "sound",
+    "synth"
+  ],
+  "demos": [
+    "beat",
+    "loop"
+  ],
+  "creators": [
+    {
+      "name": "Mediathèque (tools/synth_samples.py)",
+      "role": "synthesis"
+    }
+  ],
+  "date": "2026",
+  "source": {
+    "url": "https://github.com/languel/mediatheque/blob/main/tools/synth_samples.py",
+    "origin": "tools/synth_samples.py",
+    "archive": "Mediathèque",
+    "retrieved": "2026-11-27",
+    "via": null
+  },
+  "rights": {
+    "status": "public-domain",
+    "license": "CC0-1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit": "Drum loop, 120 bpm. Synthesized for Mediathèque, 2026. CC0.",
+    "notes": "Made for this archive from code; dedicated to the public domain (CC0 1.0)."
+  },
+  "files": {
+    "media": {
+      "path": "media.mp3",
+      "type": "audio/mpeg",
+      "bytes": 97846,
+      "sha256": "a82ee12ce21a0d0713822f068d0918e8da43aab90cb25d87344956e139febefc",
+      "duration": 4.0
+    },
+    "original": {
+      "path": "original.wav",
+      "type": "audio/wav",
+      "bytes": 352844,
+      "sha256": "09de114c56c2b720de7bf4bd3e3eff9ea815afc5ca244256e5475086400e47f2",
+      "kept": true
+    },
+    "poster": {
+      "path": "poster.webp",
+      "type": "image/webp",
+      "bytes": 11510,
+      "sha256": "2160132958b7a555b51f892e4ea8646a2533192883e1436daec4eb6ee5df8783",
+      "width": 960,
+      "height": 540
+    },
+    "thumb": {
+      "path": "thumb.webp",
+      "type": "image/webp",
+      "bytes": 5760,
+      "sha256": "f714b5360e38ed9445db3ab8fd7f68c4103f28f59c2037f96e1b7ee9e1444a9c",
+      "width": 480,
+      "height": 480
+    }
+  },
+  "provenance": [
+    {
+      "step": "obtained",
+      "from": "https://github.com/languel/mediatheque/blob/main/tools/synth_samples.py",
+      "date": "2026-11-27",
+      "sha256": "09de114c56c2b720de7bf4bd3e3eff9ea815afc5ca244256e5475086400e47f2"
+    },
+    {
+      "step": "derived",
+      "file": "media.mp3",
+      "tool": "ffmpeg 9.1",
+      "args": "-vn -c:a libmp3lame -b:a 192k",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "probe 1.0",
+      "model": "ffprobe+pillow+trimesh",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "scenes 1.0",
+      "model": "ffmpeg-scene+silence",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "audio 1.0",
+      "model": "ffmpeg-pcm+onset-bpm",
+      "date": "2026-11-27"
+    }
+  ],
+  "added": "2026-11-27",
+  "updated": "2026-11-27",
+  "bpm": 120.0,
+  "proposed": {
+    "audio": {
+      "analyzer": "audio",
+      "version": "1.0",
+      "confidence": 0.85,
+      "date": "2026-11-27",
+      "tags": [
+        "steady-beat"
+      ],
+      "rms": 0.1193
+    }
+  }
+}

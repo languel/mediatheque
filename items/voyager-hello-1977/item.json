@@ -1,0 +1,167 @@
+{
+  "id": "voyager-hello-1977",
+  "title": "Voyager Golden Record: \"Hello from the children of planet Earth\" (1977)",
+  "kind": "audio",
+  "status": "published",
+  "summary": "The English greeting on the Voyager Golden Record, spoken by six-year-old Nick Sagan: 4 seconds.",
+  "description": "\"Hello from the children of planet Earth\", the English greeting on the Golden Record carried by Voyager 1 and 2 (1977). A short, clean voice sample for samplers and granular synthesis.",
+  "tags": [
+    "speech",
+    "voice",
+    "archival",
+    "mono",
+    "one-shot",
+    "short"
+  ],
+  "keywords": [
+    "Voyager",
+    "Golden Record",
+    "greeting",
+    "child's voice"
+  ],
+  "collections": [
+    "sound",
+    "space"
+  ],
+  "demos": [
+    "speech-to-text",
+    "granular",
+    "tts"
+  ],
+  "creators": [
+    {
+      "name": "Nick Sagan",
+      "role": "speaker"
+    },
+    {
+      "name": "NASA",
+      "role": "producer"
+    }
+  ],
+  "date": "1977",
+  "source": {
+    "url": "https://commons.wikimedia.org/wiki/File:Voyager_Golden_Record_greeting_in_English.ogg",
+    "origin": "https://commons.wikimedia.org/wiki/File:Voyager_Golden_Record_greeting_in_English.ogg",
+    "archive": "NASA / Wikimedia Commons",
+    "retrieved": "2026-11-27",
+    "via": null
+  },
+  "rights": {
+    "status": "public-domain",
+    "license": "PD-USGov-NASA",
+    "license_url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-NASA",
+    "credit": "Nick Sagan / NASA, 1977. Voyager Golden Record greeting in English. Wikimedia Commons. Public domain.",
+    "notes": "Public domain. Used in the Artist Model Studio sound lessons."
+  },
+  "files": {
+    "media": {
+      "path": "media.mp3",
+      "type": "audio/mpeg",
+      "bytes": 37197,
+      "sha256": "cc23b3f0f3cb072d46030573997dabed07b4ca40c78f155207c22dee94ccb0b5",
+      "duration": 4.331
+    },
+    "original": {
+      "path": "original.ogg",
+      "type": "audio/ogg",
+      "bytes": 14928,
+      "sha256": "437a7000d0d2fc06ed3f05db59aa227732b853cc63961f83e3cc618af849bf82",
+      "kept": true
+    },
+    "poster": {
+      "path": "poster.webp",
+      "type": "image/webp",
+      "bytes": 10260,
+      "sha256": "eba20b6bcb45a42edd7f29e27de4f962e6f76fc77d23b16b0a948a7d732e1b86",
+      "width": 960,
+      "height": 540
+    },
+    "thumb": {
+      "path": "thumb.webp",
+      "type": "image/webp",
+      "bytes": 5492,
+      "sha256": "bb4c073989dbb02367f0c081fff4d91194cd549c3699bd07a0e146ceed6b0465",
+      "width": 480,
+      "height": 480
+    }
+  },
+  "provenance": [
+    {
+      "step": "obtained",
+      "from": "https://commons.wikimedia.org/wiki/File:Voyager_Golden_Record_greeting_in_English.ogg",
+      "date": "2026-11-27",
+      "sha256": "437a7000d0d2fc06ed3f05db59aa227732b853cc63961f83e3cc618af849bf82"
+    },
+    {
+      "step": "derived",
+      "file": "media.mp3",
+      "tool": "ffmpeg 9.1",
+      "args": "-vn -c:a libmp3lame -b:a 192k",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "probe 1.0",
+      "model": "ffprobe+pillow+trimesh",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "scenes 1.0",
+      "model": "ffmpeg-scene+silence",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "audio 1.0",
+      "model": "ffmpeg-pcm+onset-bpm",
+      "date": "2026-11-27"
+    }
+  ],
+  "added": "2026-11-27",
+  "updated": "2026-11-27",
+  "proposed": {
+    "scenes": {
+      "analyzer": "scenes",
+      "version": "1.0",
+      "confidence": 0.85,
+      "date": "2026-11-27",
+      "clips": [
+        {
+          "n": 1,
+          "title": "Clip 01 (0.0s–3.7s)",
+          "summary": "Segment 1 from 0.0s to 3.7s.",
+          "tags": [],
+          "demos": [],
+          "in": 0.0,
+          "out": 3.69,
+          "file": "clips/01.webm",
+          "thumb": "clips/01.thumb.webp"
+        },
+        {
+          "n": 2,
+          "title": "Clip 02 (3.7s–4.3s)",
+          "summary": "Segment 2 from 3.7s to 4.3s.",
+          "tags": [],
+          "demos": [],
+          "in": 3.69,
+          "out": 4.33,
+          "file": "clips/02.webm",
+          "thumb": "clips/02.thumb.webp"
+        }
+      ],
+      "silence_splits": [
+        3.69
+      ]
+    },
+    "audio": {
+      "analyzer": "audio",
+      "version": "1.0",
+      "confidence": 0.85,
+      "date": "2026-11-27",
+      "tags": [],
+      "rms": 0.0953
+    }
+  },
+  "bpm": 136.4
+}

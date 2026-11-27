@@ -1,0 +1,165 @@
+{
+  "id": "insight-mars-impact-2021",
+  "title": "InSight: the sound of a meteoroid impact on Mars (2021)",
+  "kind": "audio",
+  "status": "published",
+  "summary": "A meteoroid striking Mars on 24 December 2021, heard by InSight's seismometer and sped up to be audible: 28 s.",
+  "description": "Seismic data from NASA's InSight lander, sonified: the vibration of a meteoroid impact about 3,500 km away, sped up so it falls in the range of hearing. NASA PIA25582.",
+  "tags": [
+    "sfx",
+    "field-recording",
+    "contemporary",
+    "mono",
+    "stereo"
+  ],
+  "keywords": [
+    "InSight",
+    "Mars",
+    "meteoroid",
+    "seismometer",
+    "sonification"
+  ],
+  "collections": [
+    "sound",
+    "space"
+  ],
+  "demos": [
+    "sonification",
+    "convolution",
+    "granular"
+  ],
+  "creators": [
+    {
+      "name": "NASA/JPL-Caltech/CNES/Imperial College London",
+      "role": "producer"
+    }
+  ],
+  "date": "2021-12-24",
+  "source": {
+    "url": "https://commons.wikimedia.org/wiki/File:NASA%E2%80%99s_InSight_Records_the_Sound_of_a_Martian_Impact_(PIA25582).wav",
+    "origin": "https://commons.wikimedia.org/wiki/File:NASA%E2%80%99s_InSight_Records_the_Sound_of_a_Martian_Impact_(PIA25582).wav",
+    "archive": "NASA / Wikimedia Commons",
+    "retrieved": "2026-11-27",
+    "via": null
+  },
+  "rights": {
+    "status": "public-domain",
+    "license": "PD-USGov-NASA",
+    "license_url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-NASA",
+    "credit": "NASA/JPL-Caltech/CNES/Imperial College London, 2021. InSight records the sound of a Martian impact (PIA25582). Wikimedia Commons. Public domain.",
+    "notes": "Public domain. Used in the Artist Model Studio sound lessons."
+  },
+  "files": {
+    "media": {
+      "path": "media.mp3",
+      "type": "audio/mpeg",
+      "bytes": 674030,
+      "sha256": "7da219a7fe27e0200f51a07e7df1ca6da954dd63e2fd16660323d2f71718483b",
+      "duration": 28.028
+    },
+    "original": {
+      "path": "original.wav",
+      "type": "audio/wav",
+      "bytes": 5391020,
+      "sha256": "06b284194622eee99c6f92d877e59f6b20c390345cfd2381bb9abd50aaea228c",
+      "kept": true
+    },
+    "poster": {
+      "path": "poster.webp",
+      "type": "image/webp",
+      "bytes": 15554,
+      "sha256": "4e7b4c04951525cf23eefe736f8ed6e5752933b178c71b7cfb0da75760648bbb",
+      "width": 960,
+      "height": 540
+    },
+    "thumb": {
+      "path": "thumb.webp",
+      "type": "image/webp",
+      "bytes": 7248,
+      "sha256": "ab37ea300868ce598d539e98912cb274be6db43e59f8a4d4fdfeab6e28806e41",
+      "width": 480,
+      "height": 480
+    }
+  },
+  "provenance": [
+    {
+      "step": "obtained",
+      "from": "https://commons.wikimedia.org/wiki/File:NASA%E2%80%99s_InSight_Records_the_Sound_of_a_Martian_Impact_(PIA25582).wav",
+      "date": "2026-11-27",
+      "sha256": "06b284194622eee99c6f92d877e59f6b20c390345cfd2381bb9abd50aaea228c"
+    },
+    {
+      "step": "derived",
+      "file": "media.mp3",
+      "tool": "ffmpeg 9.1",
+      "args": "-vn -c:a libmp3lame -b:a 192k",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "probe 1.0",
+      "model": "ffprobe+pillow+trimesh",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "scenes 1.0",
+      "model": "ffmpeg-scene+silence",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "audio 1.0",
+      "model": "ffmpeg-pcm+onset-bpm",
+      "date": "2026-11-27"
+    }
+  ],
+  "added": "2026-11-27",
+  "updated": "2026-11-27",
+  "proposed": {
+    "scenes": {
+      "analyzer": "scenes",
+      "version": "1.0",
+      "confidence": 0.85,
+      "date": "2026-11-27",
+      "clips": [
+        {
+          "n": 1,
+          "title": "Clip 01 (0.0s–27.4s)",
+          "summary": "Segment 1 from 0.0s to 27.4s.",
+          "tags": [],
+          "demos": [],
+          "in": 0.0,
+          "out": 27.41,
+          "file": "clips/01.webm",
+          "thumb": "clips/01.thumb.webp"
+        },
+        {
+          "n": 2,
+          "title": "Clip 02 (27.4s–28.0s)",
+          "summary": "Segment 2 from 27.4s to 28.0s.",
+          "tags": [],
+          "demos": [],
+          "in": 27.41,
+          "out": 28.03,
+          "file": "clips/02.webm",
+          "thumb": "clips/02.thumb.webp"
+        }
+      ],
+      "silence_splits": [
+        0.31,
+        1.61,
+        27.41
+      ]
+    },
+    "audio": {
+      "analyzer": "audio",
+      "version": "1.0",
+      "confidence": 0.85,
+      "date": "2026-11-27",
+      "tags": [],
+      "rms": 0.0526
+    }
+  },
+  "bpm": 150.0
+}

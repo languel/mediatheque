@@ -1,0 +1,101 @@
+{
+  "id": "synth-hihat",
+  "title": "Closed hi-hat",
+  "kind": "audio",
+  "status": "published",
+  "summary": "A synthesized closed hi-hat: six square waves at inharmonic frequencies and noise, high-passed, very short. One-shot.",
+  "description": "A synthesized closed hi-hat: six square waves at inharmonic frequencies and noise, high-passed, very short. One-shot. Made from numbers by tools/synth_samples.py (no recordings). For looping and sampling, use original.wav: the mp3 adds a little silence at the start.",
+  "tags": [
+    "percussion",
+    "one-shot",
+    "mono",
+    "generated",
+    "short",
+    "silent"
+  ],
+  "keywords": [
+    "drum",
+    "hi-hat",
+    "cymbal",
+    "synthesized"
+  ],
+  "collections": [
+    "sound",
+    "synth"
+  ],
+  "demos": [
+    "beat"
+  ],
+  "creators": [
+    {
+      "name": "Mediathèque (tools/synth_samples.py)",
+      "role": "synthesis"
+    }
+  ],
+  "date": "2026",
+  "source": {
+    "url": "https://github.com/languel/mediatheque/blob/main/tools/synth_samples.py",
+    "origin": "tools/synth_samples.py",
+    "archive": "Mediathèque",
+    "retrieved": "2026-11-27",
+    "via": null
+  },
+  "rights": {
+    "status": "public-domain",
+    "license": "CC0-1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit": "Closed hi-hat. Synthesized for Mediathèque, 2026. CC0.",
+    "notes": "Made for this archive from code; dedicated to the public domain (CC0 1.0)."
+  },
+  "files": {
+    "media": {
+      "path": "media.mp3",
+      "type": "audio/mpeg",
+      "bytes": 4432,
+      "sha256": "dfbe278b3ae9d9e2e7f5370db325a268802855b9243b19747a7ef42191f03053",
+      "duration": 0.12
+    },
+    "original": {
+      "path": "original.wav",
+      "type": "audio/wav",
+      "bytes": 10628,
+      "sha256": "4135353b7720ead69a4d27b5996e6c9e12b066d6c3955d9830aa5a588897d2fa",
+      "kept": true
+    }
+  },
+  "provenance": [
+    {
+      "step": "obtained",
+      "from": "https://github.com/languel/mediatheque/blob/main/tools/synth_samples.py",
+      "date": "2026-11-27",
+      "sha256": "4135353b7720ead69a4d27b5996e6c9e12b066d6c3955d9830aa5a588897d2fa"
+    },
+    {
+      "step": "derived",
+      "file": "media.mp3",
+      "tool": "ffmpeg 9.1",
+      "args": "-vn -c:a libmp3lame -b:a 192k",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "probe 1.0",
+      "model": "ffprobe+pillow+trimesh",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "scenes 1.0",
+      "model": "ffmpeg-scene+silence",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "audio 1.0",
+      "model": "ffmpeg-pcm+onset-bpm",
+      "date": "2026-11-27"
+    }
+  ],
+  "added": "2026-11-27",
+  "updated": "2026-11-27"
+}

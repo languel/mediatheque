@@ -1101,6 +1101,254 @@
       "credit": "Edison Manufacturing Co., 1892. Fencing. Wikimedia Commons. Public domain.",
       "strip_audio": true,
       "audio_note": "a music track added to a later video release"
+    },
+    {
+      "id": "edison-lost-chord-1888",
+      "title": "The Lost Chord (Edison cylinder, 1888)",
+      "creator": "George Gouraud",
+      "creator_role": "recordist",
+      "creators": [
+        {
+          "name": "George Gouraud",
+          "role": "recordist"
+        }
+      ],
+      "date": "1888",
+      "kind": "audio",
+      "era": "archival",
+      "tags": [
+        "music",
+        "archival",
+        "mono",
+        "tonal",
+        "noise"
+      ],
+      "demos": [
+        "granular",
+        "convolution",
+        "audio-reactive"
+      ],
+      "keywords": [
+        "Edison",
+        "phonograph",
+        "wax cylinder",
+        "Arthur Sullivan",
+        "cornet"
+      ],
+      "collections": [
+        "sound"
+      ],
+      "summary": "Arthur Sullivan's The Lost Chord on piano and cornet: one of the earliest surviving recordings of music.",
+      "description": "An Edison 'Perfected' Phonograph wax cylinder recorded by George Gouraud in London and played when the phonograph was shown to the London press on 14 August 1888; performers unknown. Heavy surface noise over the music. 2 min 7 s. From the Thomas Edison National Historical Park (US National Park Service).",
+      "archive": "Thomas Edison National Historical Park / Wikimedia Commons",
+      "origin_url": "https://commons.wikimedia.org/wiki/File:Edison_cylinder_Lost_Chord.ogg",
+      "commons_file": "File:Edison_cylinder_Lost_Chord.ogg",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Edison_cylinder_Lost_Chord.ogg",
+      "rights_status": "public-domain",
+      "license": "PD-US-expired",
+      "license_url": "https://commons.wikimedia.org/wiki/Template:PD-US-expired",
+      "credit": "George Gouraud, 1888. The Lost Chord (Edison cylinder). Thomas Edison National Historical Park / Wikimedia Commons. Public domain.",
+      "rights_notes": "Public domain. Used in the Artist Model Studio sound lessons."
+    },
+    {
+      "id": "edison-sullivan-message-1888",
+      "title": "Arthur Sullivan's message to Edison (wax cylinder, 1888)",
+      "creator": "George Gouraud",
+      "creator_role": "recordist",
+      "creators": [
+        {
+          "name": "George Gouraud",
+          "role": "recordist"
+        },
+        {
+          "name": "Arthur Sullivan",
+          "role": "speaker"
+        }
+      ],
+      "date": "1888-10-05",
+      "kind": "audio",
+      "era": "archival",
+      "tags": [
+        "speech",
+        "voice",
+        "archival",
+        "mono",
+        "noise"
+      ],
+      "demos": [
+        "speech-to-text",
+        "granular",
+        "convolution"
+      ],
+      "keywords": [
+        "Edison",
+        "phonograph",
+        "wax cylinder",
+        "Arthur Sullivan",
+        "speech"
+      ],
+      "collections": [
+        "sound"
+      ],
+      "summary": "Arthur Sullivan's after-dinner message to Edison, spoken into a phonograph in London, 5 October 1888.",
+      "description": "Recorded by George Gouraud at a phonograph party in London: Sullivan, astonished and a little frightened by the invention, says so. 1 min 34 s of speech on a wax cylinder. From the Thomas Edison National Historical Park.",
+      "archive": "Thomas Edison National Historical Park / Wikimedia Commons",
+      "origin_url": "https://commons.wikimedia.org/wiki/File:Arthur_Sullivan_-_wax_cylinder_recording.ogg",
+      "commons_file": "File:Arthur_Sullivan_-_wax_cylinder_recording.ogg",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Arthur_Sullivan_-_wax_cylinder_recording.ogg",
+      "rights_status": "public-domain",
+      "license": "PD-US-expired",
+      "license_url": "https://commons.wikimedia.org/wiki/Template:PD-US-expired",
+      "credit": "George Gouraud, 1888. Arthur Sullivan's message to Edison. Thomas Edison National Historical Park / Wikimedia Commons. Public domain.",
+      "rights_notes": "Public domain. Used in the Artist Model Studio sound lessons."
+    },
+    {
+      "id": "voyager-greetings-55-languages-1977",
+      "title": "Voyager Golden Record: greetings in 55 languages (1977)",
+      "creator": "NASA",
+      "creator_role": "producer",
+      "creators": [
+        {
+          "name": "NASA",
+          "role": "producer"
+        }
+      ],
+      "date": "1977",
+      "kind": "audio",
+      "era": "archival",
+      "tags": [
+        "speech",
+        "voice",
+        "archival",
+        "mono"
+      ],
+      "demos": [
+        "speech-to-text",
+        "granular",
+        "sonification"
+      ],
+      "keywords": [
+        "Voyager",
+        "Golden Record",
+        "greetings",
+        "languages"
+      ],
+      "collections": [
+        "sound",
+        "space"
+      ],
+      "summary": "Greetings in 55 languages from the Voyager Golden Record, from Akkadian to Wu, in the order they are on the record.",
+      "description": "The spoken greetings carried by Voyager 1 and 2 (1977), 4 min 25 s. Only NASA's own parts of the record are public domain; the record's music is under other rights and is not here.",
+      "archive": "NASA / Wikimedia Commons",
+      "origin_url": "https://commons.wikimedia.org/wiki/File:Voyager_Golden_Record_-_Greetings_In_55_Languages.mp3",
+      "commons_file": "File:Voyager_Golden_Record_-_Greetings_In_55_Languages.mp3",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Voyager_Golden_Record_-_Greetings_In_55_Languages.mp3",
+      "rights_status": "public-domain",
+      "license": "PD-USGov-NASA",
+      "license_url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-NASA",
+      "credit": "NASA, 1977. Voyager Golden Record: Greetings in 55 Languages. Wikimedia Commons. Public domain.",
+      "rights_notes": "Public domain. Used in the Artist Model Studio sound lessons."
+    },
+    {
+      "id": "voyager-hello-1977",
+      "title": "Voyager Golden Record: \"Hello from the children of planet Earth\" (1977)",
+      "creator": "Nick Sagan",
+      "creator_role": "speaker",
+      "creators": [
+        {
+          "name": "Nick Sagan",
+          "role": "speaker"
+        },
+        {
+          "name": "NASA",
+          "role": "producer"
+        }
+      ],
+      "date": "1977",
+      "kind": "audio",
+      "era": "archival",
+      "tags": [
+        "speech",
+        "voice",
+        "archival",
+        "mono",
+        "one-shot",
+        "short"
+      ],
+      "demos": [
+        "speech-to-text",
+        "granular",
+        "tts"
+      ],
+      "keywords": [
+        "Voyager",
+        "Golden Record",
+        "greeting",
+        "child's voice"
+      ],
+      "collections": [
+        "sound",
+        "space"
+      ],
+      "summary": "The English greeting on the Voyager Golden Record, spoken by six-year-old Nick Sagan: 4 seconds.",
+      "description": "\"Hello from the children of planet Earth\", the English greeting on the Golden Record carried by Voyager 1 and 2 (1977). A short, clean voice sample for samplers and granular synthesis.",
+      "archive": "NASA / Wikimedia Commons",
+      "origin_url": "https://commons.wikimedia.org/wiki/File:Voyager_Golden_Record_greeting_in_English.ogg",
+      "commons_file": "File:Voyager_Golden_Record_greeting_in_English.ogg",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Voyager_Golden_Record_greeting_in_English.ogg",
+      "rights_status": "public-domain",
+      "license": "PD-USGov-NASA",
+      "license_url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-NASA",
+      "credit": "Nick Sagan / NASA, 1977. Voyager Golden Record greeting in English. Wikimedia Commons. Public domain.",
+      "rights_notes": "Public domain. Used in the Artist Model Studio sound lessons."
+    },
+    {
+      "id": "insight-mars-impact-2021",
+      "title": "InSight: the sound of a meteoroid impact on Mars (2021)",
+      "creator": "NASA/JPL-Caltech/CNES/Imperial College London",
+      "creator_role": "producer",
+      "creators": [
+        {
+          "name": "NASA/JPL-Caltech/CNES/Imperial College London",
+          "role": "producer"
+        }
+      ],
+      "date": "2021-12-24",
+      "kind": "audio",
+      "era": "archival",
+      "tags": [
+        "sfx",
+        "field-recording",
+        "contemporary",
+        "mono"
+      ],
+      "demos": [
+        "sonification",
+        "convolution",
+        "granular"
+      ],
+      "keywords": [
+        "InSight",
+        "Mars",
+        "meteoroid",
+        "seismometer",
+        "sonification"
+      ],
+      "collections": [
+        "sound",
+        "space"
+      ],
+      "summary": "A meteoroid striking Mars on 24 December 2021, heard by InSight's seismometer and sped up to be audible: 28 s.",
+      "description": "Seismic data from NASA's InSight lander, sonified: the vibration of a meteoroid impact about 3,500 km away, sped up so it falls in the range of hearing. NASA PIA25582.",
+      "archive": "NASA / Wikimedia Commons",
+      "origin_url": "https://commons.wikimedia.org/wiki/File:NASA%E2%80%99s_InSight_Records_the_Sound_of_a_Martian_Impact_(PIA25582).wav",
+      "commons_file": "File:NASA%E2%80%99s_InSight_Records_the_Sound_of_a_Martian_Impact_(PIA25582).wav",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/3/38/NASA%E2%80%99s_InSight_Records_the_Sound_of_a_Martian_Impact_%28PIA25582%29.wav",
+      "rights_status": "public-domain",
+      "license": "PD-USGov-NASA",
+      "license_url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-NASA",
+      "credit": "NASA/JPL-Caltech/CNES/Imperial College London, 2021. InSight records the sound of a Martian impact (PIA25582). Wikimedia Commons. Public domain.",
+      "rights_notes": "Public domain. Used in the Artist Model Studio sound lessons."
     }
   ]
 }

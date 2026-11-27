@@ -1,0 +1,130 @@
+{
+  "id": "synth-drone-loop",
+  "title": "Drone loop, A minor",
+  "kind": "audio",
+  "status": "published",
+  "summary": "An A minor chord of detuned sawtooth waves through a slowly opening lowpass filter, stereo, 8 seconds. Seamless.",
+  "description": "An A minor chord of detuned sawtooth waves through a slowly opening lowpass filter, stereo, 8 seconds. Seamless. Made from numbers by tools/synth_samples.py (no recordings). For looping and sampling, use original.wav: the mp3 adds a little silence at the start.",
+  "tags": [
+    "drone",
+    "loop",
+    "tonal",
+    "stereo",
+    "generated",
+    "short"
+  ],
+  "keywords": [
+    "drone",
+    "pad",
+    "A minor",
+    "sawtooth",
+    "synthesized"
+  ],
+  "collections": [
+    "sound",
+    "synth"
+  ],
+  "demos": [
+    "loop",
+    "granular",
+    "audio-reactive"
+  ],
+  "creators": [
+    {
+      "name": "Mediathèque (tools/synth_samples.py)",
+      "role": "synthesis"
+    }
+  ],
+  "date": "2026",
+  "source": {
+    "url": "https://github.com/languel/mediatheque/blob/main/tools/synth_samples.py",
+    "origin": "tools/synth_samples.py",
+    "archive": "Mediathèque",
+    "retrieved": "2026-11-27",
+    "via": null
+  },
+  "rights": {
+    "status": "public-domain",
+    "license": "CC0-1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit": "Drone loop, A minor. Synthesized for Mediathèque, 2026. CC0.",
+    "notes": "Made for this archive from code; dedicated to the public domain (CC0 1.0)."
+  },
+  "files": {
+    "media": {
+      "path": "media.mp3",
+      "type": "audio/mpeg",
+      "bytes": 193768,
+      "sha256": "c3d20b974a605080452fd25954ce94ff5a0dab218552dfed21d3f0d0bdd439f7",
+      "duration": 8.0
+    },
+    "original": {
+      "path": "original.wav",
+      "type": "audio/wav",
+      "bytes": 1411244,
+      "sha256": "6c892e65695e356420b9303778fa27232b653b80165e90f5d100793dd6194f0f",
+      "kept": true
+    },
+    "poster": {
+      "path": "poster.webp",
+      "type": "image/webp",
+      "bytes": 18616,
+      "sha256": "d8eda15f88911ef3d8a1973e607af92700c71966c463a0d011fc31b076014f3b",
+      "width": 960,
+      "height": 540
+    },
+    "thumb": {
+      "path": "thumb.webp",
+      "type": "image/webp",
+      "bytes": 7744,
+      "sha256": "a7c4358e8a1ef499143ea0daf815f6712d92a7989e39a209e26f8bba6ac92ddb",
+      "width": 480,
+      "height": 480
+    }
+  },
+  "provenance": [
+    {
+      "step": "obtained",
+      "from": "https://github.com/languel/mediatheque/blob/main/tools/synth_samples.py",
+      "date": "2026-11-27",
+      "sha256": "6c892e65695e356420b9303778fa27232b653b80165e90f5d100793dd6194f0f"
+    },
+    {
+      "step": "derived",
+      "file": "media.mp3",
+      "tool": "ffmpeg 9.1",
+      "args": "-vn -c:a libmp3lame -b:a 192k",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "probe 1.0",
+      "model": "ffprobe+pillow+trimesh",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "scenes 1.0",
+      "model": "ffmpeg-scene+silence",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "audio 1.0",
+      "model": "ffmpeg-pcm+onset-bpm",
+      "date": "2026-11-27"
+    }
+  ],
+  "added": "2026-11-27",
+  "updated": "2026-11-27",
+  "proposed": {
+    "audio": {
+      "analyzer": "audio",
+      "version": "1.0",
+      "confidence": 0.85,
+      "date": "2026-11-27",
+      "tags": [],
+      "rms": 0.1339
+    }
+  }
+}

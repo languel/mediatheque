@@ -1,0 +1,161 @@
+{
+  "id": "edison-lost-chord-1888",
+  "title": "The Lost Chord (Edison cylinder, 1888)",
+  "kind": "audio",
+  "status": "published",
+  "summary": "Arthur Sullivan's The Lost Chord on piano and cornet: one of the earliest surviving recordings of music.",
+  "description": "An Edison 'Perfected' Phonograph wax cylinder recorded by George Gouraud in London and played when the phonograph was shown to the London press on 14 August 1888; performers unknown. Heavy surface noise over the music. 2 min 7 s. From the Thomas Edison National Historical Park (US National Park Service).",
+  "tags": [
+    "music",
+    "archival",
+    "mono",
+    "tonal",
+    "noise"
+  ],
+  "keywords": [
+    "Edison",
+    "phonograph",
+    "wax cylinder",
+    "Arthur Sullivan",
+    "cornet"
+  ],
+  "collections": [
+    "sound"
+  ],
+  "demos": [
+    "granular",
+    "convolution",
+    "audio-reactive"
+  ],
+  "creators": [
+    {
+      "name": "George Gouraud",
+      "role": "recordist"
+    }
+  ],
+  "date": "1888",
+  "source": {
+    "url": "https://commons.wikimedia.org/wiki/File:Edison_cylinder_Lost_Chord.ogg",
+    "origin": "https://commons.wikimedia.org/wiki/File:Edison_cylinder_Lost_Chord.ogg",
+    "archive": "Thomas Edison National Historical Park / Wikimedia Commons",
+    "retrieved": "2026-11-27",
+    "via": null
+  },
+  "rights": {
+    "status": "public-domain",
+    "license": "PD-US-expired",
+    "license_url": "https://commons.wikimedia.org/wiki/Template:PD-US-expired",
+    "credit": "George Gouraud, 1888. The Lost Chord (Edison cylinder). Thomas Edison National Historical Park / Wikimedia Commons. Public domain.",
+    "notes": "Public domain. Used in the Artist Model Studio sound lessons."
+  },
+  "files": {
+    "media": {
+      "path": "media.mp3",
+      "type": "audio/mpeg",
+      "bytes": 3043204,
+      "sha256": "e15a856ec564cf2c3c44fafb174ba66389b0f0474b4db81d4adf678734952cb8",
+      "duration": 126.746
+    },
+    "original": {
+      "path": "original.ogg",
+      "type": "audio/ogg",
+      "bytes": 1118399,
+      "sha256": "a2829dba5d79c65970b19cfc57a184029a8ae372c11a1f2b8ee1579a3492014f",
+      "kept": true
+    },
+    "poster": {
+      "path": "poster.webp",
+      "type": "image/webp",
+      "bytes": 19034,
+      "sha256": "49c3fb83c2c2ed85b34975eab4d10c6537b499e2777a514f287ce8abaff2741b",
+      "width": 960,
+      "height": 540
+    },
+    "thumb": {
+      "path": "thumb.webp",
+      "type": "image/webp",
+      "bytes": 9386,
+      "sha256": "178e88550abbcc5aa4b9d92a3aa5bc7c6aa8cdc1e3c8406e761d57bac22f6efe",
+      "width": 480,
+      "height": 480
+    }
+  },
+  "provenance": [
+    {
+      "step": "obtained",
+      "from": "https://commons.wikimedia.org/wiki/File:Edison_cylinder_Lost_Chord.ogg",
+      "date": "2026-11-27",
+      "sha256": "a2829dba5d79c65970b19cfc57a184029a8ae372c11a1f2b8ee1579a3492014f"
+    },
+    {
+      "step": "derived",
+      "file": "media.mp3",
+      "tool": "ffmpeg 9.1",
+      "args": "-vn -c:a libmp3lame -b:a 192k",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "probe 1.0",
+      "model": "ffprobe+pillow+trimesh",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "scenes 1.0",
+      "model": "ffmpeg-scene+silence",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "audio 1.0",
+      "model": "ffmpeg-pcm+onset-bpm",
+      "date": "2026-11-27"
+    }
+  ],
+  "added": "2026-11-27",
+  "updated": "2026-11-27",
+  "proposed": {
+    "scenes": {
+      "analyzer": "scenes",
+      "version": "1.0",
+      "confidence": 0.85,
+      "date": "2026-11-27",
+      "clips": [
+        {
+          "n": 1,
+          "title": "Clip 01 (0.0s–124.8s)",
+          "summary": "Segment 1 from 0.0s to 124.8s.",
+          "tags": [],
+          "demos": [],
+          "in": 0.0,
+          "out": 124.75,
+          "file": "clips/01.webm",
+          "thumb": "clips/01.thumb.webp"
+        },
+        {
+          "n": 2,
+          "title": "Clip 02 (124.8s–126.7s)",
+          "summary": "Segment 2 from 124.8s to 126.7s.",
+          "tags": [],
+          "demos": [],
+          "in": 124.75,
+          "out": 126.75,
+          "file": "clips/02.webm",
+          "thumb": "clips/02.thumb.webp"
+        }
+      ],
+      "silence_splits": [
+        124.75
+      ]
+    },
+    "audio": {
+      "analyzer": "audio",
+      "version": "1.0",
+      "confidence": 0.85,
+      "date": "2026-11-27",
+      "tags": [],
+      "rms": 0.0691
+    }
+  }
+}

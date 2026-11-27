@@ -4699,6 +4699,147 @@
     "added": "2026-11-27"
   },
   {
+    "id": "edison-lost-chord-1888",
+    "type": "item",
+    "title": "The Lost Chord (Edison cylinder, 1888)",
+    "kind": "audio",
+    "status": "published",
+    "summary": "Arthur Sullivan's The Lost Chord on piano and cornet: one of the earliest surviving recordings of music.",
+    "tags": [
+      "music",
+      "archival",
+      "mono",
+      "tonal",
+      "noise"
+    ],
+    "keywords": [
+      "Edison",
+      "phonograph",
+      "wax cylinder",
+      "Arthur Sullivan",
+      "cornet"
+    ],
+    "collections": [
+      "sound"
+    ],
+    "demos": [
+      "granular",
+      "convolution",
+      "audio-reactive"
+    ],
+    "date": "1888",
+    "creators": [
+      "George Gouraud"
+    ],
+    "creator_roles": [
+      {
+        "name": "George Gouraud",
+        "role": "recordist"
+      }
+    ],
+    "rights": {
+      "status": "public-domain",
+      "license": "PD-US-expired",
+      "license_url": "https://commons.wikimedia.org/wiki/Template:PD-US-expired"
+    },
+    "credit": "George Gouraud, 1888. The Lost Chord (Edison cylinder). Thomas Edison National Historical Park / Wikimedia Commons. Public domain.",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Edison_cylinder_Lost_Chord.ogg",
+    "archive": "Thomas Edison National Historical Park / Wikimedia Commons",
+    "thumb": "items/edison-lost-chord-1888/thumb.webp",
+    "poster": "items/edison-lost-chord-1888/poster.webp",
+    "media": "items/edison-lost-chord-1888/media.mp3",
+    "video_media": "items/edison-lost-chord-1888/media.mp3",
+    "proxy": null,
+    "original": "items/edison-lost-chord-1888/original.ogg",
+    "width": null,
+    "height": null,
+    "aspect_ratio": null,
+    "duration": 126.746,
+    "fps": null,
+    "frames": null,
+    "triangles": null,
+    "splats": null,
+    "formula": null,
+    "math_type": null,
+    "bvh": null,
+    "bytes": 3043204,
+    "url": "https://languel.github.io/mediatheque/items/edison-lost-chord-1888/media.mp3",
+    "added": "2026-11-27"
+  },
+  {
+    "id": "edison-sullivan-message-1888",
+    "type": "item",
+    "title": "Arthur Sullivan's message to Edison (wax cylinder, 1888)",
+    "kind": "audio",
+    "status": "published",
+    "summary": "Arthur Sullivan's after-dinner message to Edison, spoken into a phonograph in London, 5 October 1888.",
+    "tags": [
+      "speech",
+      "voice",
+      "archival",
+      "mono",
+      "noise"
+    ],
+    "keywords": [
+      "Edison",
+      "phonograph",
+      "wax cylinder",
+      "Arthur Sullivan",
+      "speech"
+    ],
+    "collections": [
+      "sound"
+    ],
+    "demos": [
+      "speech-to-text",
+      "granular",
+      "convolution"
+    ],
+    "date": "1888-10-05",
+    "creators": [
+      "George Gouraud",
+      "Arthur Sullivan"
+    ],
+    "creator_roles": [
+      {
+        "name": "George Gouraud",
+        "role": "recordist"
+      },
+      {
+        "name": "Arthur Sullivan",
+        "role": "speaker"
+      }
+    ],
+    "rights": {
+      "status": "public-domain",
+      "license": "PD-US-expired",
+      "license_url": "https://commons.wikimedia.org/wiki/Template:PD-US-expired"
+    },
+    "credit": "George Gouraud, 1888. Arthur Sullivan's message to Edison. Thomas Edison National Historical Park / Wikimedia Commons. Public domain.",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Arthur_Sullivan_-_wax_cylinder_recording.ogg",
+    "archive": "Thomas Edison National Historical Park / Wikimedia Commons",
+    "thumb": "items/edison-sullivan-message-1888/thumb.webp",
+    "poster": "items/edison-sullivan-message-1888/poster.webp",
+    "media": "items/edison-sullivan-message-1888/media.mp3",
+    "video_media": "items/edison-sullivan-message-1888/media.mp3",
+    "proxy": null,
+    "original": "items/edison-sullivan-message-1888/original.ogg",
+    "width": null,
+    "height": null,
+    "aspect_ratio": null,
+    "duration": 94.171,
+    "fps": null,
+    "frames": null,
+    "triangles": null,
+    "splats": null,
+    "formula": null,
+    "math_type": null,
+    "bvh": null,
+    "bytes": 2261412,
+    "url": "https://languel.github.io/mediatheque/items/edison-sullivan-message-1888/media.mp3",
+    "added": "2026-11-27"
+  },
+  {
     "id": "enneper-minimal-surface",
     "type": "item",
     "title": "Enneper Minimal Surface",
@@ -5861,6 +6002,75 @@
     "bytes": 18694,
     "url": "https://languel.github.io/mediatheque/items/hugo-ball/media.webp",
     "added": "2026-10-18"
+  },
+  {
+    "id": "insight-mars-impact-2021",
+    "type": "item",
+    "title": "InSight: the sound of a meteoroid impact on Mars (2021)",
+    "kind": "audio",
+    "status": "published",
+    "summary": "A meteoroid striking Mars on 24 December 2021, heard by InSight's seismometer and sped up to be audible: 28 s.",
+    "tags": [
+      "sfx",
+      "field-recording",
+      "contemporary",
+      "mono",
+      "stereo"
+    ],
+    "keywords": [
+      "InSight",
+      "Mars",
+      "meteoroid",
+      "seismometer",
+      "sonification"
+    ],
+    "collections": [
+      "sound",
+      "space"
+    ],
+    "demos": [
+      "sonification",
+      "convolution",
+      "granular"
+    ],
+    "date": "2021-12-24",
+    "creators": [
+      "NASA/JPL-Caltech/CNES/Imperial College London"
+    ],
+    "creator_roles": [
+      {
+        "name": "NASA/JPL-Caltech/CNES/Imperial College London",
+        "role": "producer"
+      }
+    ],
+    "rights": {
+      "status": "public-domain",
+      "license": "PD-USGov-NASA",
+      "license_url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-NASA"
+    },
+    "credit": "NASA/JPL-Caltech/CNES/Imperial College London, 2021. InSight records the sound of a Martian impact (PIA25582). Wikimedia Commons. Public domain.",
+    "source_url": "https://commons.wikimedia.org/wiki/File:NASA%E2%80%99s_InSight_Records_the_Sound_of_a_Martian_Impact_(PIA25582).wav",
+    "archive": "NASA / Wikimedia Commons",
+    "thumb": "items/insight-mars-impact-2021/thumb.webp",
+    "poster": "items/insight-mars-impact-2021/poster.webp",
+    "media": "items/insight-mars-impact-2021/media.mp3",
+    "video_media": "items/insight-mars-impact-2021/media.mp3",
+    "proxy": null,
+    "original": "items/insight-mars-impact-2021/original.wav",
+    "width": null,
+    "height": null,
+    "aspect_ratio": null,
+    "duration": 28.028,
+    "fps": null,
+    "frames": null,
+    "triangles": null,
+    "splats": null,
+    "formula": null,
+    "math_type": null,
+    "bvh": null,
+    "bytes": 674030,
+    "url": "https://languel.github.io/mediatheque/items/insight-mars-impact-2021/media.mp3",
+    "added": "2026-11-27"
   },
   {
     "id": "jengahenge2",
@@ -9474,6 +9684,944 @@
     "added": "2026-10-18"
   },
   {
+    "id": "synth-brown-noise",
+    "type": "item",
+    "title": "Brown noise",
+    "kind": "audio",
+    "status": "published",
+    "summary": "5 seconds of brown (red) noise: falling 6 dB per octave, a deep rumble. Loops seamlessly.",
+    "tags": [
+      "noise",
+      "loop",
+      "mono",
+      "generated",
+      "short",
+      "drone"
+    ],
+    "keywords": [
+      "noise",
+      "brown noise",
+      "red noise",
+      "synthesized"
+    ],
+    "collections": [
+      "sound",
+      "synth"
+    ],
+    "demos": [
+      "audio-reactive"
+    ],
+    "date": "2026",
+    "creators": [
+      "Mediathèque (tools/synth_samples.py)"
+    ],
+    "creator_roles": [
+      {
+        "name": "Mediathèque (tools/synth_samples.py)",
+        "role": "synthesis"
+      }
+    ],
+    "rights": {
+      "status": "public-domain",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "credit": "Brown noise. Synthesized for Mediathèque, 2026. CC0.",
+    "source_url": "https://github.com/languel/mediatheque/blob/main/tools/synth_samples.py",
+    "archive": "Mediathèque",
+    "thumb": "items/synth-brown-noise/thumb.webp",
+    "poster": "items/synth-brown-noise/poster.webp",
+    "media": "items/synth-brown-noise/media.mp3",
+    "video_media": "items/synth-brown-noise/media.mp3",
+    "proxy": null,
+    "original": "items/synth-brown-noise/original.wav",
+    "width": null,
+    "height": null,
+    "aspect_ratio": null,
+    "duration": 5.0,
+    "fps": null,
+    "frames": null,
+    "triangles": null,
+    "splats": null,
+    "formula": null,
+    "math_type": null,
+    "bvh": null,
+    "bytes": 121670,
+    "url": "https://languel.github.io/mediatheque/items/synth-brown-noise/media.mp3",
+    "added": "2026-11-27"
+  },
+  {
+    "id": "synth-clap",
+    "type": "item",
+    "title": "Hand clap",
+    "kind": "audio",
+    "status": "published",
+    "summary": "A synthesized clap: three quick bursts of band-limited noise and a short room. One-shot.",
+    "tags": [
+      "percussion",
+      "one-shot",
+      "mono",
+      "generated",
+      "short"
+    ],
+    "keywords": [
+      "drum",
+      "clap",
+      "synthesized"
+    ],
+    "collections": [
+      "sound",
+      "synth"
+    ],
+    "demos": [
+      "beat"
+    ],
+    "date": "2026",
+    "creators": [
+      "Mediathèque (tools/synth_samples.py)"
+    ],
+    "creator_roles": [
+      {
+        "name": "Mediathèque (tools/synth_samples.py)",
+        "role": "synthesis"
+      }
+    ],
+    "rights": {
+      "status": "public-domain",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "credit": "Hand clap. Synthesized for Mediathèque, 2026. CC0.",
+    "source_url": "https://github.com/languel/mediatheque/blob/main/tools/synth_samples.py",
+    "archive": "Mediathèque",
+    "thumb": "items/synth-clap/thumb.webp",
+    "poster": "items/synth-clap/poster.webp",
+    "media": "items/synth-clap/media.mp3",
+    "video_media": "items/synth-clap/media.mp3",
+    "proxy": null,
+    "original": "items/synth-clap/original.wav",
+    "width": null,
+    "height": null,
+    "aspect_ratio": null,
+    "duration": 0.4,
+    "fps": null,
+    "frames": null,
+    "triangles": null,
+    "splats": null,
+    "formula": null,
+    "math_type": null,
+    "bvh": null,
+    "bytes": 11329,
+    "url": "https://languel.github.io/mediatheque/items/synth-clap/media.mp3",
+    "added": "2026-11-27"
+  },
+  {
+    "id": "synth-drone-loop",
+    "type": "item",
+    "title": "Drone loop, A minor",
+    "kind": "audio",
+    "status": "published",
+    "summary": "An A minor chord of detuned sawtooth waves through a slowly opening lowpass filter, stereo, 8 seconds. Seamless.",
+    "tags": [
+      "drone",
+      "loop",
+      "tonal",
+      "stereo",
+      "generated",
+      "short"
+    ],
+    "keywords": [
+      "drone",
+      "pad",
+      "A minor",
+      "sawtooth",
+      "synthesized"
+    ],
+    "collections": [
+      "sound",
+      "synth"
+    ],
+    "demos": [
+      "loop",
+      "granular",
+      "audio-reactive"
+    ],
+    "date": "2026",
+    "creators": [
+      "Mediathèque (tools/synth_samples.py)"
+    ],
+    "creator_roles": [
+      {
+        "name": "Mediathèque (tools/synth_samples.py)",
+        "role": "synthesis"
+      }
+    ],
+    "rights": {
+      "status": "public-domain",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "credit": "Drone loop, A minor. Synthesized for Mediathèque, 2026. CC0.",
+    "source_url": "https://github.com/languel/mediatheque/blob/main/tools/synth_samples.py",
+    "archive": "Mediathèque",
+    "thumb": "items/synth-drone-loop/thumb.webp",
+    "poster": "items/synth-drone-loop/poster.webp",
+    "media": "items/synth-drone-loop/media.mp3",
+    "video_media": "items/synth-drone-loop/media.mp3",
+    "proxy": null,
+    "original": "items/synth-drone-loop/original.wav",
+    "width": null,
+    "height": null,
+    "aspect_ratio": null,
+    "duration": 8.0,
+    "fps": null,
+    "frames": null,
+    "triangles": null,
+    "splats": null,
+    "formula": null,
+    "math_type": null,
+    "bvh": null,
+    "bytes": 193768,
+    "url": "https://languel.github.io/mediatheque/items/synth-drone-loop/media.mp3",
+    "added": "2026-11-27"
+  },
+  {
+    "id": "synth-drum-loop-120",
+    "type": "item",
+    "title": "Drum loop, 120 bpm",
+    "kind": "audio",
+    "status": "published",
+    "summary": "Two bars at 120 bpm, exactly 4 seconds: kick on 1 and 3, snare on 2 and 4, eighth-note hats. Seamless.",
+    "tags": [
+      "percussion",
+      "loop",
+      "steady-beat",
+      "tempo-mid",
+      "mono",
+      "generated",
+      "short"
+    ],
+    "keywords": [
+      "drum loop",
+      "120 bpm",
+      "4/4",
+      "synthesized"
+    ],
+    "collections": [
+      "sound",
+      "synth"
+    ],
+    "demos": [
+      "beat",
+      "loop"
+    ],
+    "date": "2026",
+    "creators": [
+      "Mediathèque (tools/synth_samples.py)"
+    ],
+    "creator_roles": [
+      {
+        "name": "Mediathèque (tools/synth_samples.py)",
+        "role": "synthesis"
+      }
+    ],
+    "rights": {
+      "status": "public-domain",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "credit": "Drum loop, 120 bpm. Synthesized for Mediathèque, 2026. CC0.",
+    "source_url": "https://github.com/languel/mediatheque/blob/main/tools/synth_samples.py",
+    "archive": "Mediathèque",
+    "thumb": "items/synth-drum-loop-120/thumb.webp",
+    "poster": "items/synth-drum-loop-120/poster.webp",
+    "media": "items/synth-drum-loop-120/media.mp3",
+    "video_media": "items/synth-drum-loop-120/media.mp3",
+    "proxy": null,
+    "original": "items/synth-drum-loop-120/original.wav",
+    "width": null,
+    "height": null,
+    "aspect_ratio": null,
+    "duration": 4.0,
+    "fps": null,
+    "frames": null,
+    "triangles": null,
+    "splats": null,
+    "formula": null,
+    "math_type": null,
+    "bvh": null,
+    "bytes": 97846,
+    "url": "https://languel.github.io/mediatheque/items/synth-drum-loop-120/media.mp3",
+    "added": "2026-11-27"
+  },
+  {
+    "id": "synth-fm-bell",
+    "type": "item",
+    "title": "FM bell, C5",
+    "kind": "audio",
+    "status": "published",
+    "summary": "A two-operator FM bell at C5 (523 Hz), modulator at 1.4 times the carrier, the brightness fading faster than the sound. 4 s.",
+    "tags": [
+      "one-shot",
+      "tonal",
+      "mono",
+      "generated",
+      "short"
+    ],
+    "keywords": [
+      "FM synthesis",
+      "bell",
+      "C5",
+      "synthesized"
+    ],
+    "collections": [
+      "sound",
+      "synth"
+    ],
+    "demos": [
+      "granular",
+      "midi"
+    ],
+    "date": "2026",
+    "creators": [
+      "Mediathèque (tools/synth_samples.py)"
+    ],
+    "creator_roles": [
+      {
+        "name": "Mediathèque (tools/synth_samples.py)",
+        "role": "synthesis"
+      }
+    ],
+    "rights": {
+      "status": "public-domain",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "credit": "FM bell, C5. Synthesized for Mediathèque, 2026. CC0.",
+    "source_url": "https://github.com/languel/mediatheque/blob/main/tools/synth_samples.py",
+    "archive": "Mediathèque",
+    "thumb": "items/synth-fm-bell/thumb.webp",
+    "poster": "items/synth-fm-bell/poster.webp",
+    "media": "items/synth-fm-bell/media.mp3",
+    "video_media": "items/synth-fm-bell/media.mp3",
+    "proxy": null,
+    "original": "items/synth-fm-bell/original.wav",
+    "width": null,
+    "height": null,
+    "aspect_ratio": null,
+    "duration": 4.0,
+    "fps": null,
+    "frames": null,
+    "triangles": null,
+    "splats": null,
+    "formula": null,
+    "math_type": null,
+    "bvh": null,
+    "bytes": 97846,
+    "url": "https://languel.github.io/mediatheque/items/synth-fm-bell/media.mp3",
+    "added": "2026-11-27"
+  },
+  {
+    "id": "synth-hihat",
+    "type": "item",
+    "title": "Closed hi-hat",
+    "kind": "audio",
+    "status": "published",
+    "summary": "A synthesized closed hi-hat: six square waves at inharmonic frequencies and noise, high-passed, very short. One-shot.",
+    "tags": [
+      "percussion",
+      "one-shot",
+      "mono",
+      "generated",
+      "short",
+      "silent"
+    ],
+    "keywords": [
+      "drum",
+      "hi-hat",
+      "cymbal",
+      "synthesized"
+    ],
+    "collections": [
+      "sound",
+      "synth"
+    ],
+    "demos": [
+      "beat"
+    ],
+    "date": "2026",
+    "creators": [
+      "Mediathèque (tools/synth_samples.py)"
+    ],
+    "creator_roles": [
+      {
+        "name": "Mediathèque (tools/synth_samples.py)",
+        "role": "synthesis"
+      }
+    ],
+    "rights": {
+      "status": "public-domain",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "credit": "Closed hi-hat. Synthesized for Mediathèque, 2026. CC0.",
+    "source_url": "https://github.com/languel/mediatheque/blob/main/tools/synth_samples.py",
+    "archive": "Mediathèque",
+    "thumb": null,
+    "poster": null,
+    "media": "items/synth-hihat/media.mp3",
+    "video_media": "items/synth-hihat/media.mp3",
+    "proxy": null,
+    "original": "items/synth-hihat/original.wav",
+    "width": null,
+    "height": null,
+    "aspect_ratio": null,
+    "duration": 0.12,
+    "fps": null,
+    "frames": null,
+    "triangles": null,
+    "splats": null,
+    "formula": null,
+    "math_type": null,
+    "bvh": null,
+    "bytes": 4432,
+    "url": "https://languel.github.io/mediatheque/items/synth-hihat/media.mp3",
+    "added": "2026-11-27"
+  },
+  {
+    "id": "synth-impulse-response-hall",
+    "type": "item",
+    "title": "Impulse response, synthetic hall",
+    "kind": "audio",
+    "status": "published",
+    "summary": "A 2.5-second stereo impulse response of an imaginary hall (early reflections, then darkening noise): load it into a convolver for reverb.",
+    "tags": [
+      "impulse-response",
+      "stereo",
+      "generated",
+      "short"
+    ],
+    "keywords": [
+      "impulse response",
+      "reverb",
+      "convolution",
+      "synthesized"
+    ],
+    "collections": [
+      "sound",
+      "synth"
+    ],
+    "demos": [
+      "convolution"
+    ],
+    "date": "2026",
+    "creators": [
+      "Mediathèque (tools/synth_samples.py)"
+    ],
+    "creator_roles": [
+      {
+        "name": "Mediathèque (tools/synth_samples.py)",
+        "role": "synthesis"
+      }
+    ],
+    "rights": {
+      "status": "public-domain",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "credit": "Impulse response, synthetic hall. Synthesized for Mediathèque, 2026. CC0.",
+    "source_url": "https://github.com/languel/mediatheque/blob/main/tools/synth_samples.py",
+    "archive": "Mediathèque",
+    "thumb": "items/synth-impulse-response-hall/thumb.webp",
+    "poster": "items/synth-impulse-response-hall/poster.webp",
+    "media": "items/synth-impulse-response-hall/media.mp3",
+    "video_media": "items/synth-impulse-response-hall/media.mp3",
+    "proxy": null,
+    "original": "items/synth-impulse-response-hall/original.wav",
+    "width": null,
+    "height": null,
+    "aspect_ratio": null,
+    "duration": 2.5,
+    "fps": null,
+    "frames": null,
+    "triangles": null,
+    "splats": null,
+    "formula": null,
+    "math_type": null,
+    "bvh": null,
+    "bytes": 61484,
+    "url": "https://languel.github.io/mediatheque/items/synth-impulse-response-hall/media.mp3",
+    "added": "2026-11-27"
+  },
+  {
+    "id": "synth-kick",
+    "type": "item",
+    "title": "Kick drum",
+    "kind": "audio",
+    "status": "published",
+    "summary": "A synthesized kick: a sine whose pitch falls from 155 Hz to 45 Hz, with a click. One-shot.",
+    "tags": [
+      "percussion",
+      "one-shot",
+      "mono",
+      "generated",
+      "short"
+    ],
+    "keywords": [
+      "drum",
+      "kick",
+      "bass drum",
+      "synthesized"
+    ],
+    "collections": [
+      "sound",
+      "synth"
+    ],
+    "demos": [
+      "beat"
+    ],
+    "date": "2026",
+    "creators": [
+      "Mediathèque (tools/synth_samples.py)"
+    ],
+    "creator_roles": [
+      {
+        "name": "Mediathèque (tools/synth_samples.py)",
+        "role": "synthesis"
+      }
+    ],
+    "rights": {
+      "status": "public-domain",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "credit": "Kick drum. Synthesized for Mediathèque, 2026. CC0.",
+    "source_url": "https://github.com/languel/mediatheque/blob/main/tools/synth_samples.py",
+    "archive": "Mediathèque",
+    "thumb": "items/synth-kick/thumb.webp",
+    "poster": "items/synth-kick/poster.webp",
+    "media": "items/synth-kick/media.mp3",
+    "video_media": "items/synth-kick/media.mp3",
+    "proxy": null,
+    "original": "items/synth-kick/original.wav",
+    "width": null,
+    "height": null,
+    "aspect_ratio": null,
+    "duration": 0.6,
+    "fps": null,
+    "frames": null,
+    "triangles": null,
+    "splats": null,
+    "formula": null,
+    "math_type": null,
+    "bvh": null,
+    "bytes": 15717,
+    "url": "https://languel.github.io/mediatheque/items/synth-kick/media.mp3",
+    "added": "2026-11-27"
+  },
+  {
+    "id": "synth-pink-noise",
+    "type": "item",
+    "title": "Pink noise",
+    "kind": "audio",
+    "status": "published",
+    "summary": "5 seconds of pink noise: equal energy in every octave, falling 3 dB per octave. Loops seamlessly.",
+    "tags": [
+      "noise",
+      "loop",
+      "mono",
+      "generated",
+      "short"
+    ],
+    "keywords": [
+      "noise",
+      "pink noise",
+      "synthesized"
+    ],
+    "collections": [
+      "sound",
+      "synth"
+    ],
+    "demos": [
+      "audio-reactive",
+      "convolution"
+    ],
+    "date": "2026",
+    "creators": [
+      "Mediathèque (tools/synth_samples.py)"
+    ],
+    "creator_roles": [
+      {
+        "name": "Mediathèque (tools/synth_samples.py)",
+        "role": "synthesis"
+      }
+    ],
+    "rights": {
+      "status": "public-domain",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "credit": "Pink noise. Synthesized for Mediathèque, 2026. CC0.",
+    "source_url": "https://github.com/languel/mediatheque/blob/main/tools/synth_samples.py",
+    "archive": "Mediathèque",
+    "thumb": "items/synth-pink-noise/thumb.webp",
+    "poster": "items/synth-pink-noise/poster.webp",
+    "media": "items/synth-pink-noise/media.mp3",
+    "video_media": "items/synth-pink-noise/media.mp3",
+    "proxy": null,
+    "original": "items/synth-pink-noise/original.wav",
+    "width": null,
+    "height": null,
+    "aspect_ratio": null,
+    "duration": 5.0,
+    "fps": null,
+    "frames": null,
+    "triangles": null,
+    "splats": null,
+    "formula": null,
+    "math_type": null,
+    "bvh": null,
+    "bytes": 121670,
+    "url": "https://languel.github.io/mediatheque/items/synth-pink-noise/media.mp3",
+    "added": "2026-11-27"
+  },
+  {
+    "id": "synth-pluck-a3",
+    "type": "item",
+    "title": "Plucked string, A3",
+    "kind": "audio",
+    "status": "published",
+    "summary": "One Karplus–Strong plucked string at A3 (220 Hz), 2.5 s: a sampler root note.",
+    "tags": [
+      "one-shot",
+      "tonal",
+      "mono",
+      "generated",
+      "short"
+    ],
+    "keywords": [
+      "Karplus-Strong",
+      "pluck",
+      "string",
+      "A3",
+      "synthesized"
+    ],
+    "collections": [
+      "sound",
+      "synth"
+    ],
+    "demos": [
+      "granular",
+      "midi"
+    ],
+    "date": "2026",
+    "creators": [
+      "Mediathèque (tools/synth_samples.py)"
+    ],
+    "creator_roles": [
+      {
+        "name": "Mediathèque (tools/synth_samples.py)",
+        "role": "synthesis"
+      }
+    ],
+    "rights": {
+      "status": "public-domain",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "credit": "Plucked string, A3. Synthesized for Mediathèque, 2026. CC0.",
+    "source_url": "https://github.com/languel/mediatheque/blob/main/tools/synth_samples.py",
+    "archive": "Mediathèque",
+    "thumb": "items/synth-pluck-a3/thumb.webp",
+    "poster": "items/synth-pluck-a3/poster.webp",
+    "media": "items/synth-pluck-a3/media.mp3",
+    "video_media": "items/synth-pluck-a3/media.mp3",
+    "proxy": null,
+    "original": "items/synth-pluck-a3/original.wav",
+    "width": null,
+    "height": null,
+    "aspect_ratio": null,
+    "duration": 2.5,
+    "fps": null,
+    "frames": null,
+    "triangles": null,
+    "splats": null,
+    "formula": null,
+    "math_type": null,
+    "bvh": null,
+    "bytes": 61484,
+    "url": "https://languel.github.io/mediatheque/items/synth-pluck-a3/media.mp3",
+    "added": "2026-11-27"
+  },
+  {
+    "id": "synth-pluck-scale",
+    "type": "item",
+    "title": "Plucked strings, C major scale",
+    "kind": "audio",
+    "status": "published",
+    "summary": "Karplus–Strong plucked strings playing C major from C3 to C4, a note every half second.",
+    "tags": [
+      "music",
+      "tonal",
+      "mono",
+      "generated",
+      "short",
+      "tempo-mid"
+    ],
+    "keywords": [
+      "Karplus-Strong",
+      "pluck",
+      "scale",
+      "C major",
+      "synthesized"
+    ],
+    "collections": [
+      "sound",
+      "synth"
+    ],
+    "demos": [
+      "granular",
+      "beat"
+    ],
+    "date": "2026",
+    "creators": [
+      "Mediathèque (tools/synth_samples.py)"
+    ],
+    "creator_roles": [
+      {
+        "name": "Mediathèque (tools/synth_samples.py)",
+        "role": "synthesis"
+      }
+    ],
+    "rights": {
+      "status": "public-domain",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "credit": "Plucked strings, C major scale. Synthesized for Mediathèque, 2026. CC0.",
+    "source_url": "https://github.com/languel/mediatheque/blob/main/tools/synth_samples.py",
+    "archive": "Mediathèque",
+    "thumb": "items/synth-pluck-scale/thumb.webp",
+    "poster": "items/synth-pluck-scale/poster.webp",
+    "media": "items/synth-pluck-scale/media.mp3",
+    "video_media": "items/synth-pluck-scale/media.mp3",
+    "proxy": null,
+    "original": "items/synth-pluck-scale/original.wav",
+    "width": null,
+    "height": null,
+    "aspect_ratio": null,
+    "duration": 6.0,
+    "fps": null,
+    "frames": null,
+    "triangles": null,
+    "splats": null,
+    "formula": null,
+    "math_type": null,
+    "bvh": null,
+    "bytes": 145493,
+    "url": "https://languel.github.io/mediatheque/items/synth-pluck-scale/media.mp3",
+    "added": "2026-11-27"
+  },
+  {
+    "id": "synth-sine-sweep",
+    "type": "item",
+    "title": "Sine sweep, 20 Hz to 20 kHz",
+    "kind": "audio",
+    "status": "published",
+    "summary": "A 10-second exponential sine sweep across the range of hearing: a test signal, and the signal used to measure a room's impulse response.",
+    "tags": [
+      "sfx",
+      "tonal",
+      "mono",
+      "generated",
+      "short"
+    ],
+    "keywords": [
+      "test signal",
+      "sweep",
+      "chirp",
+      "synthesized"
+    ],
+    "collections": [
+      "sound",
+      "synth"
+    ],
+    "demos": [
+      "convolution",
+      "audio-reactive",
+      "sonification"
+    ],
+    "date": "2026",
+    "creators": [
+      "Mediathèque (tools/synth_samples.py)"
+    ],
+    "creator_roles": [
+      {
+        "name": "Mediathèque (tools/synth_samples.py)",
+        "role": "synthesis"
+      }
+    ],
+    "rights": {
+      "status": "public-domain",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "credit": "Sine sweep, 20 Hz to 20 kHz. Synthesized for Mediathèque, 2026. CC0.",
+    "source_url": "https://github.com/languel/mediatheque/blob/main/tools/synth_samples.py",
+    "archive": "Mediathèque",
+    "thumb": "items/synth-sine-sweep/thumb.webp",
+    "poster": "items/synth-sine-sweep/poster.webp",
+    "media": "items/synth-sine-sweep/media.mp3",
+    "video_media": "items/synth-sine-sweep/media.mp3",
+    "proxy": null,
+    "original": "items/synth-sine-sweep/original.wav",
+    "width": null,
+    "height": null,
+    "aspect_ratio": null,
+    "duration": 10.0,
+    "fps": null,
+    "frames": null,
+    "triangles": null,
+    "splats": null,
+    "formula": null,
+    "math_type": null,
+    "bvh": null,
+    "bytes": 241415,
+    "url": "https://languel.github.io/mediatheque/items/synth-sine-sweep/media.mp3",
+    "added": "2026-11-27"
+  },
+  {
+    "id": "synth-snare",
+    "type": "item",
+    "title": "Snare drum",
+    "kind": "audio",
+    "status": "published",
+    "summary": "A synthesized snare: two tones and a burst of high-passed noise. One-shot.",
+    "tags": [
+      "percussion",
+      "one-shot",
+      "mono",
+      "generated",
+      "short"
+    ],
+    "keywords": [
+      "drum",
+      "snare",
+      "synthesized"
+    ],
+    "collections": [
+      "sound",
+      "synth"
+    ],
+    "demos": [
+      "beat"
+    ],
+    "date": "2026",
+    "creators": [
+      "Mediathèque (tools/synth_samples.py)"
+    ],
+    "creator_roles": [
+      {
+        "name": "Mediathèque (tools/synth_samples.py)",
+        "role": "synthesis"
+      }
+    ],
+    "rights": {
+      "status": "public-domain",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "credit": "Snare drum. Synthesized for Mediathèque, 2026. CC0.",
+    "source_url": "https://github.com/languel/mediatheque/blob/main/tools/synth_samples.py",
+    "archive": "Mediathèque",
+    "thumb": "items/synth-snare/thumb.webp",
+    "poster": "items/synth-snare/poster.webp",
+    "media": "items/synth-snare/media.mp3",
+    "video_media": "items/synth-snare/media.mp3",
+    "proxy": null,
+    "original": "items/synth-snare/original.wav",
+    "width": null,
+    "height": null,
+    "aspect_ratio": null,
+    "duration": 0.4,
+    "fps": null,
+    "frames": null,
+    "triangles": null,
+    "splats": null,
+    "formula": null,
+    "math_type": null,
+    "bvh": null,
+    "bytes": 11329,
+    "url": "https://languel.github.io/mediatheque/items/synth-snare/media.mp3",
+    "added": "2026-11-27"
+  },
+  {
+    "id": "synth-white-noise",
+    "type": "item",
+    "title": "White noise",
+    "kind": "audio",
+    "status": "published",
+    "summary": "5 seconds of white noise: equal energy at every frequency. Loops seamlessly.",
+    "tags": [
+      "noise",
+      "loop",
+      "mono",
+      "generated",
+      "short"
+    ],
+    "keywords": [
+      "noise",
+      "white noise",
+      "synthesized"
+    ],
+    "collections": [
+      "sound",
+      "synth"
+    ],
+    "demos": [
+      "audio-reactive",
+      "convolution"
+    ],
+    "date": "2026",
+    "creators": [
+      "Mediathèque (tools/synth_samples.py)"
+    ],
+    "creator_roles": [
+      {
+        "name": "Mediathèque (tools/synth_samples.py)",
+        "role": "synthesis"
+      }
+    ],
+    "rights": {
+      "status": "public-domain",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "credit": "White noise. Synthesized for Mediathèque, 2026. CC0.",
+    "source_url": "https://github.com/languel/mediatheque/blob/main/tools/synth_samples.py",
+    "archive": "Mediathèque",
+    "thumb": "items/synth-white-noise/thumb.webp",
+    "poster": "items/synth-white-noise/poster.webp",
+    "media": "items/synth-white-noise/media.mp3",
+    "video_media": "items/synth-white-noise/media.mp3",
+    "proxy": null,
+    "original": "items/synth-white-noise/original.wav",
+    "width": null,
+    "height": null,
+    "aspect_ratio": null,
+    "duration": 5.0,
+    "fps": null,
+    "frames": null,
+    "triangles": null,
+    "splats": null,
+    "formula": null,
+    "math_type": null,
+    "bvh": null,
+    "bytes": 121670,
+    "url": "https://languel.github.io/mediatheque/items/synth-white-noise/media.mp3",
+    "added": "2026-11-27"
+  },
+  {
     "id": "the-pond-moonlight-1904",
     "type": "item",
     "title": "The Pond—Moonlight (Edward Steichen, 1904)",
@@ -9961,6 +11109,285 @@
     "media": "items/veditz-preservation-of-the-sign-language-1913/clips/03.webm",
     "parent_media": "items/veditz-preservation-of-the-sign-language-1913/media.webm#t=560.0,575.0",
     "url": "https://languel.github.io/mediatheque/items/veditz-preservation-of-the-sign-language-1913/clips/03.webm",
+    "added": "2026-11-27"
+  },
+  {
+    "id": "voyager-greetings-55-languages-1977",
+    "type": "item",
+    "title": "Voyager Golden Record: greetings in 55 languages (1977)",
+    "kind": "audio",
+    "status": "published",
+    "summary": "Greetings in 55 languages from the Voyager Golden Record, from Akkadian to Wu, in the order they are on the record.",
+    "tags": [
+      "speech",
+      "voice",
+      "archival",
+      "mono",
+      "stereo"
+    ],
+    "keywords": [
+      "Voyager",
+      "Golden Record",
+      "greetings",
+      "languages"
+    ],
+    "collections": [
+      "sound",
+      "space"
+    ],
+    "demos": [
+      "speech-to-text",
+      "granular",
+      "sonification"
+    ],
+    "date": "1977",
+    "creators": [
+      "NASA"
+    ],
+    "creator_roles": [
+      {
+        "name": "NASA",
+        "role": "producer"
+      }
+    ],
+    "rights": {
+      "status": "public-domain",
+      "license": "PD-USGov-NASA",
+      "license_url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-NASA"
+    },
+    "credit": "NASA, 1977. Voyager Golden Record: Greetings in 55 Languages. Wikimedia Commons. Public domain.",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Voyager_Golden_Record_-_Greetings_In_55_Languages.mp3",
+    "archive": "NASA / Wikimedia Commons",
+    "thumb": "items/voyager-greetings-55-languages-1977/thumb.webp",
+    "poster": "items/voyager-greetings-55-languages-1977/poster.webp",
+    "media": "items/voyager-greetings-55-languages-1977/media.mp3",
+    "video_media": "items/voyager-greetings-55-languages-1977/media.mp3",
+    "proxy": null,
+    "original": "items/voyager-greetings-55-languages-1977/original.mp3",
+    "width": null,
+    "height": null,
+    "aspect_ratio": null,
+    "duration": 265.172,
+    "fps": null,
+    "frames": null,
+    "triangles": null,
+    "splats": null,
+    "formula": null,
+    "math_type": null,
+    "bvh": null,
+    "bytes": 6366073,
+    "url": "https://languel.github.io/mediatheque/items/voyager-greetings-55-languages-1977/media.mp3",
+    "added": "2026-11-27"
+  },
+  {
+    "id": "voyager-hello-1977",
+    "type": "item",
+    "title": "Voyager Golden Record: \"Hello from the children of planet Earth\" (1977)",
+    "kind": "audio",
+    "status": "published",
+    "summary": "The English greeting on the Voyager Golden Record, spoken by six-year-old Nick Sagan: 4 seconds.",
+    "tags": [
+      "speech",
+      "voice",
+      "archival",
+      "mono",
+      "one-shot",
+      "short"
+    ],
+    "keywords": [
+      "Voyager",
+      "Golden Record",
+      "greeting",
+      "child's voice"
+    ],
+    "collections": [
+      "sound",
+      "space"
+    ],
+    "demos": [
+      "speech-to-text",
+      "granular",
+      "tts"
+    ],
+    "date": "1977",
+    "creators": [
+      "Nick Sagan",
+      "NASA"
+    ],
+    "creator_roles": [
+      {
+        "name": "Nick Sagan",
+        "role": "speaker"
+      },
+      {
+        "name": "NASA",
+        "role": "producer"
+      }
+    ],
+    "rights": {
+      "status": "public-domain",
+      "license": "PD-USGov-NASA",
+      "license_url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-NASA"
+    },
+    "credit": "Nick Sagan / NASA, 1977. Voyager Golden Record greeting in English. Wikimedia Commons. Public domain.",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Voyager_Golden_Record_greeting_in_English.ogg",
+    "archive": "NASA / Wikimedia Commons",
+    "thumb": "items/voyager-hello-1977/thumb.webp",
+    "poster": "items/voyager-hello-1977/poster.webp",
+    "media": "items/voyager-hello-1977/media.mp3",
+    "video_media": "items/voyager-hello-1977/media.mp3",
+    "proxy": null,
+    "original": "items/voyager-hello-1977/original.ogg",
+    "width": null,
+    "height": null,
+    "aspect_ratio": null,
+    "duration": 4.331,
+    "fps": null,
+    "frames": null,
+    "triangles": null,
+    "splats": null,
+    "formula": null,
+    "math_type": null,
+    "bvh": null,
+    "bytes": 37197,
+    "url": "https://languel.github.io/mediatheque/items/voyager-hello-1977/media.mp3",
+    "added": "2026-11-27"
+  },
+  {
+    "id": "voyager-interstellar-plasma-2013",
+    "type": "item",
+    "title": "Voyager 1: the sound of interstellar plasma (2012–2013)",
+    "kind": "audio",
+    "status": "published",
+    "summary": "Interstellar plasma heard by Voyager 1's plasma wave instrument, October–November 2012 and April–May 2013, as sound: the pitch rises with the plasma's density.",
+    "tags": [
+      "sfx",
+      "field-recording",
+      "archival",
+      "mono",
+      "drone"
+    ],
+    "keywords": [
+      "Voyager",
+      "plasma waves",
+      "interstellar space",
+      "sonification"
+    ],
+    "collections": [
+      "sound",
+      "space"
+    ],
+    "demos": [
+      "sonification",
+      "granular",
+      "audio-reactive"
+    ],
+    "date": "2013",
+    "creators": [
+      "NASA/JPL-Caltech"
+    ],
+    "creator_roles": [
+      {
+        "name": "NASA/JPL-Caltech",
+        "role": "producer"
+      }
+    ],
+    "rights": {
+      "status": "public-domain",
+      "license": "PD-USGov-NASA",
+      "license_url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-NASA"
+    },
+    "credit": "NASA/JPL-Caltech, 2013. Voyager 1. Wikimedia Commons. Public domain.",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Voyager_Captures_Sounds_of_Interstellar_Space.webm",
+    "archive": "NASA / Wikimedia Commons (audio extracted from the video)",
+    "thumb": "items/voyager-interstellar-plasma-2013/thumb.webp",
+    "poster": "items/voyager-interstellar-plasma-2013/poster.webp",
+    "media": "items/voyager-interstellar-plasma-2013/media.mp3",
+    "video_media": "items/voyager-interstellar-plasma-2013/media.mp3",
+    "proxy": null,
+    "original": "items/voyager-interstellar-plasma-2013/original.mp3",
+    "width": null,
+    "height": null,
+    "aspect_ratio": null,
+    "duration": 61.427,
+    "fps": null,
+    "frames": null,
+    "triangles": null,
+    "splats": null,
+    "formula": null,
+    "math_type": null,
+    "bvh": null,
+    "bytes": 737950,
+    "url": "https://languel.github.io/mediatheque/items/voyager-interstellar-plasma-2013/media.mp3",
+    "added": "2026-11-27"
+  },
+  {
+    "id": "voyager-jupiter-magnetic-waves-1979",
+    "type": "item",
+    "title": "Voyager: Jupiter's magnetic field as sound (1979)",
+    "kind": "audio",
+    "status": "published",
+    "summary": "Plasma waves recorded by Voyager as it passed Jupiter in March 1979, as sound: the first 2 minutes.",
+    "tags": [
+      "sfx",
+      "field-recording",
+      "archival",
+      "mono",
+      "drone"
+    ],
+    "keywords": [
+      "Voyager",
+      "Jupiter",
+      "magnetosphere",
+      "plasma waves",
+      "sonification"
+    ],
+    "collections": [
+      "sound",
+      "space"
+    ],
+    "demos": [
+      "sonification",
+      "granular",
+      "audio-reactive"
+    ],
+    "date": "1979",
+    "creators": [
+      "NASA/JPL-Caltech"
+    ],
+    "creator_roles": [
+      {
+        "name": "NASA/JPL-Caltech",
+        "role": "producer"
+      }
+    ],
+    "rights": {
+      "status": "public-domain",
+      "license": "PD-USGov-NASA",
+      "license_url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-NASA"
+    },
+    "credit": "NASA/JPL-Caltech, 1979. Voyager. Wikimedia Commons. Public domain.",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Jupiter_Magnetic_Waves.webm",
+    "archive": "NASA / Wikimedia Commons (audio extracted from the video)",
+    "thumb": "items/voyager-jupiter-magnetic-waves-1979/thumb.webp",
+    "poster": "items/voyager-jupiter-magnetic-waves-1979/poster.webp",
+    "media": "items/voyager-jupiter-magnetic-waves-1979/media.mp3",
+    "video_media": "items/voyager-jupiter-magnetic-waves-1979/media.mp3",
+    "proxy": null,
+    "original": "items/voyager-jupiter-magnetic-waves-1979/original.mp3",
+    "width": null,
+    "height": null,
+    "aspect_ratio": null,
+    "duration": 120.0,
+    "fps": null,
+    "frames": null,
+    "triangles": null,
+    "splats": null,
+    "formula": null,
+    "math_type": null,
+    "bvh": null,
+    "bytes": 960428,
+    "url": "https://languel.github.io/mediatheque/items/voyager-jupiter-magnetic-waves-1979/media.mp3",
     "added": "2026-11-27"
   },
   {

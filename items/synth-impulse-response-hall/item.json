@@ -1,0 +1,147 @@
+{
+  "id": "synth-impulse-response-hall",
+  "title": "Impulse response, synthetic hall",
+  "kind": "audio",
+  "status": "published",
+  "summary": "A 2.5-second stereo impulse response of an imaginary hall (early reflections, then darkening noise): load it into a convolver for reverb.",
+  "description": "A 2.5-second stereo impulse response of an imaginary hall (early reflections, then darkening noise): load it into a convolver for reverb. Made from numbers by tools/synth_samples.py (no recordings). For looping and sampling, use original.wav: the mp3 adds a little silence at the start.",
+  "tags": [
+    "impulse-response",
+    "stereo",
+    "generated",
+    "short"
+  ],
+  "keywords": [
+    "impulse response",
+    "reverb",
+    "convolution",
+    "synthesized"
+  ],
+  "collections": [
+    "sound",
+    "synth"
+  ],
+  "demos": [
+    "convolution"
+  ],
+  "creators": [
+    {
+      "name": "Mediathèque (tools/synth_samples.py)",
+      "role": "synthesis"
+    }
+  ],
+  "date": "2026",
+  "source": {
+    "url": "https://github.com/languel/mediatheque/blob/main/tools/synth_samples.py",
+    "origin": "tools/synth_samples.py",
+    "archive": "Mediathèque",
+    "retrieved": "2026-11-27",
+    "via": null
+  },
+  "rights": {
+    "status": "public-domain",
+    "license": "CC0-1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit": "Impulse response, synthetic hall. Synthesized for Mediathèque, 2026. CC0.",
+    "notes": "Made for this archive from code; dedicated to the public domain (CC0 1.0)."
+  },
+  "files": {
+    "media": {
+      "path": "media.mp3",
+      "type": "audio/mpeg",
+      "bytes": 61484,
+      "sha256": "774b8eb4a3e15e5c1cbce95cdc6ba6cc70dbb830643dbe27792749cb444d7b42",
+      "duration": 2.5
+    },
+    "original": {
+      "path": "original.wav",
+      "type": "audio/wav",
+      "bytes": 441044,
+      "sha256": "98fcd1ecf45cf99776cdebf86e90dc2d6516cd4551d6d361d3aaf955ffdd8541",
+      "kept": true
+    },
+    "poster": {
+      "path": "poster.webp",
+      "type": "image/webp",
+      "bytes": 4508,
+      "sha256": "18e9616e582002f59301b96a413ea3ff42c92ca3ea989158fc44089d779c0aba",
+      "width": 960,
+      "height": 540
+    },
+    "thumb": {
+      "path": "thumb.webp",
+      "type": "image/webp",
+      "bytes": 2124,
+      "sha256": "17e03b352dc7d65a1b0534b9a472b8fd12cb6e356cd04859bc833bb602498f56",
+      "width": 480,
+      "height": 480
+    }
+  },
+  "provenance": [
+    {
+      "step": "obtained",
+      "from": "https://github.com/languel/mediatheque/blob/main/tools/synth_samples.py",
+      "date": "2026-11-27",
+      "sha256": "98fcd1ecf45cf99776cdebf86e90dc2d6516cd4551d6d361d3aaf955ffdd8541"
+    },
+    {
+      "step": "derived",
+      "file": "media.mp3",
+      "tool": "ffmpeg 9.1",
+      "args": "-vn -c:a libmp3lame -b:a 192k",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "probe 1.0",
+      "model": "ffprobe+pillow+trimesh",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "scenes 1.0",
+      "model": "ffmpeg-scene+silence",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "audio 1.0",
+      "model": "ffmpeg-pcm+onset-bpm",
+      "date": "2026-11-27"
+    }
+  ],
+  "added": "2026-11-27",
+  "updated": "2026-11-27",
+  "proposed": {
+    "scenes": {
+      "analyzer": "scenes",
+      "version": "1.0",
+      "confidence": 0.85,
+      "date": "2026-11-27",
+      "clips": [
+        {
+          "n": 1,
+          "title": "Clip 01 (0.0s–2.5s)",
+          "summary": "Segment 1 from 0.0s to 2.5s.",
+          "tags": [],
+          "demos": [],
+          "in": 0.0,
+          "out": 2.5,
+          "file": "clips/01.webm",
+          "thumb": "clips/01.thumb.webp"
+        }
+      ],
+      "silence_splits": [
+        1.47
+      ]
+    },
+    "audio": {
+      "analyzer": "audio",
+      "version": "1.0",
+      "confidence": 0.85,
+      "date": "2026-11-27",
+      "tags": [],
+      "rms": 0.0088
+    }
+  }
+}
