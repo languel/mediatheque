@@ -1,0 +1,301 @@
+{
+  "id": "edison-athlete-with-wand-1894",
+  "title": "Athlete with Wand (Edison, 1894)",
+  "kind": "video",
+  "status": "published",
+  "summary": "A gymnast from the Newark Turnverein swings a wand through squats, lunges and twists, alone against black.",
+  "description": "One of a series of Kinetoscope films made with athletes from the Newark Turnverein, filmed in the Black Maria against a black backdrop. A single full figure with arms and legs in clear, changing positions: a clean subject for pose estimation. Clips are cut as seamless loops.",
+  "tags": [
+    "person",
+    "single",
+    "fullbody",
+    "front",
+    "plain-bg",
+    "pose",
+    "sport",
+    "movement",
+    "repetitive",
+    "high-contrast",
+    "early-film",
+    "archival",
+    "bw",
+    "silent",
+    "static-camera",
+    "landscape-format",
+    "short",
+    "slow"
+  ],
+  "keywords": [
+    "Turnverein",
+    "gymnastics",
+    "wand drill",
+    "Black Maria"
+  ],
+  "collections": [
+    "earlyfilm"
+  ],
+  "demos": [
+    "pose",
+    "segmentation",
+    "tracking",
+    "loop",
+    "body-zones"
+  ],
+  "creators": [
+    {
+      "name": "Edison Manufacturing Co.",
+      "role": "producer"
+    }
+  ],
+  "date": "1894",
+  "source": {
+    "url": "https://commons.wikimedia.org/wiki/File:Athlete_With_Wand_(1894).webm",
+    "origin": "https://commons.wikimedia.org/wiki/File:Athlete_With_Wand_(1894).webm",
+    "archive": "Edison Manufacturing Co. / Wikimedia Commons",
+    "retrieved": "2026-11-27",
+    "via": null
+  },
+  "rights": {
+    "status": "public-domain",
+    "license": "PD-US-expired",
+    "license_url": "https://commons.wikimedia.org/wiki/Template:PD-US-expired",
+    "credit": "Edison Manufacturing Co., 1894. Athlete with Wand. Wikimedia Commons. Public domain.",
+    "notes": "Public domain early movement study with clear archival provenance. Audio removed on ingest (a music track added to a later video release); upstream file sha256 1fe0b584fecf7f52ef4132d24fce4a92fc95e9590c599a7a6197a38cf2f563fb."
+  },
+  "files": {
+    "media": {
+      "path": "media.webm",
+      "type": "video/webm",
+      "bytes": 7280516,
+      "sha256": "2b816418ccb0b7466e9f9b0013307eea604831dd671fa329f3bbbe646d083daf",
+      "duration": 39.5,
+      "width": 1280,
+      "height": 960,
+      "fps": 24.0,
+      "motion_curve": [
+        0.6,
+        3.93,
+        0.42,
+        1.68,
+        4.11,
+        0.62,
+        0.19,
+        0.0,
+        0.0,
+        0.48,
+        3.9,
+        11.07,
+        10.18,
+        9.34,
+        8.55,
+        7.45
+      ]
+    },
+    "proxy": {
+      "path": "proxy.webm",
+      "type": "video/webm",
+      "bytes": 2328581,
+      "sha256": "cd72d3c175bd20d2818c0ae71b5e39d050c137bf7504e317353ae5137ec36920"
+    },
+    "poster": {
+      "path": "poster.webp",
+      "type": "image/webp",
+      "bytes": 27056,
+      "sha256": "c9279e19191e1e2316a3dc4e4619ebfbf6d5587bc528e8df0bd1ca317796b424",
+      "width": 1280,
+      "height": 960
+    },
+    "thumb": {
+      "path": "thumb.webp",
+      "type": "image/webp",
+      "bytes": 11980,
+      "sha256": "8b80bcbcd87dc584a793e00a4164196c3168d629a00549d9c1aacdad2441795a",
+      "width": 480,
+      "height": 480
+    },
+    "original": {
+      "path": "original.webm",
+      "type": "video/webm",
+      "bytes": 7368976,
+      "sha256": "b11858c3b85d1f990d7ec3e05ce4f5894227bd0ecca26657187a5d2eeea8f2d1",
+      "kept": true
+    }
+  },
+  "provenance": [
+    {
+      "step": "obtained",
+      "from": "https://commons.wikimedia.org/wiki/File:Athlete_With_Wand_(1894).webm",
+      "date": "2026-11-27",
+      "sha256": "b11858c3b85d1f990d7ec3e05ce4f5894227bd0ecca26657187a5d2eeea8f2d1"
+    },
+    {
+      "step": "derived",
+      "file": "media.webm",
+      "tool": "ffmpeg 9.1",
+      "args": "-vf scale='min(1280,iw)':-2 -c:v libvpx-vp9 -crf 33 -b:v 0 -row-mt 1 -cpu-used 4 -c:a libopus -b:a 96k",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "derived",
+      "file": "proxy.webm",
+      "tool": "ffmpeg 9.1",
+      "args": "-vf fps=15,scale='min(768,iw)':-2 -c:v libvpx-vp9 -crf 35 -b:v 0 -row-mt 1 -cpu-used 4 -an",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "derived",
+      "file": "poster.webp",
+      "tool": "ffmpeg 9.1 + Pillow",
+      "args": "-ss 3.95 -frames:v 1 -> webp",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "derived",
+      "file": "thumb.webp",
+      "tool": "Pillow",
+      "args": "center-crop 480x480 webp",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "probe 1.0",
+      "model": "ffprobe+pillow+trimesh",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "scenes 1.0",
+      "model": "ffmpeg-scene+silence",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "flow 1.0",
+      "model": "ffmpeg-rawgray-flow",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "audio 1.0",
+      "model": "ffmpeg-pcm+onset-bpm",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "derived",
+      "file": "clips/01.webm",
+      "tool": "ffmpeg",
+      "args": "-ss 16.042 -t 2.333 (clip 01)",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "derived",
+      "file": "clips/02.webm",
+      "tool": "ffmpeg",
+      "args": "-ss 20.333 -t 2.625 (clip 02)",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "derived",
+      "file": "clips/03.webm",
+      "tool": "ffmpeg",
+      "args": "-ss 27.75 -t 2.375 (clip 03)",
+      "date": "2026-11-27"
+    }
+  ],
+  "added": "2026-11-27",
+  "updated": "2026-11-27",
+  "proposed": {
+    "flow": {
+      "analyzer": "flow",
+      "version": "1.0",
+      "confidence": 0.85,
+      "date": "2026-11-27",
+      "tags": [],
+      "mean_motion": 3.84,
+      "border_motion": 2.31
+    }
+  },
+  "clips": [
+    {
+      "n": 1,
+      "title": "Loop: squat and lunges",
+      "summary": "Wand overhead in a deep squat, a lunge to each side, and back: a seamless 2.3-second loop.",
+      "tags": [
+        "person",
+        "single",
+        "fullbody",
+        "front",
+        "plain-bg",
+        "pose",
+        "sport",
+        "repetitive",
+        "loop-friendly",
+        "bw"
+      ],
+      "demos": [
+        "pose",
+        "segmentation",
+        "tracking",
+        "loop"
+      ],
+      "in": 16.042,
+      "out": 18.375,
+      "file": "clips/01.webm",
+      "thumb": "clips/01.thumb.webp"
+    },
+    {
+      "n": 2,
+      "title": "Loop: overhead and twist",
+      "summary": "Wand overhead, a twist to the side with the wand upright, and back: a seamless 2.6-second loop.",
+      "tags": [
+        "person",
+        "single",
+        "fullbody",
+        "front",
+        "plain-bg",
+        "pose",
+        "sport",
+        "repetitive",
+        "loop-friendly",
+        "bw"
+      ],
+      "demos": [
+        "pose",
+        "segmentation",
+        "tracking",
+        "loop"
+      ],
+      "in": 20.333,
+      "out": 22.958,
+      "file": "clips/02.webm",
+      "thumb": "clips/02.thumb.webp"
+    },
+    {
+      "n": 3,
+      "title": "Loop: squat and reach",
+      "summary": "From a squat, the wand swings out at arm's length and back: a seamless 2.4-second loop.",
+      "tags": [
+        "person",
+        "single",
+        "fullbody",
+        "front",
+        "plain-bg",
+        "pose",
+        "sport",
+        "repetitive",
+        "loop-friendly",
+        "bw"
+      ],
+      "demos": [
+        "pose",
+        "segmentation",
+        "tracking",
+        "loop"
+      ],
+      "in": 27.75,
+      "out": 30.125,
+      "file": "clips/03.webm",
+      "thumb": "clips/03.thumb.webp"
+    }
+  ]
+}

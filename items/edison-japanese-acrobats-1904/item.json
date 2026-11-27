@@ -1,0 +1,286 @@
+{
+  "id": "edison-japanese-acrobats-1904",
+  "title": "Japanese Acrobats (Edison, 1904)",
+  "kind": "video",
+  "status": "published",
+  "summary": "A Japanese foot-juggler lies on his back and spins, tosses and balances a boy on his feet.",
+  "description": "From the Edison catalogue: a Japanese juggler performs feats with a boy, lying on his back on the floor and spinning him with his feet (a Risley act), before a painted garden backdrop. Small copy (320x240).",
+  "tags": [
+    "person",
+    "pair",
+    "fullbody",
+    "front",
+    "movement",
+    "jump",
+    "sport",
+    "busy-bg",
+    "early-film",
+    "archival",
+    "bw",
+    "silent",
+    "static-camera",
+    "landscape-format",
+    "cuts",
+    "fast"
+  ],
+  "keywords": [
+    "Risley act",
+    "foot juggling",
+    "acrobats"
+  ],
+  "collections": [
+    "earlyfilm"
+  ],
+  "demos": [
+    "pose",
+    "tracking",
+    "loop",
+    "segmentation"
+  ],
+  "creators": [
+    {
+      "name": "Edwin S. Porter",
+      "role": "director"
+    }
+  ],
+  "date": "1904-04-29",
+  "source": {
+    "url": "https://commons.wikimedia.org/wiki/File:Japanese_Acrobats_(1904).webm",
+    "origin": "https://commons.wikimedia.org/wiki/File:Japanese_Acrobats_(1904).webm",
+    "archive": "Edison Manufacturing Co. / Wikimedia Commons",
+    "retrieved": "2026-11-27",
+    "via": null
+  },
+  "rights": {
+    "status": "public-domain",
+    "license": "PD-US-expired",
+    "license_url": "https://commons.wikimedia.org/wiki/Template:PD-US-expired",
+    "credit": "Edwin S. Porter, 1904. Japanese Acrobats. Edison Manufacturing Co. / Wikimedia Commons. Public domain.",
+    "notes": "Public domain early movement study with clear archival provenance."
+  },
+  "files": {
+    "media": {
+      "path": "media.webm",
+      "type": "video/webm",
+      "bytes": 2950460,
+      "sha256": "0653030e8bb6349e34c5240fdf7b83afb049ef36da40f7ddc2d8fade9a11f650",
+      "duration": 107.04,
+      "width": 320,
+      "height": 240,
+      "fps": 29.97,
+      "motion_curve": [
+        0.43,
+        0.47,
+        57.05,
+        22.18,
+        18.05,
+        17.78,
+        16.33,
+        18.32,
+        17.93,
+        17.0,
+        13.4,
+        15.35,
+        22.62,
+        14.54,
+        19.55,
+        15.14
+      ]
+    },
+    "proxy": {
+      "path": "proxy.webm",
+      "type": "video/webm",
+      "bytes": 4738644,
+      "sha256": "5bf4ab727906931aa497c9cf0d69f4c1c941a43636c13519c68cf76f710f120f"
+    },
+    "poster": {
+      "path": "poster.webp",
+      "type": "image/webp",
+      "bytes": 15698,
+      "sha256": "203175a725ff483cc222af552ea6b79f86d5ad65a83ff30eeaf386fbc2cb99bd",
+      "width": 320,
+      "height": 240
+    },
+    "thumb": {
+      "path": "thumb.webp",
+      "type": "image/webp",
+      "bytes": 21868,
+      "sha256": "a9dfde78dd38bcaee6707fd134c5e2dcf40d9f533626276f2d07b2a5d62fbce2",
+      "width": 480,
+      "height": 480
+    },
+    "original": {
+      "path": "original.webm",
+      "type": "video/webm",
+      "bytes": 2950460,
+      "sha256": "0653030e8bb6349e34c5240fdf7b83afb049ef36da40f7ddc2d8fade9a11f650",
+      "kept": true
+    }
+  },
+  "provenance": [
+    {
+      "step": "obtained",
+      "from": "https://commons.wikimedia.org/wiki/File:Japanese_Acrobats_(1904).webm",
+      "date": "2026-11-27",
+      "sha256": "0653030e8bb6349e34c5240fdf7b83afb049ef36da40f7ddc2d8fade9a11f650"
+    },
+    {
+      "step": "derived",
+      "file": "media.webm",
+      "tool": "copy (web-ready source)",
+      "args": "cp edison-japanese-acrobats-1904.webm media.webm",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "derived",
+      "file": "proxy.webm",
+      "tool": "ffmpeg 9.1",
+      "args": "-vf fps=15,scale='min(768,iw)':-2 -c:v libvpx-vp9 -crf 35 -b:v 0 -row-mt 1 -cpu-used 4 -an",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "derived",
+      "file": "poster.webp",
+      "tool": "ffmpeg 9.1 + Pillow",
+      "args": "-ss 10.7 -frames:v 1 -> webp",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "derived",
+      "file": "thumb.webp",
+      "tool": "Pillow",
+      "args": "center-crop 480x480 webp",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "probe 1.0",
+      "model": "ffprobe+pillow+trimesh",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "scenes 1.0",
+      "model": "ffmpeg-scene+silence",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "flow 1.0",
+      "model": "ffmpeg-rawgray-flow",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "audio 1.0",
+      "model": "ffmpeg-pcm+onset-bpm",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "derived",
+      "file": "clips/01.webm",
+      "tool": "ffmpeg",
+      "args": "-ss 39.039 -t 4.17 (clip 01)",
+      "date": "2026-11-27"
+    }
+  ],
+  "added": "2026-11-27",
+  "updated": "2026-11-27",
+  "proposed": {
+    "scenes": {
+      "analyzer": "scenes",
+      "version": "1.0",
+      "confidence": 0.85,
+      "date": "2026-11-27",
+      "clips": [
+        {
+          "n": 1,
+          "title": "Clip 01 (0.0s–2.9s)",
+          "summary": "Segment 1 from 0.0s to 2.9s.",
+          "tags": [],
+          "demos": [],
+          "in": 0.0,
+          "out": 2.94,
+          "file": "clips/01.webm",
+          "thumb": "clips/01.thumb.webp"
+        },
+        {
+          "n": 2,
+          "title": "Clip 02 (2.9s–38.5s)",
+          "summary": "Segment 2 from 2.9s to 38.5s.",
+          "tags": [],
+          "demos": [],
+          "in": 2.94,
+          "out": 38.54,
+          "file": "clips/02.webm",
+          "thumb": "clips/02.thumb.webp"
+        },
+        {
+          "n": 3,
+          "title": "Clip 03 (38.5s–106.0s)",
+          "summary": "Segment 3 from 38.5s to 106.0s.",
+          "tags": [],
+          "demos": [],
+          "in": 38.54,
+          "out": 105.97,
+          "file": "clips/03.webm",
+          "thumb": "clips/03.thumb.webp"
+        },
+        {
+          "n": 4,
+          "title": "Clip 04 (106.0s–107.0s)",
+          "summary": "Segment 4 from 106.0s to 107.0s.",
+          "tags": [],
+          "demos": [],
+          "in": 105.97,
+          "out": 107.04,
+          "file": "clips/04.webm",
+          "thumb": "clips/04.thumb.webp"
+        }
+      ],
+      "scene_cuts": [
+        2.94,
+        38.54,
+        105.97,
+        106.97
+      ]
+    },
+    "flow": {
+      "analyzer": "flow",
+      "version": "1.0",
+      "confidence": 0.85,
+      "date": "2026-11-27",
+      "tags": [
+        "moving-camera"
+      ],
+      "mean_motion": 17.93,
+      "border_motion": 14.31
+    }
+  },
+  "clips": [
+    {
+      "n": 1,
+      "title": "Loop: the boy jumps",
+      "summary": "Balanced on the juggler's feet, the boy jumps and lands back in place: a 4.2-second loop with a small jump where it joins.",
+      "tags": [
+        "person",
+        "pair",
+        "fullbody",
+        "front",
+        "jump",
+        "sport",
+        "loop-friendly",
+        "bw"
+      ],
+      "demos": [
+        "pose",
+        "tracking",
+        "loop"
+      ],
+      "in": 39.039,
+      "out": 43.209,
+      "file": "clips/01.webm",
+      "thumb": "clips/01.thumb.webp"
+    }
+  ]
+}

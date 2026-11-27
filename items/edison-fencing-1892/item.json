@@ -1,0 +1,184 @@
+{
+  "id": "edison-fencing-1892",
+  "title": "Fencing (Edison, 1892)",
+  "kind": "video",
+  "status": "published",
+  "summary": "Two fencers lunge and parry: under a second of film, a few distinct frames, made to be looped like a flip-book.",
+  "description": "An experimental Kinetograph test made at Edison's laboratory in 1892, before the Black Maria: two men fencing. The film holds only a few distinct frames, each repeated, so it plays as a short flip-book loop rather than smooth motion.",
+  "tags": [
+    "person",
+    "pair",
+    "fullbody",
+    "side",
+    "fight",
+    "sport",
+    "movement",
+    "fast",
+    "loop-friendly",
+    "early-film",
+    "archival",
+    "bw",
+    "silent",
+    "static-camera",
+    "landscape-format",
+    "short",
+    "cuts"
+  ],
+  "keywords": [
+    "Kinetograph",
+    "experimental film",
+    "fencing"
+  ],
+  "collections": [
+    "earlyfilm"
+  ],
+  "demos": [
+    "pose",
+    "tracking",
+    "loop",
+    "motion-trails"
+  ],
+  "creators": [
+    {
+      "name": "Edison Manufacturing Co.",
+      "role": "producer"
+    }
+  ],
+  "date": "1892",
+  "source": {
+    "url": "https://commons.wikimedia.org/wiki/File:1892_Fencing.webm",
+    "origin": "https://commons.wikimedia.org/wiki/File:1892_Fencing.webm",
+    "archive": "Edison Manufacturing Co. / Wikimedia Commons",
+    "retrieved": "2026-11-27",
+    "via": null
+  },
+  "rights": {
+    "status": "public-domain",
+    "license": "PD-US-expired",
+    "license_url": "https://commons.wikimedia.org/wiki/Template:PD-US-expired",
+    "credit": "Edison Manufacturing Co., 1892. Fencing. Wikimedia Commons. Public domain.",
+    "notes": "Public domain early movement study with clear archival provenance. Audio removed on ingest (a music track added to a later video release); upstream file sha256 2357917b29bc71120998acdd5a73f769104a02706d2f36923a9d109840f51ef1."
+  },
+  "files": {
+    "media": {
+      "path": "media.webm",
+      "type": "video/webm",
+      "bytes": 65057,
+      "sha256": "c4e64527a09cb4454689cd7067bb5714f254a921be50aff49a41da20a909b9f6",
+      "duration": 0.933,
+      "width": 480,
+      "height": 360,
+      "fps": 30.0,
+      "motion_curve": [
+        33.02,
+        64.39,
+        69.05,
+        40.94
+      ]
+    },
+    "proxy": {
+      "path": "proxy.webm",
+      "type": "video/webm",
+      "bytes": 58623,
+      "sha256": "2146464727182b6ad2a6a09c04ab08f56b8433dcb7cfffe8e1044d40732a81a2"
+    },
+    "poster": {
+      "path": "poster.webp",
+      "type": "image/webp",
+      "bytes": 10684,
+      "sha256": "b9098d9dcd54ef99dab9447d62d1eb54f323c013478ee508a8feab2f8e5a7aa4",
+      "width": 480,
+      "height": 360
+    },
+    "thumb": {
+      "path": "thumb.webp",
+      "type": "image/webp",
+      "bytes": 9824,
+      "sha256": "70e265fd2ebfe26faa30cbd4cb243647ba576f72ae64df10f28cff68dd91e8fe",
+      "width": 480,
+      "height": 480
+    },
+    "original": {
+      "path": "original.webm",
+      "type": "video/webm",
+      "bytes": 65057,
+      "sha256": "c4e64527a09cb4454689cd7067bb5714f254a921be50aff49a41da20a909b9f6",
+      "kept": true
+    }
+  },
+  "provenance": [
+    {
+      "step": "obtained",
+      "from": "https://commons.wikimedia.org/wiki/File:1892_Fencing.webm",
+      "date": "2026-11-27",
+      "sha256": "c4e64527a09cb4454689cd7067bb5714f254a921be50aff49a41da20a909b9f6"
+    },
+    {
+      "step": "derived",
+      "file": "media.webm",
+      "tool": "copy (web-ready source)",
+      "args": "cp edison-fencing-1892.webm media.webm",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "derived",
+      "file": "proxy.webm",
+      "tool": "ffmpeg 9.1",
+      "args": "-vf fps=15,scale='min(768,iw)':-2 -c:v libvpx-vp9 -crf 35 -b:v 0 -row-mt 1 -cpu-used 4 -an",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "derived",
+      "file": "poster.webp",
+      "tool": "ffmpeg 9.1 + Pillow",
+      "args": "-ss 0.09 -frames:v 1 -> webp",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "derived",
+      "file": "thumb.webp",
+      "tool": "Pillow",
+      "args": "center-crop 480x480 webp",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "probe 1.0",
+      "model": "ffprobe+pillow+trimesh",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "scenes 1.0",
+      "model": "ffmpeg-scene+silence",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "flow 1.0",
+      "model": "ffmpeg-rawgray-flow",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "audio 1.0",
+      "model": "ffmpeg-pcm+onset-bpm",
+      "date": "2026-11-27"
+    }
+  ],
+  "added": "2026-11-27",
+  "updated": "2026-11-27",
+  "proposed": {
+    "flow": {
+      "analyzer": "flow",
+      "version": "1.0",
+      "confidence": 0.85,
+      "date": "2026-11-27",
+      "tags": [
+        "moving-camera"
+      ],
+      "mean_motion": 51.85,
+      "border_motion": 53.48
+    }
+  }
+}

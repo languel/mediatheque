@@ -3926,6 +3926,269 @@
     "added": "2026-11-27"
   },
   {
+    "id": "edison-athlete-with-wand-1894",
+    "type": "item",
+    "title": "Athlete with Wand (Edison, 1894)",
+    "kind": "video",
+    "status": "published",
+    "summary": "A gymnast from the Newark Turnverein swings a wand through squats, lunges and twists, alone against black.",
+    "tags": [
+      "person",
+      "single",
+      "fullbody",
+      "front",
+      "plain-bg",
+      "pose",
+      "sport",
+      "movement",
+      "repetitive",
+      "high-contrast",
+      "early-film",
+      "archival",
+      "bw",
+      "silent",
+      "static-camera",
+      "landscape-format",
+      "short",
+      "slow"
+    ],
+    "keywords": [
+      "Turnverein",
+      "gymnastics",
+      "wand drill",
+      "Black Maria"
+    ],
+    "collections": [
+      "earlyfilm"
+    ],
+    "demos": [
+      "pose",
+      "segmentation",
+      "tracking",
+      "loop",
+      "body-zones"
+    ],
+    "date": "1894",
+    "creators": [
+      "Edison Manufacturing Co."
+    ],
+    "creator_roles": [
+      {
+        "name": "Edison Manufacturing Co.",
+        "role": "producer"
+      }
+    ],
+    "rights": {
+      "status": "public-domain",
+      "license": "PD-US-expired",
+      "license_url": "https://commons.wikimedia.org/wiki/Template:PD-US-expired"
+    },
+    "credit": "Edison Manufacturing Co., 1894. Athlete with Wand. Wikimedia Commons. Public domain.",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Athlete_With_Wand_(1894).webm",
+    "archive": "Edison Manufacturing Co. / Wikimedia Commons",
+    "thumb": "items/edison-athlete-with-wand-1894/thumb.webp",
+    "poster": "items/edison-athlete-with-wand-1894/poster.webp",
+    "media": "items/edison-athlete-with-wand-1894/media.webm",
+    "video_media": "items/edison-athlete-with-wand-1894/media.webm",
+    "proxy": "items/edison-athlete-with-wand-1894/proxy.webm",
+    "original": "items/edison-athlete-with-wand-1894/original.webm",
+    "width": 1280,
+    "height": 960,
+    "aspect_ratio": "4:3",
+    "duration": 39.5,
+    "fps": 24.0,
+    "frames": null,
+    "triangles": null,
+    "splats": null,
+    "formula": null,
+    "math_type": null,
+    "bvh": null,
+    "bytes": 7280516,
+    "url": "https://languel.github.io/mediatheque/items/edison-athlete-with-wand-1894/media.webm",
+    "added": "2026-11-27",
+    "clips_count": 3
+  },
+  {
+    "id": "edison-athlete-with-wand-1894/01",
+    "type": "clip",
+    "parent": "edison-athlete-with-wand-1894",
+    "parent_title": "Athlete with Wand (Edison, 1894)",
+    "n": 1,
+    "title": "Loop: squat and lunges",
+    "kind": "video",
+    "status": "published",
+    "summary": "Wand overhead in a deep squat, a lunge to each side, and back: a seamless 2.3-second loop.",
+    "tags": [
+      "person",
+      "single",
+      "fullbody",
+      "front",
+      "plain-bg",
+      "pose",
+      "sport",
+      "repetitive",
+      "loop-friendly",
+      "bw"
+    ],
+    "keywords": [
+      "Turnverein",
+      "gymnastics",
+      "wand drill",
+      "Black Maria"
+    ],
+    "collections": [
+      "earlyfilm"
+    ],
+    "demos": [
+      "pose",
+      "segmentation",
+      "tracking",
+      "loop"
+    ],
+    "date": "1894",
+    "creators": [
+      "Edison Manufacturing Co."
+    ],
+    "rights": {
+      "status": "public-domain",
+      "license": "PD-US-expired",
+      "license_url": "https://commons.wikimedia.org/wiki/Template:PD-US-expired"
+    },
+    "credit": "Edison Manufacturing Co., 1894. Athlete with Wand. Wikimedia Commons. Public domain.",
+    "in": 16.042,
+    "out": 18.375,
+    "duration": 2.33,
+    "width": 1280,
+    "height": 960,
+    "aspect_ratio": "4:3",
+    "bytes": 343237,
+    "thumb": "items/edison-athlete-with-wand-1894/clips/01.thumb.webp",
+    "media": "items/edison-athlete-with-wand-1894/clips/01.webm",
+    "parent_media": "items/edison-athlete-with-wand-1894/media.webm#t=16.042,18.375",
+    "url": "https://languel.github.io/mediatheque/items/edison-athlete-with-wand-1894/clips/01.webm",
+    "added": "2026-11-27"
+  },
+  {
+    "id": "edison-athlete-with-wand-1894/02",
+    "type": "clip",
+    "parent": "edison-athlete-with-wand-1894",
+    "parent_title": "Athlete with Wand (Edison, 1894)",
+    "n": 2,
+    "title": "Loop: overhead and twist",
+    "kind": "video",
+    "status": "published",
+    "summary": "Wand overhead, a twist to the side with the wand upright, and back: a seamless 2.6-second loop.",
+    "tags": [
+      "person",
+      "single",
+      "fullbody",
+      "front",
+      "plain-bg",
+      "pose",
+      "sport",
+      "repetitive",
+      "loop-friendly",
+      "bw"
+    ],
+    "keywords": [
+      "Turnverein",
+      "gymnastics",
+      "wand drill",
+      "Black Maria"
+    ],
+    "collections": [
+      "earlyfilm"
+    ],
+    "demos": [
+      "pose",
+      "segmentation",
+      "tracking",
+      "loop"
+    ],
+    "date": "1894",
+    "creators": [
+      "Edison Manufacturing Co."
+    ],
+    "rights": {
+      "status": "public-domain",
+      "license": "PD-US-expired",
+      "license_url": "https://commons.wikimedia.org/wiki/Template:PD-US-expired"
+    },
+    "credit": "Edison Manufacturing Co., 1894. Athlete with Wand. Wikimedia Commons. Public domain.",
+    "in": 20.333,
+    "out": 22.958,
+    "duration": 2.62,
+    "width": 1280,
+    "height": 960,
+    "aspect_ratio": "4:3",
+    "bytes": 408002,
+    "thumb": "items/edison-athlete-with-wand-1894/clips/02.thumb.webp",
+    "media": "items/edison-athlete-with-wand-1894/clips/02.webm",
+    "parent_media": "items/edison-athlete-with-wand-1894/media.webm#t=20.333,22.958",
+    "url": "https://languel.github.io/mediatheque/items/edison-athlete-with-wand-1894/clips/02.webm",
+    "added": "2026-11-27"
+  },
+  {
+    "id": "edison-athlete-with-wand-1894/03",
+    "type": "clip",
+    "parent": "edison-athlete-with-wand-1894",
+    "parent_title": "Athlete with Wand (Edison, 1894)",
+    "n": 3,
+    "title": "Loop: squat and reach",
+    "kind": "video",
+    "status": "published",
+    "summary": "From a squat, the wand swings out at arm's length and back: a seamless 2.4-second loop.",
+    "tags": [
+      "person",
+      "single",
+      "fullbody",
+      "front",
+      "plain-bg",
+      "pose",
+      "sport",
+      "repetitive",
+      "loop-friendly",
+      "bw"
+    ],
+    "keywords": [
+      "Turnverein",
+      "gymnastics",
+      "wand drill",
+      "Black Maria"
+    ],
+    "collections": [
+      "earlyfilm"
+    ],
+    "demos": [
+      "pose",
+      "segmentation",
+      "tracking",
+      "loop"
+    ],
+    "date": "1894",
+    "creators": [
+      "Edison Manufacturing Co."
+    ],
+    "rights": {
+      "status": "public-domain",
+      "license": "PD-US-expired",
+      "license_url": "https://commons.wikimedia.org/wiki/Template:PD-US-expired"
+    },
+    "credit": "Edison Manufacturing Co., 1894. Athlete with Wand. Wikimedia Commons. Public domain.",
+    "in": 27.75,
+    "out": 30.125,
+    "duration": 2.38,
+    "width": 1280,
+    "height": 960,
+    "aspect_ratio": "4:3",
+    "bytes": 363081,
+    "thumb": "items/edison-athlete-with-wand-1894/clips/03.thumb.webp",
+    "media": "items/edison-athlete-with-wand-1894/clips/03.webm",
+    "parent_media": "items/edison-athlete-with-wand-1894/media.webm#t=27.75,30.125",
+    "url": "https://languel.github.io/mediatheque/items/edison-athlete-with-wand-1894/clips/03.webm",
+    "added": "2026-11-27"
+  },
+  {
     "id": "edison-blacksmith-scene-1893",
     "type": "item",
     "title": "Blacksmith Scene (Edison, 1893)",
@@ -4077,6 +4340,362 @@
     "bvh": null,
     "bytes": 5763846,
     "url": "https://languel.github.io/mediatheque/items/edison-dickson-experimental-sound-film-1894/media.webm",
+    "added": "2026-11-27"
+  },
+  {
+    "id": "edison-fencing-1892",
+    "type": "item",
+    "title": "Fencing (Edison, 1892)",
+    "kind": "video",
+    "status": "published",
+    "summary": "Two fencers lunge and parry: under a second of film, a few distinct frames, made to be looped like a flip-book.",
+    "tags": [
+      "person",
+      "pair",
+      "fullbody",
+      "side",
+      "fight",
+      "sport",
+      "movement",
+      "fast",
+      "loop-friendly",
+      "early-film",
+      "archival",
+      "bw",
+      "silent",
+      "static-camera",
+      "landscape-format",
+      "short",
+      "cuts"
+    ],
+    "keywords": [
+      "Kinetograph",
+      "experimental film",
+      "fencing"
+    ],
+    "collections": [
+      "earlyfilm"
+    ],
+    "demos": [
+      "pose",
+      "tracking",
+      "loop",
+      "motion-trails"
+    ],
+    "date": "1892",
+    "creators": [
+      "Edison Manufacturing Co."
+    ],
+    "creator_roles": [
+      {
+        "name": "Edison Manufacturing Co.",
+        "role": "producer"
+      }
+    ],
+    "rights": {
+      "status": "public-domain",
+      "license": "PD-US-expired",
+      "license_url": "https://commons.wikimedia.org/wiki/Template:PD-US-expired"
+    },
+    "credit": "Edison Manufacturing Co., 1892. Fencing. Wikimedia Commons. Public domain.",
+    "source_url": "https://commons.wikimedia.org/wiki/File:1892_Fencing.webm",
+    "archive": "Edison Manufacturing Co. / Wikimedia Commons",
+    "thumb": "items/edison-fencing-1892/thumb.webp",
+    "poster": "items/edison-fencing-1892/poster.webp",
+    "media": "items/edison-fencing-1892/media.webm",
+    "video_media": "items/edison-fencing-1892/media.webm",
+    "proxy": "items/edison-fencing-1892/proxy.webm",
+    "original": "items/edison-fencing-1892/original.webm",
+    "width": 480,
+    "height": 360,
+    "aspect_ratio": "4:3",
+    "duration": 0.933,
+    "fps": 30.0,
+    "frames": null,
+    "triangles": null,
+    "splats": null,
+    "formula": null,
+    "math_type": null,
+    "bvh": null,
+    "bytes": 65057,
+    "url": "https://languel.github.io/mediatheque/items/edison-fencing-1892/media.webm",
+    "added": "2026-11-27"
+  },
+  {
+    "id": "edison-hadj-cheriff-1894",
+    "type": "item",
+    "title": "Hadj Cheriff (Edison, 1894)",
+    "kind": "video",
+    "status": "published",
+    "summary": "Hadj Cheriff, an acrobat and knife juggler from Buffalo Bill's show, hops, crouches and turns somersaults.",
+    "tags": [
+      "person",
+      "single",
+      "fullbody",
+      "side",
+      "plain-bg",
+      "jump",
+      "movement",
+      "fast",
+      "high-contrast",
+      "early-film",
+      "archival",
+      "bw",
+      "silent",
+      "static-camera",
+      "landscape-format",
+      "short",
+      "cuts"
+    ],
+    "keywords": [
+      "acrobat",
+      "Buffalo Bill's Wild West",
+      "Black Maria"
+    ],
+    "collections": [
+      "earlyfilm"
+    ],
+    "demos": [
+      "pose",
+      "tracking",
+      "loop",
+      "motion-trails"
+    ],
+    "date": "1894-10-06",
+    "creators": [
+      "William K. L. Dickson",
+      "Hadj Cheriff"
+    ],
+    "creator_roles": [
+      {
+        "name": "William K. L. Dickson",
+        "role": "director"
+      },
+      {
+        "name": "Hadj Cheriff",
+        "role": "performer"
+      }
+    ],
+    "rights": {
+      "status": "public-domain",
+      "license": "PD-US-expired",
+      "license_url": "https://commons.wikimedia.org/wiki/Template:PD-US-expired"
+    },
+    "credit": "William K. L. Dickson, 1894. Hadj Cheriff. Edison Manufacturing Co. / Wikimedia Commons. Public domain.",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Hadj_Cheriff_(1894).webm",
+    "archive": "Edison Manufacturing Co. / Wikimedia Commons",
+    "thumb": "items/edison-hadj-cheriff-1894/thumb.webp",
+    "poster": "items/edison-hadj-cheriff-1894/poster.webp",
+    "media": "items/edison-hadj-cheriff-1894/media.webm",
+    "video_media": "items/edison-hadj-cheriff-1894/media.webm",
+    "proxy": "items/edison-hadj-cheriff-1894/proxy.webm",
+    "original": "items/edison-hadj-cheriff-1894/original.webm",
+    "width": 320,
+    "height": 240,
+    "aspect_ratio": "4:3",
+    "duration": 21.955,
+    "fps": 29.97,
+    "frames": null,
+    "triangles": null,
+    "splats": null,
+    "formula": null,
+    "math_type": null,
+    "bvh": null,
+    "bytes": 626927,
+    "url": "https://languel.github.io/mediatheque/items/edison-hadj-cheriff-1894/media.webm",
+    "added": "2026-11-27",
+    "clips_count": 1
+  },
+  {
+    "id": "edison-hadj-cheriff-1894/01",
+    "type": "clip",
+    "parent": "edison-hadj-cheriff-1894",
+    "parent_title": "Hadj Cheriff (Edison, 1894)",
+    "n": 1,
+    "title": "Loop: crouching hops",
+    "kind": "video",
+    "status": "published",
+    "summary": "Hadj Cheriff hops forward in a crouch, arms out: a 1.6-second loop with a slight jump where it joins (play it back and forth for a smooth loop).",
+    "tags": [
+      "person",
+      "single",
+      "fullbody",
+      "side",
+      "plain-bg",
+      "jump",
+      "loop-friendly",
+      "bw"
+    ],
+    "keywords": [
+      "acrobat",
+      "Buffalo Bill's Wild West",
+      "Black Maria"
+    ],
+    "collections": [
+      "earlyfilm"
+    ],
+    "demos": [
+      "pose",
+      "tracking",
+      "loop"
+    ],
+    "date": "1894-10-06",
+    "creators": [
+      "William K. L. Dickson",
+      "Hadj Cheriff"
+    ],
+    "rights": {
+      "status": "public-domain",
+      "license": "PD-US-expired",
+      "license_url": "https://commons.wikimedia.org/wiki/Template:PD-US-expired"
+    },
+    "credit": "William K. L. Dickson, 1894. Hadj Cheriff. Edison Manufacturing Co. / Wikimedia Commons. Public domain.",
+    "in": 13.213,
+    "out": 14.781,
+    "duration": 1.57,
+    "width": 320,
+    "height": 240,
+    "aspect_ratio": "4:3",
+    "bytes": 50982,
+    "thumb": "items/edison-hadj-cheriff-1894/clips/01.thumb.webp",
+    "media": "items/edison-hadj-cheriff-1894/clips/01.webm",
+    "parent_media": "items/edison-hadj-cheriff-1894/media.webm#t=13.213,14.781",
+    "url": "https://languel.github.io/mediatheque/items/edison-hadj-cheriff-1894/clips/01.webm",
+    "added": "2026-11-27"
+  },
+  {
+    "id": "edison-japanese-acrobats-1904",
+    "type": "item",
+    "title": "Japanese Acrobats (Edison, 1904)",
+    "kind": "video",
+    "status": "published",
+    "summary": "A Japanese foot-juggler lies on his back and spins, tosses and balances a boy on his feet.",
+    "tags": [
+      "person",
+      "pair",
+      "fullbody",
+      "front",
+      "movement",
+      "jump",
+      "sport",
+      "busy-bg",
+      "early-film",
+      "archival",
+      "bw",
+      "silent",
+      "static-camera",
+      "landscape-format",
+      "cuts",
+      "fast"
+    ],
+    "keywords": [
+      "Risley act",
+      "foot juggling",
+      "acrobats"
+    ],
+    "collections": [
+      "earlyfilm"
+    ],
+    "demos": [
+      "pose",
+      "tracking",
+      "loop",
+      "segmentation"
+    ],
+    "date": "1904-04-29",
+    "creators": [
+      "Edwin S. Porter"
+    ],
+    "creator_roles": [
+      {
+        "name": "Edwin S. Porter",
+        "role": "director"
+      }
+    ],
+    "rights": {
+      "status": "public-domain",
+      "license": "PD-US-expired",
+      "license_url": "https://commons.wikimedia.org/wiki/Template:PD-US-expired"
+    },
+    "credit": "Edwin S. Porter, 1904. Japanese Acrobats. Edison Manufacturing Co. / Wikimedia Commons. Public domain.",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Japanese_Acrobats_(1904).webm",
+    "archive": "Edison Manufacturing Co. / Wikimedia Commons",
+    "thumb": "items/edison-japanese-acrobats-1904/thumb.webp",
+    "poster": "items/edison-japanese-acrobats-1904/poster.webp",
+    "media": "items/edison-japanese-acrobats-1904/media.webm",
+    "video_media": "items/edison-japanese-acrobats-1904/media.webm",
+    "proxy": "items/edison-japanese-acrobats-1904/proxy.webm",
+    "original": "items/edison-japanese-acrobats-1904/original.webm",
+    "width": 320,
+    "height": 240,
+    "aspect_ratio": "4:3",
+    "duration": 107.04,
+    "fps": 29.97,
+    "frames": null,
+    "triangles": null,
+    "splats": null,
+    "formula": null,
+    "math_type": null,
+    "bvh": null,
+    "bytes": 2950460,
+    "url": "https://languel.github.io/mediatheque/items/edison-japanese-acrobats-1904/media.webm",
+    "added": "2026-11-27",
+    "clips_count": 1
+  },
+  {
+    "id": "edison-japanese-acrobats-1904/01",
+    "type": "clip",
+    "parent": "edison-japanese-acrobats-1904",
+    "parent_title": "Japanese Acrobats (Edison, 1904)",
+    "n": 1,
+    "title": "Loop: the boy jumps",
+    "kind": "video",
+    "status": "published",
+    "summary": "Balanced on the juggler's feet, the boy jumps and lands back in place: a 4.2-second loop with a small jump where it joins.",
+    "tags": [
+      "person",
+      "pair",
+      "fullbody",
+      "front",
+      "jump",
+      "sport",
+      "loop-friendly",
+      "bw"
+    ],
+    "keywords": [
+      "Risley act",
+      "foot juggling",
+      "acrobats"
+    ],
+    "collections": [
+      "earlyfilm"
+    ],
+    "demos": [
+      "pose",
+      "tracking",
+      "loop"
+    ],
+    "date": "1904-04-29",
+    "creators": [
+      "Edwin S. Porter"
+    ],
+    "rights": {
+      "status": "public-domain",
+      "license": "PD-US-expired",
+      "license_url": "https://commons.wikimedia.org/wiki/Template:PD-US-expired"
+    },
+    "credit": "Edwin S. Porter, 1904. Japanese Acrobats. Edison Manufacturing Co. / Wikimedia Commons. Public domain.",
+    "in": 39.039,
+    "out": 43.209,
+    "duration": 4.17,
+    "width": 320,
+    "height": 240,
+    "aspect_ratio": "4:3",
+    "bytes": 288777,
+    "thumb": "items/edison-japanese-acrobats-1904/clips/01.thumb.webp",
+    "media": "items/edison-japanese-acrobats-1904/clips/01.webm",
+    "parent_media": "items/edison-japanese-acrobats-1904/media.webm#t=39.039,43.209",
+    "url": "https://languel.github.io/mediatheque/items/edison-japanese-acrobats-1904/clips/01.webm",
     "added": "2026-11-27"
   },
   {

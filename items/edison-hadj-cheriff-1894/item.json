@@ -1,0 +1,264 @@
+{
+  "id": "edison-hadj-cheriff-1894",
+  "title": "Hadj Cheriff (Edison, 1894)",
+  "kind": "video",
+  "status": "published",
+  "summary": "Hadj Cheriff, an acrobat and knife juggler from Buffalo Bill's show, hops, crouches and turns somersaults.",
+  "description": "Filmed at the Black Maria for the Kinetoscope. A single acrobat against black. Small copy (320x240).",
+  "tags": [
+    "person",
+    "single",
+    "fullbody",
+    "side",
+    "plain-bg",
+    "jump",
+    "movement",
+    "fast",
+    "high-contrast",
+    "early-film",
+    "archival",
+    "bw",
+    "silent",
+    "static-camera",
+    "landscape-format",
+    "short",
+    "cuts"
+  ],
+  "keywords": [
+    "acrobat",
+    "Buffalo Bill's Wild West",
+    "Black Maria"
+  ],
+  "collections": [
+    "earlyfilm"
+  ],
+  "demos": [
+    "pose",
+    "tracking",
+    "loop",
+    "motion-trails"
+  ],
+  "creators": [
+    {
+      "name": "William K. L. Dickson",
+      "role": "director"
+    },
+    {
+      "name": "Hadj Cheriff",
+      "role": "performer"
+    }
+  ],
+  "date": "1894-10-06",
+  "source": {
+    "url": "https://commons.wikimedia.org/wiki/File:Hadj_Cheriff_(1894).webm",
+    "origin": "https://commons.wikimedia.org/wiki/File:Hadj_Cheriff_(1894).webm",
+    "archive": "Edison Manufacturing Co. / Wikimedia Commons",
+    "retrieved": "2026-11-27",
+    "via": null
+  },
+  "rights": {
+    "status": "public-domain",
+    "license": "PD-US-expired",
+    "license_url": "https://commons.wikimedia.org/wiki/Template:PD-US-expired",
+    "credit": "William K. L. Dickson, 1894. Hadj Cheriff. Edison Manufacturing Co. / Wikimedia Commons. Public domain.",
+    "notes": "Public domain early movement study with clear archival provenance."
+  },
+  "files": {
+    "media": {
+      "path": "media.webm",
+      "type": "video/webm",
+      "bytes": 626927,
+      "sha256": "fe30e89c36d071356e1678b11ae77e913934b980ae82ac1034d70e6711b9ffe9",
+      "duration": 21.955,
+      "width": 320,
+      "height": 240,
+      "fps": 29.97,
+      "motion_curve": [
+        0.13,
+        0.15,
+        16.99,
+        12.11,
+        12.66,
+        10.56,
+        10.06,
+        9.04,
+        11.38,
+        11.97,
+        12.48,
+        11.21,
+        12.34,
+        10.7,
+        12.2,
+        11.31
+      ]
+    },
+    "proxy": {
+      "path": "proxy.webm",
+      "type": "video/webm",
+      "bytes": 350809,
+      "sha256": "8fb9a9af1961ca0ee629803b909c6121c8d750231ac13fdad2aee491b9452302"
+    },
+    "poster": {
+      "path": "poster.webp",
+      "type": "image/webp",
+      "bytes": 6048,
+      "sha256": "f9b4625e226ec6fa2972d932eb603e35d78e0458d154f9840673f1ca9906312b",
+      "width": 320,
+      "height": 240
+    },
+    "thumb": {
+      "path": "thumb.webp",
+      "type": "image/webp",
+      "bytes": 10372,
+      "sha256": "f6a2b16bf5ce52e21d270625fad9021480e1bacc84e3689420fb8076cf5f61f1",
+      "width": 480,
+      "height": 480
+    },
+    "original": {
+      "path": "original.webm",
+      "type": "video/webm",
+      "bytes": 626927,
+      "sha256": "fe30e89c36d071356e1678b11ae77e913934b980ae82ac1034d70e6711b9ffe9",
+      "kept": true
+    }
+  },
+  "provenance": [
+    {
+      "step": "obtained",
+      "from": "https://commons.wikimedia.org/wiki/File:Hadj_Cheriff_(1894).webm",
+      "date": "2026-11-27",
+      "sha256": "fe30e89c36d071356e1678b11ae77e913934b980ae82ac1034d70e6711b9ffe9"
+    },
+    {
+      "step": "derived",
+      "file": "media.webm",
+      "tool": "copy (web-ready source)",
+      "args": "cp edison-hadj-cheriff-1894.webm media.webm",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "derived",
+      "file": "proxy.webm",
+      "tool": "ffmpeg 9.1",
+      "args": "-vf fps=15,scale='min(768,iw)':-2 -c:v libvpx-vp9 -crf 35 -b:v 0 -row-mt 1 -cpu-used 4 -an",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "derived",
+      "file": "poster.webp",
+      "tool": "ffmpeg 9.1 + Pillow",
+      "args": "-ss 2.2 -frames:v 1 -> webp",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "derived",
+      "file": "thumb.webp",
+      "tool": "Pillow",
+      "args": "center-crop 480x480 webp",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "probe 1.0",
+      "model": "ffprobe+pillow+trimesh",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "scenes 1.0",
+      "model": "ffmpeg-scene+silence",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "flow 1.0",
+      "model": "ffmpeg-rawgray-flow",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "audio 1.0",
+      "model": "ffmpeg-pcm+onset-bpm",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "derived",
+      "file": "clips/01.webm",
+      "tool": "ffmpeg",
+      "args": "-ss 13.213 -t 1.568 (clip 01)",
+      "date": "2026-11-27"
+    }
+  ],
+  "added": "2026-11-27",
+  "updated": "2026-11-27",
+  "proposed": {
+    "scenes": {
+      "analyzer": "scenes",
+      "version": "1.0",
+      "confidence": 0.85,
+      "date": "2026-11-27",
+      "clips": [
+        {
+          "n": 1,
+          "title": "Clip 01 (0.0s–3.0s)",
+          "summary": "Segment 1 from 0.0s to 3.0s.",
+          "tags": [],
+          "demos": [],
+          "in": 0.0,
+          "out": 3.0,
+          "file": "clips/01.webm",
+          "thumb": "clips/01.thumb.webp"
+        },
+        {
+          "n": 2,
+          "title": "Clip 02 (3.0s–22.0s)",
+          "summary": "Segment 2 from 3.0s to 22.0s.",
+          "tags": [],
+          "demos": [],
+          "in": 3.0,
+          "out": 21.95,
+          "file": "clips/02.webm",
+          "thumb": "clips/02.thumb.webp"
+        }
+      ],
+      "scene_cuts": [
+        3.0
+      ]
+    },
+    "flow": {
+      "analyzer": "flow",
+      "version": "1.0",
+      "confidence": 0.85,
+      "date": "2026-11-27",
+      "tags": [],
+      "mean_motion": 10.19,
+      "border_motion": 7.36
+    }
+  },
+  "clips": [
+    {
+      "n": 1,
+      "title": "Loop: crouching hops",
+      "summary": "Hadj Cheriff hops forward in a crouch, arms out: a 1.6-second loop with a slight jump where it joins (play it back and forth for a smooth loop).",
+      "tags": [
+        "person",
+        "single",
+        "fullbody",
+        "side",
+        "plain-bg",
+        "jump",
+        "loop-friendly",
+        "bw"
+      ],
+      "demos": [
+        "pose",
+        "tracking",
+        "loop"
+      ],
+      "in": 13.213,
+      "out": 14.781,
+      "file": "clips/01.webm",
+      "thumb": "clips/01.thumb.webp"
+    }
+  ]
+}
