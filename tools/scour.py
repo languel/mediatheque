@@ -11,6 +11,7 @@ import re
 import subprocess
 import sys
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from datetime import date
@@ -71,13 +72,31 @@ def fetch_commons_file_info(file_title: str) -> dict[str, Any] | None:
     return None
 
 
-def download_file(url: str, dest_path: Path) -> bool:
-    """Download file with user agent and progress status."""
+def download_file(url: str, dest_path: Path, attempts: int = 6) -> bool:
+    """Download file with user agent; waits and retries when the server says too many requests (429)."""
+    for attempt in range(attempts):
+        try:
+            return _download_once(url, dest_path)
+        except urllib.error.HTTPError as exc:
+            if exc.code != 429 or attempt == attempts - 1:
+                print(f"[scour] download error for {url}: {exc}", file=sys.stderr)
+                return False
+            retry_after = exc.headers.get("Retry-After", "")
+            wait = int(retry_after) if retry_after.isdigit() else 30 * (attempt + 1)
+            print(f"[scour] rate limited (429); waiting {wait}s before trying again...")
+            time.sleep(wait)
+        except Exception as exc:
+            print(f"[scour] download error for {url}: {exc}", file=sys.stderr)
+            return False
+    return False
+
+
+def _download_once(url: str, dest_path: Path) -> bool:
     req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
     dest_path.parent.mkdir(parents=True, exist_ok=True)
     temp_path = dest_path.with_suffix(dest_path.suffix + ".part")
     try:
-        with urllib.request.urlopen(req, timeout=45) as resp, temp_path.open("wb") as out:
+        with urllib.request.urlopen(req, timeout=120) as resp, temp_path.open("wb") as out:
             shutil_copy = True
             length = resp.headers.get("Content-Length")
             total = int(length) if length and length.isdigit() else 0
@@ -90,11 +109,21 @@ def download_file(url: str, dest_path: Path) -> bool:
                 downloaded += len(chunk)
         temp_path.replace(dest_path)
         return True
-    except Exception as exc:
+    finally:
         if temp_path.exists():
             temp_path.unlink()
-        print(f"[scour] download error for {url}: {exc}", file=sys.stderr)
+
+
+def strip_audio(path: Path) -> bool:
+    """Drop every audio track, copying the video as it is (no re-encoding). For silent films published with a modern score."""
+    out = path.with_name(path.stem + ".noaudio" + path.suffix)
+    res = subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(path), "-map", "0:v", "-c", "copy", str(out)], capture_output=True, text=True)
+    if res.returncode != 0 or not out.exists():
+        print(f"[scour] could not strip audio from {path.name}: {res.stderr.strip()}", file=sys.stderr)
+        out.unlink(missing_ok=True)
         return False
+    out.replace(path)
+    return True
 
 
 def scour_from_registry(item_spec: dict[str, Any], dry_run: bool = False) -> str | None:
@@ -118,7 +147,7 @@ def scour_from_registry(item_spec: dict[str, Any], dry_run: bool = False) -> str
 
     inbox_dir = REPO_ROOT / "inbox"
     temp_target = inbox_dir / f"{item_id}{ext}"
-    sidecar_target = inbox_dir / f"{item_id}.source.txt"
+    sidecar_target = inbox_dir / f"{item_id}.json"
 
     print(f"[scour] downloading '{item_spec['title']}' from {download_url}...")
     if dry_run:
@@ -129,32 +158,46 @@ def scour_from_registry(item_spec: dict[str, Any], dry_run: bool = False) -> str
     if not success:
         return None
 
-    # Write sidecar with curatorial metadata for ingest.py
-    sidecar_content = f"""title: {item_spec['title']}
-date: {item_spec.get('date', '')}
-summary: {item_spec.get('summary', '')}
-description: {item_spec.get('description', '')}
-status: review
-tags: {json.dumps(item_spec.get('tags', []))}
-demos: {json.dumps(item_spec.get('demos', []))}
-collections: {json.dumps(item_spec.get('collections', ['earlyfilm']))}
-creators:
-  - name: {item_spec['creator']}
-    role: {item_spec.get('creator_role', 'director')}
-source:
-  archive: {item_spec.get('archive', 'Wikimedia Commons')}
-  url: {item_spec.get('origin_url', download_url)}
-  origin: {item_spec.get('origin_url', download_url)}
-rights:
-  status: {item_spec.get('rights_status', 'public-domain')}
-  license: {item_spec.get('license', 'PD-old-100')}
-  credit: {item_spec.get('credit', '')}
-  notes: Public domain early movement study with clear archival provenance.
-"""
-    if item_spec.get("plate"):
-        sidecar_content += f"plate: {item_spec['plate']}\n"
+    notes = item_spec.get("rights_notes", "Public domain early movement study with clear archival provenance.")
+    if item_spec.get("strip_audio"):
+        upstream_sha = hashlib.sha256(temp_target.read_bytes()).hexdigest()
+        if not strip_audio(temp_target):
+            temp_target.unlink(missing_ok=True)
+            return None
+        notes += f" Audio removed on ingest ({item_spec.get('audio_note', 'a later soundtrack, not part of the public-domain film')}); upstream file sha256 {upstream_sha}."
 
-    sidecar_target.write_text(sidecar_content, encoding="utf-8")
+    # Write a JSON sidecar with the curatorial metadata for ingest.py (its structured form: tags, demos,
+    # collections and creators survive, which the line-based .source.txt reader drops)
+    people = item_spec.get("creators") or [{"name": item_spec["creator"], "role": item_spec.get("creator_role", "director")}]
+    sidecar = {
+        "title": item_spec["title"],
+        "date": item_spec.get("date", ""),
+        "summary": item_spec.get("summary", ""),
+        "description": item_spec.get("description", ""),
+        "status": "review",
+        "tags": item_spec.get("tags", []),
+        "keywords": item_spec.get("keywords", []),
+        "demos": item_spec.get("demos", []),
+        "collections": item_spec.get("collections", ["earlyfilm"]),
+        "creators": people,
+        "source": {
+            "archive": item_spec.get("archive", "Wikimedia Commons"),
+            "url": item_spec.get("origin_url", download_url),
+            "origin": item_spec.get("origin_url", download_url),
+            "retrieved": str(date.today()),
+        },
+        "rights": {
+            "status": item_spec.get("rights_status", "public-domain"),
+            "license": item_spec.get("license", "PD-old-100"),
+            "credit": item_spec.get("credit", ""),
+            "notes": notes,
+        },
+    }
+    if item_spec.get("license_url"):
+        sidecar["rights"]["license_url"] = item_spec["license_url"]
+    if item_spec.get("plate"):
+        sidecar["plate"] = item_spec["plate"]
+    sidecar_target.write_text(json.dumps(sidecar, indent=2, ensure_ascii=False), encoding="utf-8")
 
     # Run ingest pipeline
     cfg = load_config()
