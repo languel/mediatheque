@@ -1,0 +1,193 @@
+{
+  "id": "edison-blacksmith-scene-1893",
+  "title": "Blacksmith Scene (Edison, 1893)",
+  "kind": "video",
+  "status": "published",
+  "summary": "Three men hammer at an anvil in turn, pass a bottle, and go back to work.",
+  "description": "The first Kinetoscope film shown in public (May 9, 1893), staged at Edison's Black Maria with employees playing blacksmiths.",
+  "tags": [
+    "person",
+    "group",
+    "fullbody",
+    "front",
+    "work",
+    "repetitive",
+    "short",
+    "early-film",
+    "archival",
+    "bw",
+    "silent",
+    "static-camera",
+    "landscape-format",
+    "cuts",
+    "movement",
+    "fast"
+  ],
+  "keywords": [
+    "Kinetoscope",
+    "anvil",
+    "Black Maria"
+  ],
+  "collections": [
+    "earlyfilm"
+  ],
+  "demos": [
+    "pose",
+    "tracking",
+    "optical-flow",
+    "motion-trails"
+  ],
+  "creators": [
+    {
+      "name": "William K. L. Dickson",
+      "role": "director"
+    }
+  ],
+  "date": "1893-05-09",
+  "source": {
+    "url": "https://commons.wikimedia.org/wiki/File:Blacksmith_Scene_(1893).webm",
+    "origin": "https://commons.wikimedia.org/wiki/File:Blacksmith_Scene_(1893).webm",
+    "archive": "Edison Manufacturing Co. / Internet Archive / Wikimedia Commons",
+    "retrieved": "2026-11-27",
+    "via": null
+  },
+  "rights": {
+    "status": "public-domain",
+    "license": "PD-US-expired",
+    "license_url": "https://commons.wikimedia.org/wiki/Template:PD-US-expired",
+    "credit": "William K. L. Dickson, 1893. Blacksmith Scene. Edison Manufacturing Co. / Internet Archive / Wikimedia Commons. Public domain.",
+    "notes": "Public domain early movement study with clear archival provenance."
+  },
+  "files": {
+    "media": {
+      "path": "media.webm",
+      "type": "video/webm",
+      "bytes": 8123701,
+      "sha256": "c7d4317df2cce85348de780a9ae03dccc659837e1adf6305223d711fbb967cb0",
+      "duration": 28.012,
+      "width": 640,
+      "height": 480,
+      "fps": 38.2,
+      "motion_curve": [
+        21.73,
+        15.83,
+        16.11,
+        13.91,
+        11.34,
+        15.39,
+        21.17,
+        18.56,
+        15.58,
+        12.16,
+        8.91,
+        9.54,
+        10.33,
+        10.04,
+        12.69,
+        10.22
+      ]
+    },
+    "proxy": {
+      "path": "proxy.webm",
+      "type": "video/webm",
+      "bytes": 4137710,
+      "sha256": "de59cafa105283af62df1c159e641145c19ccd5ac27ce7e64af0fac0d8e380d4"
+    },
+    "poster": {
+      "path": "poster.webp",
+      "type": "image/webp",
+      "bytes": 28206,
+      "sha256": "6f8269c2ca97177072a165184cd7cb2d3e317e44d558834b21b69aff40c39564",
+      "width": 640,
+      "height": 480
+    },
+    "thumb": {
+      "path": "thumb.webp",
+      "type": "image/webp",
+      "bytes": 23708,
+      "sha256": "24b4b00552edfb4f26d1fc250a92e13cb100a8b2652e78dd470b7aaa55166671",
+      "width": 480,
+      "height": 480
+    },
+    "original": {
+      "path": "original.webm",
+      "type": "video/webm",
+      "bytes": 16689533,
+      "sha256": "4d4184a16b10b43178e7507398f7470fb6cfb0e49c591983c2050d137039aeef",
+      "kept": true
+    }
+  },
+  "provenance": [
+    {
+      "step": "obtained",
+      "from": "https://commons.wikimedia.org/wiki/File:Blacksmith_Scene_(1893).webm",
+      "date": "2026-11-27",
+      "sha256": "4d4184a16b10b43178e7507398f7470fb6cfb0e49c591983c2050d137039aeef"
+    },
+    {
+      "step": "derived",
+      "file": "media.webm",
+      "tool": "ffmpeg 9.1",
+      "args": "-vf scale='min(1280,iw)':-2 -c:v libvpx-vp9 -crf 33 -b:v 0 -row-mt 1 -cpu-used 4 -c:a libopus -b:a 96k",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "derived",
+      "file": "proxy.webm",
+      "tool": "ffmpeg 9.1",
+      "args": "-vf fps=15,scale='min(768,iw)':-2 -c:v libvpx-vp9 -crf 35 -b:v 0 -row-mt 1 -cpu-used 4 -an",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "derived",
+      "file": "poster.webp",
+      "tool": "ffmpeg 9.1 + Pillow",
+      "args": "-ss 2.8 -frames:v 1 -> webp",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "derived",
+      "file": "thumb.webp",
+      "tool": "Pillow",
+      "args": "center-crop 480x480 webp",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "probe 1.0",
+      "model": "ffprobe+pillow+trimesh",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "scenes 1.0",
+      "model": "ffmpeg-scene+silence",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "flow 1.0",
+      "model": "ffmpeg-rawgray-flow",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "audio 1.0",
+      "model": "ffmpeg-pcm+onset-bpm",
+      "date": "2026-11-27"
+    }
+  ],
+  "added": "2026-11-27",
+  "updated": "2026-11-27",
+  "proposed": {
+    "flow": {
+      "analyzer": "flow",
+      "version": "1.0",
+      "confidence": 0.85,
+      "date": "2026-11-27",
+      "tags": [],
+      "mean_motion": 14.09,
+      "border_motion": 6.68
+    }
+  }
+}

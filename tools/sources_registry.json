@@ -431,6 +431,451 @@
       "rights_status": "public-domain",
       "license": "PD-US-expired",
       "credit": "Eadweard Muybridge, 1887. Greyhound Galloping (Descriptive Zoopraxography). University of Pennsylvania. Public domain."
+    },
+    {
+      "id": "edison-dickson-experimental-sound-film-1894",
+      "title": "The Dickson Experimental Sound Film (Edison, 1894–95)",
+      "creator": "William K. L. Dickson",
+      "creator_role": "director",
+      "creators": [
+        {
+          "name": "William K. L. Dickson",
+          "role": "director"
+        }
+      ],
+      "date": "1894",
+      "kind": "video",
+      "era": "early-film",
+      "tags": [
+        "person",
+        "pair",
+        "fullbody",
+        "front",
+        "dance",
+        "movement",
+        "slow",
+        "short",
+        "early-film",
+        "archival",
+        "bw",
+        "silent",
+        "static-camera",
+        "landscape-format"
+      ],
+      "demos": [
+        "pose",
+        "tracking",
+        "motion-trails",
+        "segmentation"
+      ],
+      "keywords": [
+        "Kinetophone",
+        "violin",
+        "Black Maria"
+      ],
+      "summary": "Two men dance in the Black Maria studio while William Dickson plays the violin into a recording horn.",
+      "description": "Made at Edison's Black Maria in West Orange, New Jersey, as a test of the Kinetophone, which joined the Kinetoscope to a phonograph. Dickson plays a barcarolle from Planquette's Les cloches de Corneville into a large horn while two employees dance. The picture is kept silent here; the cylinder recording, synchronised in 2000, is not included.",
+      "archive": "Edison Manufacturing Co. / Internet Archive / Wikimedia Commons",
+      "origin_url": "https://commons.wikimedia.org/wiki/File:The_Dickson_Experimental_Sound_Film_(1894_or_1895)_Best_Quality.webm",
+      "commons_file": "File:The Dickson Experimental Sound Film (1894 or 1895) Best Quality.webm",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/The_Dickson_Experimental_Sound_Film_%281894_or_1895%29_Best_Quality.webm",
+      "rights_status": "public-domain",
+      "license": "PD-US-expired",
+      "license_url": "https://commons.wikimedia.org/wiki/Template:PD-US-expired",
+      "credit": "William K. L. Dickson, 1894–95. The Dickson Experimental Sound Film. Edison Manufacturing Co. / Wikimedia Commons. Public domain.",
+      "strip_audio": true,
+      "audio_note": "the synchronised sound track of a later restoration"
+    },
+    {
+      "id": "edison-annabelle-serpentine-dance-1895",
+      "title": "Annabelle Serpentine Dance (Edison, 1895)",
+      "creator": "William K. L. Dickson",
+      "creator_role": "director",
+      "creators": [
+        {
+          "name": "William K. L. Dickson",
+          "role": "director"
+        },
+        {
+          "name": "William Heise",
+          "role": "cinematographer"
+        },
+        {
+          "name": "Annabelle Whitford",
+          "role": "performer"
+        }
+      ],
+      "date": "1895",
+      "kind": "video",
+      "era": "early-film",
+      "tags": [
+        "person",
+        "single",
+        "fullbody",
+        "front",
+        "dance",
+        "movement",
+        "fast",
+        "short",
+        "tinted",
+        "color",
+        "early-film",
+        "archival",
+        "silent",
+        "static-camera",
+        "landscape-format"
+      ],
+      "demos": [
+        "pose",
+        "segmentation",
+        "optical-flow",
+        "motion-trails"
+      ],
+      "keywords": [
+        "Annabelle",
+        "serpentine dance",
+        "hand-coloured"
+      ],
+      "summary": "Annabelle Whitford swirls the long skirts of a serpentine dance, hand-tinted frame by frame.",
+      "description": "One of the first hand-coloured films: Annabelle Whitford performs the serpentine dance popularised by Loïe Fuller for the Edison Kinetoscope. Mastered from a 35mm print courtesy of the Museum of Modern Art.",
+      "archive": "Museum of Modern Art / Wikimedia Commons",
+      "origin_url": "https://commons.wikimedia.org/wiki/File:Serpentine_Dance_(1895)_-_yt.webm",
+      "commons_file": "File:Serpentine Dance (1895) - yt.webm",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Serpentine_Dance_%281895%29_-_yt.webm",
+      "rights_status": "public-domain",
+      "license": "PD-US-expired",
+      "license_url": "https://commons.wikimedia.org/wiki/Template:PD-US-expired",
+      "credit": "William K. L. Dickson and William Heise, 1895. Annabelle Serpentine Dance. Edison Manufacturing Co. / Museum of Modern Art / Wikimedia Commons. Public domain.",
+      "strip_audio": true,
+      "audio_note": "a music track added to a later video release"
+    },
+    {
+      "id": "denishawn-dance-film-1915",
+      "title": "Denishawn Dance Film (1915–17)",
+      "creator": "Unknown",
+      "creator_role": "director",
+      "creators": [
+        {
+          "name": "Unknown",
+          "role": "director"
+        },
+        {
+          "name": "Ruth St. Denis",
+          "role": "performer"
+        },
+        {
+          "name": "Ted Shawn",
+          "role": "performer"
+        }
+      ],
+      "date": "1915",
+      "kind": "video",
+      "era": "early-film",
+      "tags": [
+        "person",
+        "group",
+        "fullbody",
+        "dance",
+        "movement",
+        "cuts",
+        "early-film",
+        "archival",
+        "bw",
+        "silent",
+        "landscape-format"
+      ],
+      "demos": [
+        "pose",
+        "tracking",
+        "segmentation",
+        "motion-trails"
+      ],
+      "keywords": [
+        "Denishawn",
+        "Ruth St. Denis",
+        "Ted Shawn",
+        "modern dance"
+      ],
+      "summary": "Ruth St. Denis and Ted Shawn's Denishawn school in Los Angeles: classes, dances, and Edison's The Dances of the Ages (1913).",
+      "description": "Brief scenes of Denishawn house in Los Angeles: Ruth St. Denis teaching and leading students in a dance, and in costume with a peacock; Ted Shawn auditioning a small girl in pointe shoes; informal shots of the founders and their students. The compilation ends with Edison's 1913 special-effects film The Dances of the Ages.",
+      "archive": "New York Public Library / Wikimedia Commons",
+      "origin_url": "https://commons.wikimedia.org/wiki/File:Denishawn_dance_film.webm",
+      "commons_file": "File:Denishawn dance film.webm",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Denishawn_dance_film.webm",
+      "rights_status": "public-domain",
+      "license": "PD-US-expired",
+      "license_url": "https://commons.wikimedia.org/wiki/Template:PD-US-expired",
+      "credit": "Unknown, 1915–17. Denishawn dance film. New York Public Library / Wikimedia Commons. Public domain.",
+      "strip_audio": true
+    },
+    {
+      "id": "lumiere-serpentine-dance-1899",
+      "title": "The Serpentine Dance (Lumière, c. 1899)",
+      "creator": "Auguste and Louis Lumière",
+      "creator_role": "director",
+      "creators": [
+        {
+          "name": "Auguste and Louis Lumière",
+          "role": "director"
+        }
+      ],
+      "date": "1899",
+      "kind": "video",
+      "era": "early-film",
+      "tags": [
+        "person",
+        "single",
+        "fullbody",
+        "front",
+        "dance",
+        "movement",
+        "fast",
+        "short",
+        "early-film",
+        "archival",
+        "bw",
+        "silent",
+        "static-camera",
+        "landscape-format"
+      ],
+      "demos": [
+        "pose",
+        "segmentation",
+        "optical-flow",
+        "motion-trails"
+      ],
+      "keywords": [
+        "Lumière",
+        "serpentine dance"
+      ],
+      "summary": "A dancer turns and lifts long skirts in a Lumière serpentine dance.",
+      "description": "A serpentine dance filmed for the Lumière Cinématographe around 1899, in the manner of Loïe Fuller.",
+      "archive": "Société Lumière / Wikimedia Commons",
+      "origin_url": "https://commons.wikimedia.org/wiki/File:Lumi%C3%A8re_Brothers_-_The_Serpentine_Dance_(c.1899).webm",
+      "commons_file": "File:Lumière Brothers - The Serpentine Dance (c.1899).webm",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Lumi%C3%A8re_Brothers_-_The_Serpentine_Dance_%28c.1899%29.webm",
+      "rights_status": "public-domain",
+      "license": "PD-old-70",
+      "license_url": "https://commons.wikimedia.org/wiki/Template:PD-old-70",
+      "credit": "Auguste and Louis Lumière, c. 1899. The Serpentine Dance. Société Lumière / Wikimedia Commons. Public domain.",
+      "strip_audio": true,
+      "audio_note": "a non-free music track added to a later video release"
+    },
+    {
+      "id": "lumiere-danse-tyrolienne-1896",
+      "title": "Danse tyrolienne (Lumière, 1896)",
+      "creator": "Constant Girel",
+      "creator_role": "director",
+      "creators": [
+        {
+          "name": "Constant Girel",
+          "role": "director"
+        }
+      ],
+      "date": "1896",
+      "kind": "video",
+      "era": "early-film",
+      "tags": [
+        "person",
+        "group",
+        "fullbody",
+        "dance",
+        "movement",
+        "short",
+        "early-film",
+        "archival",
+        "bw",
+        "silent",
+        "static-camera",
+        "landscape-format"
+      ],
+      "demos": [
+        "pose",
+        "tracking",
+        "motion-trails"
+      ],
+      "keywords": [
+        "Lumière",
+        "folk dance",
+        "Tyrol"
+      ],
+      "summary": "Couples in Tyrolean dress dance in a ring, filmed for the Lumière Cinématographe.",
+      "description": "Short film directed by Constant Girel and produced by the Société Lumière.",
+      "archive": "Société Lumière / Wikimedia Commons",
+      "origin_url": "https://commons.wikimedia.org/wiki/File:Danse_tyrolienne_-_court_m%C3%A9trage_1896.webm",
+      "commons_file": "File:Danse tyrolienne - court métrage 1896.webm",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Danse_tyrolienne_-_court_m%C3%A9trage_1896.webm",
+      "rights_status": "public-domain",
+      "license": "PD-old-70",
+      "license_url": "https://commons.wikimedia.org/wiki/Template:PD-old-70",
+      "credit": "Constant Girel, 1896. Danse tyrolienne. Société Lumière / Wikimedia Commons. Public domain.",
+      "strip_audio": true,
+      "audio_note": "a music track added to a later video release"
+    },
+    {
+      "id": "veditz-preservation-of-the-sign-language-1913",
+      "title": "Preservation of the Sign Language (George Veditz, 1913)",
+      "creator": "George Veditz",
+      "creator_role": "performer",
+      "creators": [
+        {
+          "name": "George Veditz",
+          "role": "performer"
+        },
+        {
+          "name": "National Association of the Deaf",
+          "role": "producer"
+        }
+      ],
+      "date": "1913",
+      "kind": "video",
+      "era": "early-film",
+      "tags": [
+        "person",
+        "single",
+        "upper-body",
+        "hands",
+        "front",
+        "gesture",
+        "talk",
+        "slow",
+        "early-film",
+        "archival",
+        "bw",
+        "silent",
+        "static-camera",
+        "landscape-format"
+      ],
+      "demos": [
+        "hands",
+        "pose",
+        "tracking"
+      ],
+      "keywords": [
+        "American Sign Language",
+        "ASL",
+        "Deaf history",
+        "National Film Registry"
+      ],
+      "summary": "George Veditz, president of the National Association of the Deaf, signs a defence of American Sign Language.",
+      "description": "A fourteen-minute address in American Sign Language arguing for deaf people's right to sign rather than speak, filmed by the National Association of the Deaf to preserve the language. In the US National Film Registry. Small copy (320x240).",
+      "archive": "National Association of the Deaf / Wikimedia Commons",
+      "origin_url": "https://commons.wikimedia.org/wiki/File:Preservation_of_the_Sign_Language_(1913).webm",
+      "commons_file": "File:Preservation of the Sign Language (1913).webm",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Preservation_of_the_Sign_Language_%281913%29.webm",
+      "rights_status": "public-domain",
+      "license": "PD-US-expired",
+      "license_url": "https://commons.wikimedia.org/wiki/Template:PD-US-expired",
+      "credit": "George Veditz / National Association of the Deaf, 1913. Preservation of the Sign Language. Wikimedia Commons. Public domain.",
+      "strip_audio": true,
+      "audio_note": "any later soundtrack"
+    },
+    {
+      "id": "edison-blacksmith-scene-1893",
+      "title": "Blacksmith Scene (Edison, 1893)",
+      "creator": "William K. L. Dickson",
+      "creator_role": "director",
+      "creators": [
+        {
+          "name": "William K. L. Dickson",
+          "role": "director"
+        }
+      ],
+      "date": "1893-05-09",
+      "kind": "video",
+      "era": "early-film",
+      "tags": [
+        "person",
+        "group",
+        "fullbody",
+        "front",
+        "work",
+        "repetitive",
+        "short",
+        "early-film",
+        "archival",
+        "bw",
+        "silent",
+        "static-camera",
+        "landscape-format"
+      ],
+      "demos": [
+        "pose",
+        "tracking",
+        "optical-flow",
+        "motion-trails"
+      ],
+      "keywords": [
+        "Kinetoscope",
+        "anvil",
+        "Black Maria"
+      ],
+      "summary": "Three men hammer at an anvil in turn, pass a bottle, and go back to work.",
+      "description": "The first Kinetoscope film shown in public (May 9, 1893), staged at Edison's Black Maria with employees playing blacksmiths.",
+      "archive": "Edison Manufacturing Co. / Internet Archive / Wikimedia Commons",
+      "origin_url": "https://commons.wikimedia.org/wiki/File:Blacksmith_Scene_(1893).webm",
+      "commons_file": "File:Blacksmith Scene (1893).webm",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Blacksmith_Scene_%281893%29.webm",
+      "rights_status": "public-domain",
+      "license": "PD-US-expired",
+      "license_url": "https://commons.wikimedia.org/wiki/Template:PD-US-expired",
+      "credit": "William K. L. Dickson, 1893. Blacksmith Scene. Edison Manufacturing Co. / Internet Archive / Wikimedia Commons. Public domain."
+    },
+    {
+      "id": "lumiere-repas-de-bebe-1895",
+      "title": "Repas de bébé (Lumière, 1895)",
+      "creator": "Louis Lumière",
+      "creator_role": "director",
+      "creators": [
+        {
+          "name": "Louis Lumière",
+          "role": "director"
+        },
+        {
+          "name": "Auguste Lumière",
+          "role": "performer"
+        }
+      ],
+      "date": "1895",
+      "kind": "video",
+      "era": "early-film",
+      "tags": [
+        "person",
+        "group",
+        "upper-body",
+        "hands",
+        "front",
+        "gesture",
+        "short",
+        "early-film",
+        "archival",
+        "bw",
+        "silent",
+        "static-camera",
+        "landscape-format"
+      ],
+      "demos": [
+        "hands",
+        "pose",
+        "tracking"
+      ],
+      "keywords": [
+        "Lumière",
+        "breakfast",
+        "baby"
+      ],
+      "summary": "Auguste Lumière, his wife and their baby at breakfast in a garden; a spoon, a biscuit, a cup.",
+      "description": "One of the ten films of the first public Lumière screening (Paris, December 1895).",
+      "archive": "Société Lumière / Wikimedia Commons",
+      "origin_url": "https://commons.wikimedia.org/wiki/File:Repas_de_b%C3%A9b%C3%A9.webm",
+      "commons_file": "File:Repas de bébé.webm",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Repas_de_b%C3%A9b%C3%A9.webm",
+      "rights_status": "public-domain",
+      "license": "PD-old-70",
+      "license_url": "https://commons.wikimedia.org/wiki/Template:PD-old-70",
+      "credit": "Louis Lumière, 1895. Repas de bébé. Société Lumière / Wikimedia Commons. Public domain.",
+      "strip_audio": true,
+      "audio_note": "a music track added to a later video release"
     }
   ]
 }

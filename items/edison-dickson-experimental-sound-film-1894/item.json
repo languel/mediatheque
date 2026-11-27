@@ -1,0 +1,191 @@
+{
+  "id": "edison-dickson-experimental-sound-film-1894",
+  "title": "The Dickson Experimental Sound Film (Edison, 1894–95)",
+  "kind": "video",
+  "status": "published",
+  "summary": "Two men dance in the Black Maria studio while William Dickson plays the violin into a recording horn.",
+  "description": "Made at Edison's Black Maria in West Orange, New Jersey, as a test of the Kinetophone, which joined the Kinetoscope to a phonograph. Dickson plays a barcarolle from Planquette's Les cloches de Corneville into a large horn while two employees dance. The picture is kept silent here; the cylinder recording, synchronised in 2000, is not included.",
+  "tags": [
+    "person",
+    "pair",
+    "fullbody",
+    "front",
+    "dance",
+    "movement",
+    "slow",
+    "short",
+    "early-film",
+    "archival",
+    "bw",
+    "silent",
+    "static-camera",
+    "landscape-format"
+  ],
+  "keywords": [
+    "Kinetophone",
+    "violin",
+    "Black Maria"
+  ],
+  "collections": [
+    "earlyfilm"
+  ],
+  "demos": [
+    "pose",
+    "tracking",
+    "motion-trails",
+    "segmentation"
+  ],
+  "creators": [
+    {
+      "name": "William K. L. Dickson",
+      "role": "director"
+    }
+  ],
+  "date": "1894",
+  "source": {
+    "url": "https://commons.wikimedia.org/wiki/File:The_Dickson_Experimental_Sound_Film_(1894_or_1895)_Best_Quality.webm",
+    "origin": "https://commons.wikimedia.org/wiki/File:The_Dickson_Experimental_Sound_Film_(1894_or_1895)_Best_Quality.webm",
+    "archive": "Edison Manufacturing Co. / Internet Archive / Wikimedia Commons",
+    "retrieved": "2026-11-27",
+    "via": null
+  },
+  "rights": {
+    "status": "public-domain",
+    "license": "PD-US-expired",
+    "license_url": "https://commons.wikimedia.org/wiki/Template:PD-US-expired",
+    "credit": "William K. L. Dickson, 1894–95. The Dickson Experimental Sound Film. Edison Manufacturing Co. / Wikimedia Commons. Public domain.",
+    "notes": "Public domain early movement study with clear archival provenance. Audio removed on ingest (the synchronised sound track of a later restoration); upstream file sha256 919995fe85a07d7e5807e317857012945e37c6dfec892addd191a21105778234."
+  },
+  "files": {
+    "media": {
+      "path": "media.webm",
+      "type": "video/webm",
+      "bytes": 5763846,
+      "sha256": "d6ef0e77419c9c4c3644f184d08079bbc3ea06b34701e14467f49968c5996adc",
+      "duration": 18.0,
+      "width": 1280,
+      "height": 960,
+      "fps": 24.0,
+      "motion_curve": [
+        6.29,
+        4.35,
+        5.85,
+        6.93,
+        6.91,
+        5.55,
+        6.69,
+        5.62,
+        6.43,
+        7.49,
+        4.79,
+        9.52,
+        7.43,
+        5.69,
+        7.26,
+        0.15
+      ]
+    },
+    "proxy": {
+      "path": "proxy.webm",
+      "type": "video/webm",
+      "bytes": 1617322,
+      "sha256": "dc2bddd693a3ab4b6e917f322632a2fa568ec642d236bdb2cbbe57c993e29349"
+    },
+    "poster": {
+      "path": "poster.webp",
+      "type": "image/webp",
+      "bytes": 30800,
+      "sha256": "f847952619b99e719d654ce994ccd4c3f9aff8ab2f583e34f4ddc9f654a562d4",
+      "width": 1280,
+      "height": 960
+    },
+    "thumb": {
+      "path": "thumb.webp",
+      "type": "image/webp",
+      "bytes": 11570,
+      "sha256": "9e38b6acd7d04733363173a95666966b5599ce83394d761af1d30d6f4eeb5ec1",
+      "width": 480,
+      "height": 480
+    },
+    "original": {
+      "path": "original.webm",
+      "type": "video/webm",
+      "bytes": 7102923,
+      "sha256": "690d73f20f5935c92f181d361e63ed216c81d3cb806fd9cfc3540dc63ea43c88",
+      "kept": true
+    }
+  },
+  "provenance": [
+    {
+      "step": "obtained",
+      "from": "https://commons.wikimedia.org/wiki/File:The_Dickson_Experimental_Sound_Film_(1894_or_1895)_Best_Quality.webm",
+      "date": "2026-11-27",
+      "sha256": "690d73f20f5935c92f181d361e63ed216c81d3cb806fd9cfc3540dc63ea43c88"
+    },
+    {
+      "step": "derived",
+      "file": "media.webm",
+      "tool": "ffmpeg 9.1",
+      "args": "-vf scale='min(1280,iw)':-2 -c:v libvpx-vp9 -crf 33 -b:v 0 -row-mt 1 -cpu-used 4 -c:a libopus -b:a 96k",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "derived",
+      "file": "proxy.webm",
+      "tool": "ffmpeg 9.1",
+      "args": "-vf fps=15,scale='min(768,iw)':-2 -c:v libvpx-vp9 -crf 35 -b:v 0 -row-mt 1 -cpu-used 4 -an",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "derived",
+      "file": "poster.webp",
+      "tool": "ffmpeg 9.1 + Pillow",
+      "args": "-ss 1.8 -frames:v 1 -> webp",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "derived",
+      "file": "thumb.webp",
+      "tool": "Pillow",
+      "args": "center-crop 480x480 webp",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "probe 1.0",
+      "model": "ffprobe+pillow+trimesh",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "scenes 1.0",
+      "model": "ffmpeg-scene+silence",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "flow 1.0",
+      "model": "ffmpeg-rawgray-flow",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "audio 1.0",
+      "model": "ffmpeg-pcm+onset-bpm",
+      "date": "2026-11-27"
+    }
+  ],
+  "added": "2026-11-27",
+  "updated": "2026-11-27",
+  "proposed": {
+    "flow": {
+      "analyzer": "flow",
+      "version": "1.0",
+      "confidence": 0.85,
+      "date": "2026-11-27",
+      "tags": [],
+      "mean_motion": 6.06,
+      "border_motion": 0.26
+    }
+  }
+}

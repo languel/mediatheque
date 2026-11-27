@@ -1,0 +1,262 @@
+{
+  "id": "edison-annabelle-serpentine-dance-1895",
+  "title": "Annabelle Serpentine Dance (Edison, 1895)",
+  "kind": "video",
+  "status": "published",
+  "summary": "Annabelle Whitford swirls the long skirts of a serpentine dance, hand-tinted frame by frame.",
+  "description": "One of the first hand-coloured films: Annabelle Whitford performs the serpentine dance popularised by Loïe Fuller for the Edison Kinetoscope. Mastered from a 35mm print courtesy of the Museum of Modern Art.",
+  "tags": [
+    "person",
+    "single",
+    "fullbody",
+    "front",
+    "dance",
+    "movement",
+    "fast",
+    "short",
+    "tinted",
+    "color",
+    "early-film",
+    "archival",
+    "silent",
+    "static-camera",
+    "landscape-format",
+    "cuts"
+  ],
+  "keywords": [
+    "Annabelle",
+    "serpentine dance",
+    "hand-coloured"
+  ],
+  "collections": [
+    "earlyfilm"
+  ],
+  "demos": [
+    "pose",
+    "segmentation",
+    "optical-flow",
+    "motion-trails"
+  ],
+  "creators": [
+    {
+      "name": "William K. L. Dickson",
+      "role": "director"
+    },
+    {
+      "name": "William Heise",
+      "role": "cinematographer"
+    },
+    {
+      "name": "Annabelle Whitford",
+      "role": "performer"
+    }
+  ],
+  "date": "1895",
+  "source": {
+    "url": "https://commons.wikimedia.org/wiki/File:Serpentine_Dance_(1895)_-_yt.webm",
+    "origin": "https://commons.wikimedia.org/wiki/File:Serpentine_Dance_(1895)_-_yt.webm",
+    "archive": "Museum of Modern Art / Wikimedia Commons",
+    "retrieved": "2026-11-27",
+    "via": null
+  },
+  "rights": {
+    "status": "public-domain",
+    "license": "PD-US-expired",
+    "license_url": "https://commons.wikimedia.org/wiki/Template:PD-US-expired",
+    "credit": "William K. L. Dickson and William Heise, 1895. Annabelle Serpentine Dance. Edison Manufacturing Co. / Museum of Modern Art / Wikimedia Commons. Public domain.",
+    "notes": "Public domain early movement study with clear archival provenance. Audio removed on ingest (a music track added to a later video release); upstream file sha256 6c12df40a1b80056e500d3a105e3c0c1aa4c57e5df27b6760d38ae7ba8e8142b."
+  },
+  "files": {
+    "media": {
+      "path": "media.webm",
+      "type": "video/webm",
+      "bytes": 4406833,
+      "sha256": "dcff6b4073728b4bb42422db5a9b4c7398063ade9173036466542a2039043b90",
+      "duration": 44.279,
+      "width": 480,
+      "height": 360,
+      "fps": 1000.0,
+      "motion_curve": [
+        22.39,
+        18.58,
+        18.77,
+        16.39,
+        23.01,
+        19.44,
+        23.55,
+        22.78,
+        12.03,
+        16.3,
+        16.16,
+        15.16,
+        27.05,
+        18.85,
+        22.02,
+        15.19
+      ]
+    },
+    "proxy": {
+      "path": "proxy.webm",
+      "type": "video/webm",
+      "bytes": 1913798,
+      "sha256": "9b9dafa80aa8cc0544a289cf994d586f914c6bb94935ca47a2351f7e3dc73567"
+    },
+    "poster": {
+      "path": "poster.webp",
+      "type": "image/webp",
+      "bytes": 11286,
+      "sha256": "746ac067ffb97e5e28974eba99f487bf2e1591400448eefe3eb284ee550aa50a",
+      "width": 480,
+      "height": 360
+    },
+    "thumb": {
+      "path": "thumb.webp",
+      "type": "image/webp",
+      "bytes": 10116,
+      "sha256": "e477af25ca73ce82b63d9c357a9b71d2f95fb61eb467ae46b622350bcf052b9e",
+      "width": 480,
+      "height": 480
+    },
+    "original": {
+      "path": "original.webm",
+      "type": "video/webm",
+      "bytes": 4406833,
+      "sha256": "dcff6b4073728b4bb42422db5a9b4c7398063ade9173036466542a2039043b90",
+      "kept": true
+    }
+  },
+  "provenance": [
+    {
+      "step": "obtained",
+      "from": "https://commons.wikimedia.org/wiki/File:Serpentine_Dance_(1895)_-_yt.webm",
+      "date": "2026-11-27",
+      "sha256": "dcff6b4073728b4bb42422db5a9b4c7398063ade9173036466542a2039043b90"
+    },
+    {
+      "step": "derived",
+      "file": "media.webm",
+      "tool": "copy (web-ready source)",
+      "args": "cp edison-annabelle-serpentine-dance-1895.webm media.webm",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "derived",
+      "file": "proxy.webm",
+      "tool": "ffmpeg 9.1",
+      "args": "-vf fps=15,scale='min(768,iw)':-2 -c:v libvpx-vp9 -crf 35 -b:v 0 -row-mt 1 -cpu-used 4 -an",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "derived",
+      "file": "poster.webp",
+      "tool": "ffmpeg 9.1 + Pillow",
+      "args": "-ss 4.43 -frames:v 1 -> webp",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "derived",
+      "file": "thumb.webp",
+      "tool": "Pillow",
+      "args": "center-crop 480x480 webp",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "probe 1.0",
+      "model": "ffprobe+pillow+trimesh",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "scenes 1.0",
+      "model": "ffmpeg-scene+silence",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "flow 1.0",
+      "model": "ffmpeg-rawgray-flow",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "audio 1.0",
+      "model": "ffmpeg-pcm+onset-bpm",
+      "date": "2026-11-27"
+    }
+  ],
+  "added": "2026-11-27",
+  "updated": "2026-11-27",
+  "proposed": {
+    "scenes": {
+      "analyzer": "scenes",
+      "version": "1.0",
+      "confidence": 0.85,
+      "date": "2026-11-27",
+      "clips": [
+        {
+          "n": 1,
+          "title": "Clip 01 (0.0s–14.1s)",
+          "summary": "Segment 1 from 0.0s to 14.1s.",
+          "tags": [],
+          "demos": [],
+          "in": 0.0,
+          "out": 14.11,
+          "file": "clips/01.webm",
+          "thumb": "clips/01.thumb.webp"
+        },
+        {
+          "n": 2,
+          "title": "Clip 02 (14.1s–28.9s)",
+          "summary": "Segment 2 from 14.1s to 28.9s.",
+          "tags": [],
+          "demos": [],
+          "in": 14.11,
+          "out": 28.86,
+          "file": "clips/02.webm",
+          "thumb": "clips/02.thumb.webp"
+        },
+        {
+          "n": 3,
+          "title": "Clip 03 (28.9s–43.3s)",
+          "summary": "Segment 3 from 28.9s to 43.3s.",
+          "tags": [],
+          "demos": [],
+          "in": 28.86,
+          "out": 43.28,
+          "file": "clips/03.webm",
+          "thumb": "clips/03.thumb.webp"
+        },
+        {
+          "n": 4,
+          "title": "Clip 04 (43.3s–44.3s)",
+          "summary": "Segment 4 from 43.3s to 44.3s.",
+          "tags": [],
+          "demos": [],
+          "in": 43.28,
+          "out": 44.28,
+          "file": "clips/04.webm",
+          "thumb": "clips/04.thumb.webp"
+        }
+      ],
+      "scene_cuts": [
+        0.67,
+        14.11,
+        15.41,
+        28.86,
+        43.28
+      ]
+    },
+    "flow": {
+      "analyzer": "flow",
+      "version": "1.0",
+      "confidence": 0.85,
+      "date": "2026-11-27",
+      "tags": [
+        "moving-camera"
+      ],
+      "mean_motion": 19.25,
+      "border_motion": 10.82
+    }
+  }
+}

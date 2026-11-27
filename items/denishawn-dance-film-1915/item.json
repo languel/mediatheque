@@ -1,0 +1,549 @@
+{
+  "id": "denishawn-dance-film-1915",
+  "title": "Denishawn Dance Film (1915–17)",
+  "kind": "video",
+  "status": "published",
+  "summary": "Ruth St. Denis and Ted Shawn's Denishawn school in Los Angeles: classes, dances, and Edison's The Dances of the Ages (1913).",
+  "description": "Brief scenes of Denishawn house in Los Angeles: Ruth St. Denis teaching and leading students in a dance, and in costume with a peacock; Ted Shawn auditioning a small girl in pointe shoes; informal shots of the founders and their students. The compilation ends with Edison's 1913 special-effects film The Dances of the Ages.",
+  "tags": [
+    "person",
+    "group",
+    "fullbody",
+    "dance",
+    "movement",
+    "cuts",
+    "early-film",
+    "archival",
+    "bw",
+    "silent",
+    "landscape-format"
+  ],
+  "keywords": [
+    "Denishawn",
+    "Ruth St. Denis",
+    "Ted Shawn",
+    "modern dance"
+  ],
+  "collections": [
+    "earlyfilm"
+  ],
+  "demos": [
+    "pose",
+    "tracking",
+    "segmentation",
+    "motion-trails"
+  ],
+  "creators": [
+    {
+      "name": "Unknown",
+      "role": "director"
+    },
+    {
+      "name": "Ruth St. Denis",
+      "role": "performer"
+    },
+    {
+      "name": "Ted Shawn",
+      "role": "performer"
+    }
+  ],
+  "date": "1915",
+  "source": {
+    "url": "https://commons.wikimedia.org/wiki/File:Denishawn_dance_film.webm",
+    "origin": "https://commons.wikimedia.org/wiki/File:Denishawn_dance_film.webm",
+    "archive": "New York Public Library / Wikimedia Commons",
+    "retrieved": "2026-11-27",
+    "via": null
+  },
+  "rights": {
+    "status": "public-domain",
+    "license": "PD-US-expired",
+    "license_url": "https://commons.wikimedia.org/wiki/Template:PD-US-expired",
+    "credit": "Unknown, 1915–17. Denishawn dance film. New York Public Library / Wikimedia Commons. Public domain.",
+    "notes": "Public domain early movement study with clear archival provenance. Audio removed on ingest (a later soundtrack, not part of the public-domain film); upstream file sha256 80068bcec8a229c30ed27b0b0b39962334e47ada1980d6294b9856592256829c."
+  },
+  "files": {
+    "media": {
+      "path": "media.webm",
+      "type": "video/webm",
+      "bytes": 38451074,
+      "sha256": "3effc66ce69a97cca9ac3e2584e545146f95a30dc561667bd67e0a51c0923127",
+      "duration": 471.972,
+      "width": 720,
+      "height": 486,
+      "fps": 29.97,
+      "motion_curve": [
+        9.39,
+        7.97,
+        12.74,
+        8.19,
+        26.57,
+        20.09,
+        13.27,
+        12.92,
+        12.5,
+        31.46,
+        4.66,
+        2.74,
+        3.37,
+        2.69,
+        17.12,
+        12.13
+      ]
+    },
+    "proxy": {
+      "path": "proxy.webm",
+      "type": "video/webm",
+      "bytes": 40333688,
+      "sha256": "6487dbe51ab8a3adc2ed9dff2fdeaf2302749f3271a968169286d60324984371"
+    },
+    "poster": {
+      "path": "poster.webp",
+      "type": "image/webp",
+      "bytes": 27822,
+      "sha256": "0bfa623f2694fd1e5b5706376151a07fa310dd583172da9e4f5d15ebc55cfe06",
+      "width": 720,
+      "height": 486
+    },
+    "thumb": {
+      "path": "thumb.webp",
+      "type": "image/webp",
+      "bytes": 17892,
+      "sha256": "26368209a1a47c6a02d7c237d0a80c318b7aec10a92db4045af0266923f48111",
+      "width": 480,
+      "height": 480
+    },
+    "original": {
+      "path": "original.webm",
+      "type": "video/webm",
+      "bytes": 84998288,
+      "sha256": "e7e81e1e1ba4ea014712a0b3e2cd75ec6e7de1a376b7db514cb4eb8716c99ef8",
+      "kept": false,
+      "url": "https://commons.wikimedia.org/wiki/File:Denishawn_dance_film.webm"
+    }
+  },
+  "provenance": [
+    {
+      "step": "obtained",
+      "from": "https://commons.wikimedia.org/wiki/File:Denishawn_dance_film.webm",
+      "date": "2026-11-27",
+      "sha256": "e7e81e1e1ba4ea014712a0b3e2cd75ec6e7de1a376b7db514cb4eb8716c99ef8"
+    },
+    {
+      "step": "derived",
+      "file": "media.webm",
+      "tool": "ffmpeg 9.1",
+      "args": "-vf scale='min(1280,iw)':-2 -c:v libvpx-vp9 -crf 33 -b:v 0 -row-mt 1 -cpu-used 4 -c:a libopus -b:a 96k",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "derived",
+      "file": "proxy.webm",
+      "tool": "ffmpeg 9.1",
+      "args": "-vf fps=15,scale='min(768,iw)':-2 -c:v libvpx-vp9 -crf 35 -b:v 0 -row-mt 1 -cpu-used 4 -an",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "derived",
+      "file": "poster.webp",
+      "tool": "ffmpeg 9.1 + Pillow",
+      "args": "-ss 47.2 -frames:v 1 -> webp",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "derived",
+      "file": "thumb.webp",
+      "tool": "Pillow",
+      "args": "center-crop 480x480 webp",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "probe 1.0",
+      "model": "ffprobe+pillow+trimesh",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "scenes 1.0",
+      "model": "ffmpeg-scene+silence",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "flow 1.0",
+      "model": "ffmpeg-rawgray-flow",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "audio 1.0",
+      "model": "ffmpeg-pcm+onset-bpm",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "derived",
+      "file": "media.webm",
+      "tool": "ffmpeg 9.1",
+      "args": "two-pass -an -c:v libvpx-vp9 -b:v 650k -row-mt 1 -deadline good -cpu-used 4 (re-encoded from the first media.webm to stay under the 50 MB file limit)",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "derived",
+      "file": "clips/01.webm",
+      "tool": "ffmpeg",
+      "args": "-ss 24.0 -t 16.0 (clip 01)",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "derived",
+      "file": "clips/02.webm",
+      "tool": "ffmpeg",
+      "args": "-ss 420.0 -t 16.0 (clip 02)",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "derived",
+      "file": "clips/03.webm",
+      "tool": "ffmpeg",
+      "args": "-ss 438.0 -t 14.0 (clip 03)",
+      "date": "2026-11-27"
+    }
+  ],
+  "added": "2026-11-27",
+  "updated": "2026-11-27",
+  "proposed": {
+    "scenes": {
+      "analyzer": "scenes",
+      "version": "1.0",
+      "confidence": 0.85,
+      "date": "2026-11-27",
+      "clips": [
+        {
+          "n": 1,
+          "title": "Clip 01 (0.0s–5.1s)",
+          "summary": "Segment 1 from 0.0s to 5.1s.",
+          "tags": [],
+          "demos": [],
+          "in": 0.0,
+          "out": 5.11,
+          "file": "clips/01.webm",
+          "thumb": "clips/01.thumb.webp"
+        },
+        {
+          "n": 2,
+          "title": "Clip 02 (5.1s–12.5s)",
+          "summary": "Segment 2 from 5.1s to 12.5s.",
+          "tags": [],
+          "demos": [],
+          "in": 5.11,
+          "out": 12.55,
+          "file": "clips/02.webm",
+          "thumb": "clips/02.thumb.webp"
+        },
+        {
+          "n": 3,
+          "title": "Clip 03 (12.5s–18.5s)",
+          "summary": "Segment 3 from 12.5s to 18.5s.",
+          "tags": [],
+          "demos": [],
+          "in": 12.55,
+          "out": 18.52,
+          "file": "clips/03.webm",
+          "thumb": "clips/03.thumb.webp"
+        },
+        {
+          "n": 4,
+          "title": "Clip 04 (18.5s–56.3s)",
+          "summary": "Segment 4 from 18.5s to 56.3s.",
+          "tags": [],
+          "demos": [],
+          "in": 18.52,
+          "out": 56.32,
+          "file": "clips/04.webm",
+          "thumb": "clips/04.thumb.webp"
+        },
+        {
+          "n": 5,
+          "title": "Clip 05 (56.3s–73.0s)",
+          "summary": "Segment 5 from 56.3s to 73.0s.",
+          "tags": [],
+          "demos": [],
+          "in": 56.32,
+          "out": 73.04,
+          "file": "clips/05.webm",
+          "thumb": "clips/05.thumb.webp"
+        },
+        {
+          "n": 6,
+          "title": "Clip 06 (73.0s–109.7s)",
+          "summary": "Segment 6 from 73.0s to 109.7s.",
+          "tags": [],
+          "demos": [],
+          "in": 73.04,
+          "out": 109.71,
+          "file": "clips/06.webm",
+          "thumb": "clips/06.thumb.webp"
+        },
+        {
+          "n": 7,
+          "title": "Clip 07 (109.7s–123.3s)",
+          "summary": "Segment 7 from 109.7s to 123.3s.",
+          "tags": [],
+          "demos": [],
+          "in": 109.71,
+          "out": 123.26,
+          "file": "clips/07.webm",
+          "thumb": "clips/07.thumb.webp"
+        },
+        {
+          "n": 8,
+          "title": "Clip 08 (123.3s–129.2s)",
+          "summary": "Segment 8 from 123.3s to 129.2s.",
+          "tags": [],
+          "demos": [],
+          "in": 123.26,
+          "out": 129.16,
+          "file": "clips/08.webm",
+          "thumb": "clips/08.thumb.webp"
+        },
+        {
+          "n": 9,
+          "title": "Clip 09 (129.2s–139.7s)",
+          "summary": "Segment 9 from 129.2s to 139.7s.",
+          "tags": [],
+          "demos": [],
+          "in": 129.16,
+          "out": 139.67,
+          "file": "clips/09.webm",
+          "thumb": "clips/09.thumb.webp"
+        },
+        {
+          "n": 10,
+          "title": "Clip 10 (139.7s–147.7s)",
+          "summary": "Segment 10 from 139.7s to 147.7s.",
+          "tags": [],
+          "demos": [],
+          "in": 139.67,
+          "out": 147.68,
+          "file": "clips/10.webm",
+          "thumb": "clips/10.thumb.webp"
+        },
+        {
+          "n": 11,
+          "title": "Clip 11 (147.7s–151.0s)",
+          "summary": "Segment 11 from 147.7s to 151.0s.",
+          "tags": [],
+          "demos": [],
+          "in": 147.68,
+          "out": 150.98,
+          "file": "clips/11.webm",
+          "thumb": "clips/11.thumb.webp"
+        },
+        {
+          "n": 12,
+          "title": "Clip 12 (151.0s–157.0s)",
+          "summary": "Segment 12 from 151.0s to 157.0s.",
+          "tags": [],
+          "demos": [],
+          "in": 150.98,
+          "out": 157.02,
+          "file": "clips/12.webm",
+          "thumb": "clips/12.thumb.webp"
+        },
+        {
+          "n": 13,
+          "title": "Clip 13 (157.0s–179.6s)",
+          "summary": "Segment 13 from 157.0s to 179.6s.",
+          "tags": [],
+          "demos": [],
+          "in": 157.02,
+          "out": 179.65,
+          "file": "clips/13.webm",
+          "thumb": "clips/13.thumb.webp"
+        },
+        {
+          "n": 14,
+          "title": "Clip 14 (179.6s–229.5s)",
+          "summary": "Segment 14 from 179.6s to 229.5s.",
+          "tags": [],
+          "demos": [],
+          "in": 179.65,
+          "out": 229.53,
+          "file": "clips/14.webm",
+          "thumb": "clips/14.thumb.webp"
+        },
+        {
+          "n": 15,
+          "title": "Clip 15 (229.5s–351.8s)",
+          "summary": "Segment 15 from 229.5s to 351.8s.",
+          "tags": [],
+          "demos": [],
+          "in": 229.53,
+          "out": 351.82,
+          "file": "clips/15.webm",
+          "thumb": "clips/15.thumb.webp"
+        },
+        {
+          "n": 16,
+          "title": "Clip 16 (351.8s–354.3s)",
+          "summary": "Segment 16 from 351.8s to 354.3s.",
+          "tags": [],
+          "demos": [],
+          "in": 351.82,
+          "out": 354.29,
+          "file": "clips/16.webm",
+          "thumb": "clips/16.thumb.webp"
+        },
+        {
+          "n": 17,
+          "title": "Clip 17 (354.3s–397.4s)",
+          "summary": "Segment 17 from 354.3s to 397.4s.",
+          "tags": [],
+          "demos": [],
+          "in": 354.29,
+          "out": 397.43,
+          "file": "clips/17.webm",
+          "thumb": "clips/17.thumb.webp"
+        },
+        {
+          "n": 18,
+          "title": "Clip 18 (397.4s–447.0s)",
+          "summary": "Segment 18 from 397.4s to 447.0s.",
+          "tags": [],
+          "demos": [],
+          "in": 397.43,
+          "out": 447.05,
+          "file": "clips/18.webm",
+          "thumb": "clips/18.thumb.webp"
+        },
+        {
+          "n": 19,
+          "title": "Clip 19 (447.0s–449.0s)",
+          "summary": "Segment 19 from 447.0s to 449.0s.",
+          "tags": [],
+          "demos": [],
+          "in": 447.05,
+          "out": 449.05,
+          "file": "clips/19.webm",
+          "thumb": "clips/19.thumb.webp"
+        },
+        {
+          "n": 20,
+          "title": "Clip 20 (449.0s–472.0s)",
+          "summary": "Segment 20 from 449.0s to 472.0s.",
+          "tags": [],
+          "demos": [],
+          "in": 449.05,
+          "out": 471.97,
+          "file": "clips/20.webm",
+          "thumb": "clips/20.thumb.webp"
+        }
+      ],
+      "scene_cuts": [
+        5.11,
+        6.34,
+        12.55,
+        18.52,
+        56.32,
+        73.04,
+        109.71,
+        123.26,
+        129.16,
+        139.67,
+        147.68,
+        150.98,
+        157.02,
+        179.65,
+        229.53,
+        351.82,
+        354.29,
+        397.43,
+        398.73,
+        447.05,
+        449.05
+      ]
+    },
+    "flow": {
+      "analyzer": "flow",
+      "version": "1.0",
+      "confidence": 0.85,
+      "date": "2026-11-27",
+      "tags": [
+        "moving-camera"
+      ],
+      "mean_motion": 12.29,
+      "border_motion": 11.41
+    }
+  },
+  "clips": [
+    {
+      "n": 1,
+      "title": "Ruth St. Denis in the garden",
+      "summary": "Ruth St. Denis and students in costume in the Denishawn garden; she drops a cape.",
+      "tags": [
+        "person",
+        "group",
+        "fullbody",
+        "front",
+        "dance",
+        "pose",
+        "bw"
+      ],
+      "demos": [
+        "pose",
+        "segmentation",
+        "tracking"
+      ],
+      "in": 24.0,
+      "out": 40.0,
+      "file": "clips/01.webm",
+      "thumb": "clips/01.thumb.webp"
+    },
+    {
+      "n": 2,
+      "title": "The Dances of the Ages: a ring on the table",
+      "summary": "From Edison's 1913 film: dancers whirl in a ring on a long table between men in evening dress.",
+      "tags": [
+        "person",
+        "group",
+        "fullbody",
+        "dance",
+        "movement",
+        "fast",
+        "bw"
+      ],
+      "demos": [
+        "pose",
+        "motion-trails",
+        "optical-flow"
+      ],
+      "in": 420.0,
+      "out": 436.0,
+      "file": "clips/02.webm",
+      "thumb": "clips/02.thumb.webp"
+    },
+    {
+      "n": 3,
+      "title": "The Dances of the Ages: couples",
+      "summary": "Couples dance on the table as the watching men lean in.",
+      "tags": [
+        "person",
+        "group",
+        "fullbody",
+        "dance",
+        "movement",
+        "bw"
+      ],
+      "demos": [
+        "pose",
+        "motion-trails",
+        "tracking"
+      ],
+      "in": 438.0,
+      "out": 452.0,
+      "file": "clips/03.webm",
+      "thumb": "clips/03.thumb.webp"
+    }
+  ]
+}

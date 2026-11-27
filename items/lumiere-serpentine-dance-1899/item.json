@@ -1,0 +1,225 @@
+{
+  "id": "lumiere-serpentine-dance-1899",
+  "title": "The Serpentine Dance (Lumière, c. 1899)",
+  "kind": "video",
+  "status": "published",
+  "summary": "A dancer turns and lifts long skirts in a Lumière serpentine dance.",
+  "description": "A serpentine dance filmed for the Lumière Cinématographe around 1899, in the manner of Loïe Fuller.",
+  "tags": [
+    "person",
+    "single",
+    "fullbody",
+    "front",
+    "dance",
+    "movement",
+    "fast",
+    "short",
+    "early-film",
+    "archival",
+    "bw",
+    "silent",
+    "static-camera",
+    "landscape-format",
+    "color",
+    "cuts"
+  ],
+  "keywords": [
+    "Lumière",
+    "serpentine dance"
+  ],
+  "collections": [
+    "earlyfilm"
+  ],
+  "demos": [
+    "pose",
+    "segmentation",
+    "optical-flow",
+    "motion-trails"
+  ],
+  "creators": [
+    {
+      "name": "Auguste and Louis Lumière",
+      "role": "director"
+    }
+  ],
+  "date": "1899",
+  "source": {
+    "url": "https://commons.wikimedia.org/wiki/File:Lumi%C3%A8re_Brothers_-_The_Serpentine_Dance_(c.1899).webm",
+    "origin": "https://commons.wikimedia.org/wiki/File:Lumi%C3%A8re_Brothers_-_The_Serpentine_Dance_(c.1899).webm",
+    "archive": "Société Lumière / Wikimedia Commons",
+    "retrieved": "2026-11-27",
+    "via": null
+  },
+  "rights": {
+    "status": "public-domain",
+    "license": "PD-old-70",
+    "license_url": "https://commons.wikimedia.org/wiki/Template:PD-old-70",
+    "credit": "Auguste and Louis Lumière, c. 1899. The Serpentine Dance. Société Lumière / Wikimedia Commons. Public domain.",
+    "notes": "Public domain early movement study with clear archival provenance. Audio removed on ingest (a non-free music track added to a later video release); upstream file sha256 c3ff6ea4975ee6b4ac2ee7aad277d40abf35b1580e208d60c3f8a83620fa2b4e."
+  },
+  "files": {
+    "media": {
+      "path": "media.webm",
+      "type": "video/webm",
+      "bytes": 2303087,
+      "sha256": "9c1fe1a9465efcc5a9592e025cfdcba24f208579123c4ace69da4a46b09f33b0",
+      "duration": 43.175,
+      "width": 320,
+      "height": 240,
+      "fps": 23.98,
+      "motion_curve": [
+        14.01,
+        16.72,
+        18.44,
+        22.97,
+        23.51,
+        20.29,
+        20.45,
+        18.76,
+        13.41,
+        16.16,
+        19.3,
+        20.0,
+        25.12,
+        18.99,
+        21.6,
+        19.43
+      ]
+    },
+    "proxy": {
+      "path": "proxy.webm",
+      "type": "video/webm",
+      "bytes": 1108616,
+      "sha256": "f1804dd60ba862f66bf2eefd30a07f59a6f009cf087ab27a55d3e30dc3dbffa3"
+    },
+    "poster": {
+      "path": "poster.webp",
+      "type": "image/webp",
+      "bytes": 5446,
+      "sha256": "2d66f4228fe4c9c1fe7c4d6237bb936f21efea7e250e6c59c26fff86459f243e",
+      "width": 320,
+      "height": 240
+    },
+    "thumb": {
+      "path": "thumb.webp",
+      "type": "image/webp",
+      "bytes": 9200,
+      "sha256": "7a71cc0bf2a87b2e2e54b7e62389c57849e9e454975dd9ba5cfe9d9f93b9e141",
+      "width": 480,
+      "height": 480
+    },
+    "original": {
+      "path": "original.webm",
+      "type": "video/webm",
+      "bytes": 2303087,
+      "sha256": "9c1fe1a9465efcc5a9592e025cfdcba24f208579123c4ace69da4a46b09f33b0",
+      "kept": true
+    }
+  },
+  "provenance": [
+    {
+      "step": "obtained",
+      "from": "https://commons.wikimedia.org/wiki/File:Lumi%C3%A8re_Brothers_-_The_Serpentine_Dance_(c.1899).webm",
+      "date": "2026-11-27",
+      "sha256": "9c1fe1a9465efcc5a9592e025cfdcba24f208579123c4ace69da4a46b09f33b0"
+    },
+    {
+      "step": "derived",
+      "file": "media.webm",
+      "tool": "copy (web-ready source)",
+      "args": "cp lumiere-serpentine-dance-1899.webm media.webm",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "derived",
+      "file": "proxy.webm",
+      "tool": "ffmpeg 9.1",
+      "args": "-vf fps=15,scale='min(768,iw)':-2 -c:v libvpx-vp9 -crf 35 -b:v 0 -row-mt 1 -cpu-used 4 -an",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "derived",
+      "file": "poster.webp",
+      "tool": "ffmpeg 9.1 + Pillow",
+      "args": "-ss 4.32 -frames:v 1 -> webp",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "derived",
+      "file": "thumb.webp",
+      "tool": "Pillow",
+      "args": "center-crop 480x480 webp",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "probe 1.0",
+      "model": "ffprobe+pillow+trimesh",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "scenes 1.0",
+      "model": "ffmpeg-scene+silence",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "flow 1.0",
+      "model": "ffmpeg-rawgray-flow",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "audio 1.0",
+      "model": "ffmpeg-pcm+onset-bpm",
+      "date": "2026-11-27"
+    }
+  ],
+  "added": "2026-11-27",
+  "updated": "2026-11-27",
+  "proposed": {
+    "scenes": {
+      "analyzer": "scenes",
+      "version": "1.0",
+      "confidence": 0.85,
+      "date": "2026-11-27",
+      "clips": [
+        {
+          "n": 1,
+          "title": "Clip 01 (0.0s–42.5s)",
+          "summary": "Segment 1 from 0.0s to 42.5s.",
+          "tags": [],
+          "demos": [],
+          "in": 0.0,
+          "out": 42.5,
+          "file": "clips/01.webm",
+          "thumb": "clips/01.thumb.webp"
+        },
+        {
+          "n": 2,
+          "title": "Clip 02 (42.5s–43.2s)",
+          "summary": "Segment 2 from 42.5s to 43.2s.",
+          "tags": [],
+          "demos": [],
+          "in": 42.5,
+          "out": 43.17,
+          "file": "clips/02.webm",
+          "thumb": "clips/02.thumb.webp"
+        }
+      ],
+      "scene_cuts": [
+        42.5
+      ]
+    },
+    "flow": {
+      "analyzer": "flow",
+      "version": "1.0",
+      "confidence": 0.85,
+      "date": "2026-11-27",
+      "tags": [],
+      "mean_motion": 19.23,
+      "border_motion": 6.92
+    }
+  }
+}

@@ -1,0 +1,337 @@
+{
+  "id": "veditz-preservation-of-the-sign-language-1913",
+  "title": "Preservation of the Sign Language (George Veditz, 1913)",
+  "kind": "video",
+  "status": "published",
+  "summary": "George Veditz, president of the National Association of the Deaf, signs a defence of American Sign Language.",
+  "description": "A fourteen-minute address in American Sign Language arguing for deaf people's right to sign rather than speak, filmed by the National Association of the Deaf to preserve the language. In the US National Film Registry. Small copy (320x240).",
+  "tags": [
+    "person",
+    "single",
+    "upper-body",
+    "hands",
+    "front",
+    "gesture",
+    "talk",
+    "slow",
+    "early-film",
+    "archival",
+    "bw",
+    "silent",
+    "static-camera",
+    "landscape-format",
+    "cuts",
+    "movement"
+  ],
+  "keywords": [
+    "American Sign Language",
+    "ASL",
+    "Deaf history",
+    "National Film Registry"
+  ],
+  "collections": [
+    "earlyfilm"
+  ],
+  "demos": [
+    "hands",
+    "pose",
+    "tracking"
+  ],
+  "creators": [
+    {
+      "name": "George Veditz",
+      "role": "performer"
+    },
+    {
+      "name": "National Association of the Deaf",
+      "role": "producer"
+    }
+  ],
+  "date": "1913",
+  "source": {
+    "url": "https://commons.wikimedia.org/wiki/File:Preservation_of_the_Sign_Language_(1913).webm",
+    "origin": "https://commons.wikimedia.org/wiki/File:Preservation_of_the_Sign_Language_(1913).webm",
+    "archive": "National Association of the Deaf / Wikimedia Commons",
+    "retrieved": "2026-11-27",
+    "via": null
+  },
+  "rights": {
+    "status": "public-domain",
+    "license": "PD-US-expired",
+    "license_url": "https://commons.wikimedia.org/wiki/Template:PD-US-expired",
+    "credit": "George Veditz / National Association of the Deaf, 1913. Preservation of the Sign Language. Wikimedia Commons. Public domain.",
+    "notes": "Public domain early movement study with clear archival provenance. Audio removed on ingest (any later soundtrack); upstream file sha256 540a3c399ab5ac86fa907979945876a6a8395242d55adb2d378c18fb7431fc0f."
+  },
+  "files": {
+    "media": {
+      "path": "media.webm",
+      "type": "video/webm",
+      "bytes": 10694029,
+      "sha256": "441ed85aa00cbcb7a94212fa044f4917c92b1afecf5d0c40057562f6e5828715",
+      "duration": 879.966,
+      "width": 320,
+      "height": 240,
+      "fps": 30.0,
+      "motion_curve": [
+        2.46,
+        2.19,
+        2.11,
+        0.64,
+        0.3,
+        0.24,
+        0.23,
+        0.24,
+        13.09,
+        10.33,
+        5.26,
+        2.99,
+        7.58,
+        4.29,
+        3.65,
+        3.92
+      ]
+    },
+    "proxy": {
+      "path": "proxy.webm",
+      "type": "video/webm",
+      "bytes": 4421584,
+      "sha256": "cbc614146ac3e2decb732c67122d29fc410c69eaa5ee57e7998ebc828d0068bb"
+    },
+    "poster": {
+      "path": "poster.webp",
+      "type": "image/webp",
+      "bytes": 3042,
+      "sha256": "dde957de288ce49a85c6429ffbe163ee162046678f4aac699425e1f9965f7d99",
+      "width": 320,
+      "height": 240
+    },
+    "thumb": {
+      "path": "thumb.webp",
+      "type": "image/webp",
+      "bytes": 4668,
+      "sha256": "b085e714a72a94d6453fe6348c458d6a44e77160d2c2af0ef9835213cae5e0bf",
+      "width": 480,
+      "height": 480
+    },
+    "original": {
+      "path": "original.webm",
+      "type": "video/webm",
+      "bytes": 10694029,
+      "sha256": "441ed85aa00cbcb7a94212fa044f4917c92b1afecf5d0c40057562f6e5828715",
+      "kept": true
+    }
+  },
+  "provenance": [
+    {
+      "step": "obtained",
+      "from": "https://commons.wikimedia.org/wiki/File:Preservation_of_the_Sign_Language_(1913).webm",
+      "date": "2026-11-27",
+      "sha256": "441ed85aa00cbcb7a94212fa044f4917c92b1afecf5d0c40057562f6e5828715"
+    },
+    {
+      "step": "derived",
+      "file": "media.webm",
+      "tool": "copy (web-ready source)",
+      "args": "cp veditz-preservation-of-the-sign-language-1913.webm media.webm",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "derived",
+      "file": "proxy.webm",
+      "tool": "ffmpeg 9.1",
+      "args": "-vf fps=15,scale='min(768,iw)':-2 -c:v libvpx-vp9 -crf 35 -b:v 0 -row-mt 1 -cpu-used 4 -an",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "derived",
+      "file": "poster.webp",
+      "tool": "ffmpeg 9.1 + Pillow",
+      "args": "-ss 88.0 -frames:v 1 -> webp",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "derived",
+      "file": "thumb.webp",
+      "tool": "Pillow",
+      "args": "center-crop 480x480 webp",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "probe 1.0",
+      "model": "ffprobe+pillow+trimesh",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "scenes 1.0",
+      "model": "ffmpeg-scene+silence",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "flow 1.0",
+      "model": "ffmpeg-rawgray-flow",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "audio 1.0",
+      "model": "ffmpeg-pcm+onset-bpm",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "derived",
+      "file": "clips/01.webm",
+      "tool": "ffmpeg",
+      "args": "-ss 682.0 -t 14.0 (clip 01)",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "derived",
+      "file": "clips/02.webm",
+      "tool": "ffmpeg",
+      "args": "-ss 830.0 -t 14.0 (clip 02)",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "derived",
+      "file": "clips/03.webm",
+      "tool": "ffmpeg",
+      "args": "-ss 560.0 -t 15.0 (clip 03)",
+      "date": "2026-11-27"
+    }
+  ],
+  "added": "2026-11-27",
+  "updated": "2026-11-27",
+  "proposed": {
+    "scenes": {
+      "analyzer": "scenes",
+      "version": "1.0",
+      "confidence": 0.85,
+      "date": "2026-11-27",
+      "clips": [
+        {
+          "n": 1,
+          "title": "Clip 01 (0.0s–11.3s)",
+          "summary": "Segment 1 from 0.0s to 11.3s.",
+          "tags": [],
+          "demos": [],
+          "in": 0.0,
+          "out": 11.33,
+          "file": "clips/01.webm",
+          "thumb": "clips/01.thumb.webp"
+        },
+        {
+          "n": 2,
+          "title": "Clip 02 (11.3s–696.6s)",
+          "summary": "Segment 2 from 11.3s to 696.6s.",
+          "tags": [],
+          "demos": [],
+          "in": 11.33,
+          "out": 696.63,
+          "file": "clips/02.webm",
+          "thumb": "clips/02.thumb.webp"
+        },
+        {
+          "n": 3,
+          "title": "Clip 03 (696.6s–880.0s)",
+          "summary": "Segment 3 from 696.6s to 880.0s.",
+          "tags": [],
+          "demos": [],
+          "in": 696.63,
+          "out": 879.97,
+          "file": "clips/03.webm",
+          "thumb": "clips/03.thumb.webp"
+        }
+      ],
+      "scene_cuts": [
+        11.33,
+        696.63
+      ]
+    },
+    "flow": {
+      "analyzer": "flow",
+      "version": "1.0",
+      "confidence": 0.85,
+      "date": "2026-11-27",
+      "tags": [],
+      "mean_motion": 3.68,
+      "border_motion": 3.18
+    }
+  },
+  "clips": [
+    {
+      "n": 1,
+      "title": "Signing (1)",
+      "summary": "George Veditz signs with both hands held in front of his chest.",
+      "tags": [
+        "person",
+        "single",
+        "upper-body",
+        "hands",
+        "front",
+        "gesture",
+        "talk",
+        "bw"
+      ],
+      "demos": [
+        "hands",
+        "pose",
+        "tracking"
+      ],
+      "in": 682.0,
+      "out": 696.0,
+      "file": "clips/01.webm",
+      "thumb": "clips/01.thumb.webp"
+    },
+    {
+      "n": 2,
+      "title": "Signing (2)",
+      "summary": "Veditz raises an open hand and signs; the hands are found most often here.",
+      "tags": [
+        "person",
+        "single",
+        "upper-body",
+        "hands",
+        "front",
+        "gesture",
+        "talk",
+        "bw"
+      ],
+      "demos": [
+        "hands",
+        "pose",
+        "tracking"
+      ],
+      "in": 830.0,
+      "out": 844.0,
+      "file": "clips/02.webm",
+      "thumb": "clips/02.thumb.webp"
+    },
+    {
+      "n": 3,
+      "title": "Signing (3)",
+      "summary": "Veditz signs with both arms forward.",
+      "tags": [
+        "person",
+        "single",
+        "upper-body",
+        "hands",
+        "front",
+        "gesture",
+        "talk",
+        "bw"
+      ],
+      "demos": [
+        "hands",
+        "pose",
+        "tracking"
+      ],
+      "in": 560.0,
+      "out": 575.0,
+      "file": "clips/03.webm",
+      "thumb": "clips/03.thumb.webp"
+    }
+  ]
+}

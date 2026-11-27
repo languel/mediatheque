@@ -3109,6 +3109,264 @@
     "added": "2026-11-15"
   },
   {
+    "id": "denishawn-dance-film-1915",
+    "type": "item",
+    "title": "Denishawn Dance Film (1915–17)",
+    "kind": "video",
+    "status": "published",
+    "summary": "Ruth St. Denis and Ted Shawn's Denishawn school in Los Angeles: classes, dances, and Edison's The Dances of the Ages (1913).",
+    "tags": [
+      "person",
+      "group",
+      "fullbody",
+      "dance",
+      "movement",
+      "cuts",
+      "early-film",
+      "archival",
+      "bw",
+      "silent",
+      "landscape-format"
+    ],
+    "keywords": [
+      "Denishawn",
+      "Ruth St. Denis",
+      "Ted Shawn",
+      "modern dance"
+    ],
+    "collections": [
+      "earlyfilm"
+    ],
+    "demos": [
+      "pose",
+      "tracking",
+      "segmentation",
+      "motion-trails"
+    ],
+    "date": "1915",
+    "creators": [
+      "Unknown",
+      "Ruth St. Denis",
+      "Ted Shawn"
+    ],
+    "creator_roles": [
+      {
+        "name": "Unknown",
+        "role": "director"
+      },
+      {
+        "name": "Ruth St. Denis",
+        "role": "performer"
+      },
+      {
+        "name": "Ted Shawn",
+        "role": "performer"
+      }
+    ],
+    "rights": {
+      "status": "public-domain",
+      "license": "PD-US-expired",
+      "license_url": "https://commons.wikimedia.org/wiki/Template:PD-US-expired"
+    },
+    "credit": "Unknown, 1915–17. Denishawn dance film. New York Public Library / Wikimedia Commons. Public domain.",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Denishawn_dance_film.webm",
+    "archive": "New York Public Library / Wikimedia Commons",
+    "thumb": "items/denishawn-dance-film-1915/thumb.webp",
+    "poster": "items/denishawn-dance-film-1915/poster.webp",
+    "media": "items/denishawn-dance-film-1915/media.webm",
+    "video_media": "items/denishawn-dance-film-1915/media.webm",
+    "proxy": "items/denishawn-dance-film-1915/proxy.webm",
+    "original": "https://commons.wikimedia.org/wiki/File:Denishawn_dance_film.webm",
+    "width": 720,
+    "height": 486,
+    "aspect_ratio": "3:2",
+    "duration": 471.972,
+    "fps": 29.97,
+    "frames": null,
+    "triangles": null,
+    "splats": null,
+    "formula": null,
+    "math_type": null,
+    "bvh": null,
+    "bytes": 38451074,
+    "url": "https://languel.github.io/mediatheque/items/denishawn-dance-film-1915/media.webm",
+    "added": "2026-11-27",
+    "clips_count": 3
+  },
+  {
+    "id": "denishawn-dance-film-1915/01",
+    "type": "clip",
+    "parent": "denishawn-dance-film-1915",
+    "parent_title": "Denishawn Dance Film (1915–17)",
+    "n": 1,
+    "title": "Ruth St. Denis in the garden",
+    "kind": "video",
+    "status": "published",
+    "summary": "Ruth St. Denis and students in costume in the Denishawn garden; she drops a cape.",
+    "tags": [
+      "person",
+      "group",
+      "fullbody",
+      "front",
+      "dance",
+      "pose",
+      "bw"
+    ],
+    "keywords": [
+      "Denishawn",
+      "Ruth St. Denis",
+      "Ted Shawn",
+      "modern dance"
+    ],
+    "collections": [
+      "earlyfilm"
+    ],
+    "demos": [
+      "pose",
+      "segmentation",
+      "tracking"
+    ],
+    "date": "1915",
+    "creators": [
+      "Unknown",
+      "Ruth St. Denis",
+      "Ted Shawn"
+    ],
+    "rights": {
+      "status": "public-domain",
+      "license": "PD-US-expired",
+      "license_url": "https://commons.wikimedia.org/wiki/Template:PD-US-expired"
+    },
+    "credit": "Unknown, 1915–17. Denishawn dance film. New York Public Library / Wikimedia Commons. Public domain.",
+    "in": 24.0,
+    "out": 40.0,
+    "duration": 16.0,
+    "width": 720,
+    "height": 486,
+    "aspect_ratio": "3:2",
+    "bytes": 1854024,
+    "thumb": "items/denishawn-dance-film-1915/clips/01.thumb.webp",
+    "media": "items/denishawn-dance-film-1915/clips/01.webm",
+    "parent_media": "items/denishawn-dance-film-1915/media.webm#t=24.0,40.0",
+    "url": "https://languel.github.io/mediatheque/items/denishawn-dance-film-1915/clips/01.webm",
+    "added": "2026-11-27"
+  },
+  {
+    "id": "denishawn-dance-film-1915/02",
+    "type": "clip",
+    "parent": "denishawn-dance-film-1915",
+    "parent_title": "Denishawn Dance Film (1915–17)",
+    "n": 2,
+    "title": "The Dances of the Ages: a ring on the table",
+    "kind": "video",
+    "status": "published",
+    "summary": "From Edison's 1913 film: dancers whirl in a ring on a long table between men in evening dress.",
+    "tags": [
+      "person",
+      "group",
+      "fullbody",
+      "dance",
+      "movement",
+      "fast",
+      "bw"
+    ],
+    "keywords": [
+      "Denishawn",
+      "Ruth St. Denis",
+      "Ted Shawn",
+      "modern dance"
+    ],
+    "collections": [
+      "earlyfilm"
+    ],
+    "demos": [
+      "pose",
+      "motion-trails",
+      "optical-flow"
+    ],
+    "date": "1915",
+    "creators": [
+      "Unknown",
+      "Ruth St. Denis",
+      "Ted Shawn"
+    ],
+    "rights": {
+      "status": "public-domain",
+      "license": "PD-US-expired",
+      "license_url": "https://commons.wikimedia.org/wiki/Template:PD-US-expired"
+    },
+    "credit": "Unknown, 1915–17. Denishawn dance film. New York Public Library / Wikimedia Commons. Public domain.",
+    "in": 420.0,
+    "out": 436.0,
+    "duration": 16.0,
+    "width": 720,
+    "height": 486,
+    "aspect_ratio": "3:2",
+    "bytes": 1837857,
+    "thumb": "items/denishawn-dance-film-1915/clips/02.thumb.webp",
+    "media": "items/denishawn-dance-film-1915/clips/02.webm",
+    "parent_media": "items/denishawn-dance-film-1915/media.webm#t=420.0,436.0",
+    "url": "https://languel.github.io/mediatheque/items/denishawn-dance-film-1915/clips/02.webm",
+    "added": "2026-11-27"
+  },
+  {
+    "id": "denishawn-dance-film-1915/03",
+    "type": "clip",
+    "parent": "denishawn-dance-film-1915",
+    "parent_title": "Denishawn Dance Film (1915–17)",
+    "n": 3,
+    "title": "The Dances of the Ages: couples",
+    "kind": "video",
+    "status": "published",
+    "summary": "Couples dance on the table as the watching men lean in.",
+    "tags": [
+      "person",
+      "group",
+      "fullbody",
+      "dance",
+      "movement",
+      "bw"
+    ],
+    "keywords": [
+      "Denishawn",
+      "Ruth St. Denis",
+      "Ted Shawn",
+      "modern dance"
+    ],
+    "collections": [
+      "earlyfilm"
+    ],
+    "demos": [
+      "pose",
+      "motion-trails",
+      "tracking"
+    ],
+    "date": "1915",
+    "creators": [
+      "Unknown",
+      "Ruth St. Denis",
+      "Ted Shawn"
+    ],
+    "rights": {
+      "status": "public-domain",
+      "license": "PD-US-expired",
+      "license_url": "https://commons.wikimedia.org/wiki/Template:PD-US-expired"
+    },
+    "credit": "Unknown, 1915–17. Denishawn dance film. New York Public Library / Wikimedia Commons. Public domain.",
+    "in": 438.0,
+    "out": 452.0,
+    "duration": 14.0,
+    "width": 720,
+    "height": 486,
+    "aspect_ratio": "3:2",
+    "bytes": 1501101,
+    "thumb": "items/denishawn-dance-film-1915/clips/03.thumb.webp",
+    "media": "items/denishawn-dance-film-1915/clips/03.webm",
+    "parent_media": "items/denishawn-dance-film-1915/media.webm#t=438.0,452.0",
+    "url": "https://languel.github.io/mediatheque/items/denishawn-dance-film-1915/clips/03.webm",
+    "added": "2026-11-27"
+  },
+  {
     "id": "eadweard-muybridge-animal-locomotion-woman-dancing-fancy-1887-plate-187",
     "type": "item",
     "title": "Woman Dancing (Fancy) — Plate 187 (Muybridge, 1887)",
@@ -3191,6 +3449,248 @@
     "added": "2026-10-18",
     "plate": "187",
     "sequence": "Animal Locomotion (1887)"
+  },
+  {
+    "id": "edison-annabelle-serpentine-dance-1895",
+    "type": "item",
+    "title": "Annabelle Serpentine Dance (Edison, 1895)",
+    "kind": "video",
+    "status": "published",
+    "summary": "Annabelle Whitford swirls the long skirts of a serpentine dance, hand-tinted frame by frame.",
+    "tags": [
+      "person",
+      "single",
+      "fullbody",
+      "front",
+      "dance",
+      "movement",
+      "fast",
+      "short",
+      "tinted",
+      "color",
+      "early-film",
+      "archival",
+      "silent",
+      "static-camera",
+      "landscape-format",
+      "cuts"
+    ],
+    "keywords": [
+      "Annabelle",
+      "serpentine dance",
+      "hand-coloured"
+    ],
+    "collections": [
+      "earlyfilm"
+    ],
+    "demos": [
+      "pose",
+      "segmentation",
+      "optical-flow",
+      "motion-trails"
+    ],
+    "date": "1895",
+    "creators": [
+      "William K. L. Dickson",
+      "William Heise",
+      "Annabelle Whitford"
+    ],
+    "creator_roles": [
+      {
+        "name": "William K. L. Dickson",
+        "role": "director"
+      },
+      {
+        "name": "William Heise",
+        "role": "cinematographer"
+      },
+      {
+        "name": "Annabelle Whitford",
+        "role": "performer"
+      }
+    ],
+    "rights": {
+      "status": "public-domain",
+      "license": "PD-US-expired",
+      "license_url": "https://commons.wikimedia.org/wiki/Template:PD-US-expired"
+    },
+    "credit": "William K. L. Dickson and William Heise, 1895. Annabelle Serpentine Dance. Edison Manufacturing Co. / Museum of Modern Art / Wikimedia Commons. Public domain.",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Serpentine_Dance_(1895)_-_yt.webm",
+    "archive": "Museum of Modern Art / Wikimedia Commons",
+    "thumb": "items/edison-annabelle-serpentine-dance-1895/thumb.webp",
+    "poster": "items/edison-annabelle-serpentine-dance-1895/poster.webp",
+    "media": "items/edison-annabelle-serpentine-dance-1895/media.webm",
+    "video_media": "items/edison-annabelle-serpentine-dance-1895/media.webm",
+    "proxy": "items/edison-annabelle-serpentine-dance-1895/proxy.webm",
+    "original": "items/edison-annabelle-serpentine-dance-1895/original.webm",
+    "width": 480,
+    "height": 360,
+    "aspect_ratio": "4:3",
+    "duration": 44.279,
+    "fps": 1000.0,
+    "frames": null,
+    "triangles": null,
+    "splats": null,
+    "formula": null,
+    "math_type": null,
+    "bvh": null,
+    "bytes": 4406833,
+    "url": "https://languel.github.io/mediatheque/items/edison-annabelle-serpentine-dance-1895/media.webm",
+    "added": "2026-11-27"
+  },
+  {
+    "id": "edison-blacksmith-scene-1893",
+    "type": "item",
+    "title": "Blacksmith Scene (Edison, 1893)",
+    "kind": "video",
+    "status": "published",
+    "summary": "Three men hammer at an anvil in turn, pass a bottle, and go back to work.",
+    "tags": [
+      "person",
+      "group",
+      "fullbody",
+      "front",
+      "work",
+      "repetitive",
+      "short",
+      "early-film",
+      "archival",
+      "bw",
+      "silent",
+      "static-camera",
+      "landscape-format",
+      "cuts",
+      "movement",
+      "fast"
+    ],
+    "keywords": [
+      "Kinetoscope",
+      "anvil",
+      "Black Maria"
+    ],
+    "collections": [
+      "earlyfilm"
+    ],
+    "demos": [
+      "pose",
+      "tracking",
+      "optical-flow",
+      "motion-trails"
+    ],
+    "date": "1893-05-09",
+    "creators": [
+      "William K. L. Dickson"
+    ],
+    "creator_roles": [
+      {
+        "name": "William K. L. Dickson",
+        "role": "director"
+      }
+    ],
+    "rights": {
+      "status": "public-domain",
+      "license": "PD-US-expired",
+      "license_url": "https://commons.wikimedia.org/wiki/Template:PD-US-expired"
+    },
+    "credit": "William K. L. Dickson, 1893. Blacksmith Scene. Edison Manufacturing Co. / Internet Archive / Wikimedia Commons. Public domain.",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Blacksmith_Scene_(1893).webm",
+    "archive": "Edison Manufacturing Co. / Internet Archive / Wikimedia Commons",
+    "thumb": "items/edison-blacksmith-scene-1893/thumb.webp",
+    "poster": "items/edison-blacksmith-scene-1893/poster.webp",
+    "media": "items/edison-blacksmith-scene-1893/media.webm",
+    "video_media": "items/edison-blacksmith-scene-1893/media.webm",
+    "proxy": "items/edison-blacksmith-scene-1893/proxy.webm",
+    "original": "items/edison-blacksmith-scene-1893/original.webm",
+    "width": 640,
+    "height": 480,
+    "aspect_ratio": "4:3",
+    "duration": 28.012,
+    "fps": 38.2,
+    "frames": null,
+    "triangles": null,
+    "splats": null,
+    "formula": null,
+    "math_type": null,
+    "bvh": null,
+    "bytes": 8123701,
+    "url": "https://languel.github.io/mediatheque/items/edison-blacksmith-scene-1893/media.webm",
+    "added": "2026-11-27"
+  },
+  {
+    "id": "edison-dickson-experimental-sound-film-1894",
+    "type": "item",
+    "title": "The Dickson Experimental Sound Film (Edison, 1894–95)",
+    "kind": "video",
+    "status": "published",
+    "summary": "Two men dance in the Black Maria studio while William Dickson plays the violin into a recording horn.",
+    "tags": [
+      "person",
+      "pair",
+      "fullbody",
+      "front",
+      "dance",
+      "movement",
+      "slow",
+      "short",
+      "early-film",
+      "archival",
+      "bw",
+      "silent",
+      "static-camera",
+      "landscape-format"
+    ],
+    "keywords": [
+      "Kinetophone",
+      "violin",
+      "Black Maria"
+    ],
+    "collections": [
+      "earlyfilm"
+    ],
+    "demos": [
+      "pose",
+      "tracking",
+      "motion-trails",
+      "segmentation"
+    ],
+    "date": "1894",
+    "creators": [
+      "William K. L. Dickson"
+    ],
+    "creator_roles": [
+      {
+        "name": "William K. L. Dickson",
+        "role": "director"
+      }
+    ],
+    "rights": {
+      "status": "public-domain",
+      "license": "PD-US-expired",
+      "license_url": "https://commons.wikimedia.org/wiki/Template:PD-US-expired"
+    },
+    "credit": "William K. L. Dickson, 1894–95. The Dickson Experimental Sound Film. Edison Manufacturing Co. / Wikimedia Commons. Public domain.",
+    "source_url": "https://commons.wikimedia.org/wiki/File:The_Dickson_Experimental_Sound_Film_(1894_or_1895)_Best_Quality.webm",
+    "archive": "Edison Manufacturing Co. / Internet Archive / Wikimedia Commons",
+    "thumb": "items/edison-dickson-experimental-sound-film-1894/thumb.webp",
+    "poster": "items/edison-dickson-experimental-sound-film-1894/poster.webp",
+    "media": "items/edison-dickson-experimental-sound-film-1894/media.webm",
+    "video_media": "items/edison-dickson-experimental-sound-film-1894/media.webm",
+    "proxy": "items/edison-dickson-experimental-sound-film-1894/proxy.webm",
+    "original": "items/edison-dickson-experimental-sound-film-1894/original.webm",
+    "width": 1280,
+    "height": 960,
+    "aspect_ratio": "4:3",
+    "duration": 18.0,
+    "fps": 24.0,
+    "frames": null,
+    "triangles": null,
+    "splats": null,
+    "formula": null,
+    "math_type": null,
+    "bvh": null,
+    "bytes": 5763846,
+    "url": "https://languel.github.io/mediatheque/items/edison-dickson-experimental-sound-film-1894/media.webm",
+    "added": "2026-11-27"
   },
   {
     "id": "enneper-minimal-surface",
@@ -5170,6 +5670,236 @@
     "bytes": 4756758,
     "url": "https://languel.github.io/mediatheque/items/lumiere-arrivee-train-la-ciotat-1895/media.webm",
     "added": "2026-10-20"
+  },
+  {
+    "id": "lumiere-danse-tyrolienne-1896",
+    "type": "item",
+    "title": "Danse tyrolienne (Lumière, 1896)",
+    "kind": "video",
+    "status": "published",
+    "summary": "Couples in Tyrolean dress dance in a ring, filmed for the Lumière Cinématographe.",
+    "tags": [
+      "person",
+      "group",
+      "fullbody",
+      "dance",
+      "movement",
+      "short",
+      "early-film",
+      "archival",
+      "bw",
+      "silent",
+      "static-camera",
+      "landscape-format"
+    ],
+    "keywords": [
+      "Lumière",
+      "folk dance",
+      "Tyrol"
+    ],
+    "collections": [
+      "earlyfilm"
+    ],
+    "demos": [
+      "pose",
+      "tracking",
+      "motion-trails"
+    ],
+    "date": "1896",
+    "creators": [
+      "Constant Girel"
+    ],
+    "creator_roles": [
+      {
+        "name": "Constant Girel",
+        "role": "director"
+      }
+    ],
+    "rights": {
+      "status": "public-domain",
+      "license": "PD-old-70",
+      "license_url": "https://commons.wikimedia.org/wiki/Template:PD-old-70"
+    },
+    "credit": "Constant Girel, 1896. Danse tyrolienne. Société Lumière / Wikimedia Commons. Public domain.",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Danse_tyrolienne_-_court_m%C3%A9trage_1896.webm",
+    "archive": "Société Lumière / Wikimedia Commons",
+    "thumb": "items/lumiere-danse-tyrolienne-1896/thumb.webp",
+    "poster": "items/lumiere-danse-tyrolienne-1896/poster.webp",
+    "media": "items/lumiere-danse-tyrolienne-1896/media.webm",
+    "video_media": "items/lumiere-danse-tyrolienne-1896/media.webm",
+    "proxy": "items/lumiere-danse-tyrolienne-1896/proxy.webm",
+    "original": "items/lumiere-danse-tyrolienne-1896/original.webm",
+    "width": 1280,
+    "height": 720,
+    "aspect_ratio": "16:9",
+    "duration": 40.68,
+    "fps": 25.0,
+    "frames": null,
+    "triangles": null,
+    "splats": null,
+    "formula": null,
+    "math_type": null,
+    "bvh": null,
+    "bytes": 3671992,
+    "url": "https://languel.github.io/mediatheque/items/lumiere-danse-tyrolienne-1896/media.webm",
+    "added": "2026-11-27"
+  },
+  {
+    "id": "lumiere-repas-de-bebe-1895",
+    "type": "item",
+    "title": "Repas de bébé (Lumière, 1895)",
+    "kind": "video",
+    "status": "published",
+    "summary": "Auguste Lumière, his wife and their baby at breakfast in a garden; a spoon, a biscuit, a cup.",
+    "tags": [
+      "person",
+      "group",
+      "upper-body",
+      "hands",
+      "front",
+      "gesture",
+      "short",
+      "early-film",
+      "archival",
+      "bw",
+      "silent",
+      "static-camera",
+      "landscape-format",
+      "movement"
+    ],
+    "keywords": [
+      "Lumière",
+      "breakfast",
+      "baby"
+    ],
+    "collections": [
+      "earlyfilm"
+    ],
+    "demos": [
+      "hands",
+      "pose",
+      "tracking"
+    ],
+    "date": "1895",
+    "creators": [
+      "Louis Lumière",
+      "Auguste Lumière"
+    ],
+    "creator_roles": [
+      {
+        "name": "Louis Lumière",
+        "role": "director"
+      },
+      {
+        "name": "Auguste Lumière",
+        "role": "performer"
+      }
+    ],
+    "rights": {
+      "status": "public-domain",
+      "license": "PD-old-70",
+      "license_url": "https://commons.wikimedia.org/wiki/Template:PD-old-70"
+    },
+    "credit": "Louis Lumière, 1895. Repas de bébé. Société Lumière / Wikimedia Commons. Public domain.",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Repas_de_b%C3%A9b%C3%A9.webm",
+    "archive": "Société Lumière / Wikimedia Commons",
+    "thumb": "items/lumiere-repas-de-bebe-1895/thumb.webp",
+    "poster": "items/lumiere-repas-de-bebe-1895/poster.webp",
+    "media": "items/lumiere-repas-de-bebe-1895/media.webm",
+    "video_media": "items/lumiere-repas-de-bebe-1895/media.webm",
+    "proxy": "items/lumiere-repas-de-bebe-1895/proxy.webm",
+    "original": "items/lumiere-repas-de-bebe-1895/original.webm",
+    "width": 468,
+    "height": 360,
+    "aspect_ratio": "13:10",
+    "duration": 39.542,
+    "fps": 24.0,
+    "frames": null,
+    "triangles": null,
+    "splats": null,
+    "formula": null,
+    "math_type": null,
+    "bvh": null,
+    "bytes": 10214753,
+    "url": "https://languel.github.io/mediatheque/items/lumiere-repas-de-bebe-1895/media.webm",
+    "added": "2026-11-27"
+  },
+  {
+    "id": "lumiere-serpentine-dance-1899",
+    "type": "item",
+    "title": "The Serpentine Dance (Lumière, c. 1899)",
+    "kind": "video",
+    "status": "published",
+    "summary": "A dancer turns and lifts long skirts in a Lumière serpentine dance.",
+    "tags": [
+      "person",
+      "single",
+      "fullbody",
+      "front",
+      "dance",
+      "movement",
+      "fast",
+      "short",
+      "early-film",
+      "archival",
+      "bw",
+      "silent",
+      "static-camera",
+      "landscape-format",
+      "color",
+      "cuts"
+    ],
+    "keywords": [
+      "Lumière",
+      "serpentine dance"
+    ],
+    "collections": [
+      "earlyfilm"
+    ],
+    "demos": [
+      "pose",
+      "segmentation",
+      "optical-flow",
+      "motion-trails"
+    ],
+    "date": "1899",
+    "creators": [
+      "Auguste and Louis Lumière"
+    ],
+    "creator_roles": [
+      {
+        "name": "Auguste and Louis Lumière",
+        "role": "director"
+      }
+    ],
+    "rights": {
+      "status": "public-domain",
+      "license": "PD-old-70",
+      "license_url": "https://commons.wikimedia.org/wiki/Template:PD-old-70"
+    },
+    "credit": "Auguste and Louis Lumière, c. 1899. The Serpentine Dance. Société Lumière / Wikimedia Commons. Public domain.",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Lumi%C3%A8re_Brothers_-_The_Serpentine_Dance_(c.1899).webm",
+    "archive": "Société Lumière / Wikimedia Commons",
+    "thumb": "items/lumiere-serpentine-dance-1899/thumb.webp",
+    "poster": "items/lumiere-serpentine-dance-1899/poster.webp",
+    "media": "items/lumiere-serpentine-dance-1899/media.webm",
+    "video_media": "items/lumiere-serpentine-dance-1899/media.webm",
+    "proxy": "items/lumiere-serpentine-dance-1899/proxy.webm",
+    "original": "items/lumiere-serpentine-dance-1899/original.webm",
+    "width": 320,
+    "height": 240,
+    "aspect_ratio": "4:3",
+    "duration": 43.175,
+    "fps": 23.98,
+    "frames": null,
+    "triangles": null,
+    "splats": null,
+    "formula": null,
+    "math_type": null,
+    "bvh": null,
+    "bytes": 2303087,
+    "url": "https://languel.github.io/mediatheque/items/lumiere-serpentine-dance-1899/media.webm",
+    "added": "2026-11-27"
   },
   {
     "id": "mandelbulb-3d-fractal",
@@ -7326,6 +8056,264 @@
     "bytes": 447530,
     "url": "https://languel.github.io/mediatheque/items/tristan-tzara/media.webp",
     "added": "2026-10-18"
+  },
+  {
+    "id": "veditz-preservation-of-the-sign-language-1913",
+    "type": "item",
+    "title": "Preservation of the Sign Language (George Veditz, 1913)",
+    "kind": "video",
+    "status": "published",
+    "summary": "George Veditz, president of the National Association of the Deaf, signs a defence of American Sign Language.",
+    "tags": [
+      "person",
+      "single",
+      "upper-body",
+      "hands",
+      "front",
+      "gesture",
+      "talk",
+      "slow",
+      "early-film",
+      "archival",
+      "bw",
+      "silent",
+      "static-camera",
+      "landscape-format",
+      "cuts",
+      "movement"
+    ],
+    "keywords": [
+      "American Sign Language",
+      "ASL",
+      "Deaf history",
+      "National Film Registry"
+    ],
+    "collections": [
+      "earlyfilm"
+    ],
+    "demos": [
+      "hands",
+      "pose",
+      "tracking"
+    ],
+    "date": "1913",
+    "creators": [
+      "George Veditz",
+      "National Association of the Deaf"
+    ],
+    "creator_roles": [
+      {
+        "name": "George Veditz",
+        "role": "performer"
+      },
+      {
+        "name": "National Association of the Deaf",
+        "role": "producer"
+      }
+    ],
+    "rights": {
+      "status": "public-domain",
+      "license": "PD-US-expired",
+      "license_url": "https://commons.wikimedia.org/wiki/Template:PD-US-expired"
+    },
+    "credit": "George Veditz / National Association of the Deaf, 1913. Preservation of the Sign Language. Wikimedia Commons. Public domain.",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Preservation_of_the_Sign_Language_(1913).webm",
+    "archive": "National Association of the Deaf / Wikimedia Commons",
+    "thumb": "items/veditz-preservation-of-the-sign-language-1913/thumb.webp",
+    "poster": "items/veditz-preservation-of-the-sign-language-1913/poster.webp",
+    "media": "items/veditz-preservation-of-the-sign-language-1913/media.webm",
+    "video_media": "items/veditz-preservation-of-the-sign-language-1913/media.webm",
+    "proxy": "items/veditz-preservation-of-the-sign-language-1913/proxy.webm",
+    "original": "items/veditz-preservation-of-the-sign-language-1913/original.webm",
+    "width": 320,
+    "height": 240,
+    "aspect_ratio": "4:3",
+    "duration": 879.966,
+    "fps": 30.0,
+    "frames": null,
+    "triangles": null,
+    "splats": null,
+    "formula": null,
+    "math_type": null,
+    "bvh": null,
+    "bytes": 10694029,
+    "url": "https://languel.github.io/mediatheque/items/veditz-preservation-of-the-sign-language-1913/media.webm",
+    "added": "2026-11-27",
+    "clips_count": 3
+  },
+  {
+    "id": "veditz-preservation-of-the-sign-language-1913/01",
+    "type": "clip",
+    "parent": "veditz-preservation-of-the-sign-language-1913",
+    "parent_title": "Preservation of the Sign Language (George Veditz, 1913)",
+    "n": 1,
+    "title": "Signing (1)",
+    "kind": "video",
+    "status": "published",
+    "summary": "George Veditz signs with both hands held in front of his chest.",
+    "tags": [
+      "person",
+      "single",
+      "upper-body",
+      "hands",
+      "front",
+      "gesture",
+      "talk",
+      "bw"
+    ],
+    "keywords": [
+      "American Sign Language",
+      "ASL",
+      "Deaf history",
+      "National Film Registry"
+    ],
+    "collections": [
+      "earlyfilm"
+    ],
+    "demos": [
+      "hands",
+      "pose",
+      "tracking"
+    ],
+    "date": "1913",
+    "creators": [
+      "George Veditz",
+      "National Association of the Deaf"
+    ],
+    "rights": {
+      "status": "public-domain",
+      "license": "PD-US-expired",
+      "license_url": "https://commons.wikimedia.org/wiki/Template:PD-US-expired"
+    },
+    "credit": "George Veditz / National Association of the Deaf, 1913. Preservation of the Sign Language. Wikimedia Commons. Public domain.",
+    "in": 682.0,
+    "out": 696.0,
+    "duration": 14.0,
+    "width": 320,
+    "height": 240,
+    "aspect_ratio": "4:3",
+    "bytes": 134578,
+    "thumb": "items/veditz-preservation-of-the-sign-language-1913/clips/01.thumb.webp",
+    "media": "items/veditz-preservation-of-the-sign-language-1913/clips/01.webm",
+    "parent_media": "items/veditz-preservation-of-the-sign-language-1913/media.webm#t=682.0,696.0",
+    "url": "https://languel.github.io/mediatheque/items/veditz-preservation-of-the-sign-language-1913/clips/01.webm",
+    "added": "2026-11-27"
+  },
+  {
+    "id": "veditz-preservation-of-the-sign-language-1913/02",
+    "type": "clip",
+    "parent": "veditz-preservation-of-the-sign-language-1913",
+    "parent_title": "Preservation of the Sign Language (George Veditz, 1913)",
+    "n": 2,
+    "title": "Signing (2)",
+    "kind": "video",
+    "status": "published",
+    "summary": "Veditz raises an open hand and signs; the hands are found most often here.",
+    "tags": [
+      "person",
+      "single",
+      "upper-body",
+      "hands",
+      "front",
+      "gesture",
+      "talk",
+      "bw"
+    ],
+    "keywords": [
+      "American Sign Language",
+      "ASL",
+      "Deaf history",
+      "National Film Registry"
+    ],
+    "collections": [
+      "earlyfilm"
+    ],
+    "demos": [
+      "hands",
+      "pose",
+      "tracking"
+    ],
+    "date": "1913",
+    "creators": [
+      "George Veditz",
+      "National Association of the Deaf"
+    ],
+    "rights": {
+      "status": "public-domain",
+      "license": "PD-US-expired",
+      "license_url": "https://commons.wikimedia.org/wiki/Template:PD-US-expired"
+    },
+    "credit": "George Veditz / National Association of the Deaf, 1913. Preservation of the Sign Language. Wikimedia Commons. Public domain.",
+    "in": 830.0,
+    "out": 844.0,
+    "duration": 14.0,
+    "width": 320,
+    "height": 240,
+    "aspect_ratio": "4:3",
+    "bytes": 102217,
+    "thumb": "items/veditz-preservation-of-the-sign-language-1913/clips/02.thumb.webp",
+    "media": "items/veditz-preservation-of-the-sign-language-1913/clips/02.webm",
+    "parent_media": "items/veditz-preservation-of-the-sign-language-1913/media.webm#t=830.0,844.0",
+    "url": "https://languel.github.io/mediatheque/items/veditz-preservation-of-the-sign-language-1913/clips/02.webm",
+    "added": "2026-11-27"
+  },
+  {
+    "id": "veditz-preservation-of-the-sign-language-1913/03",
+    "type": "clip",
+    "parent": "veditz-preservation-of-the-sign-language-1913",
+    "parent_title": "Preservation of the Sign Language (George Veditz, 1913)",
+    "n": 3,
+    "title": "Signing (3)",
+    "kind": "video",
+    "status": "published",
+    "summary": "Veditz signs with both arms forward.",
+    "tags": [
+      "person",
+      "single",
+      "upper-body",
+      "hands",
+      "front",
+      "gesture",
+      "talk",
+      "bw"
+    ],
+    "keywords": [
+      "American Sign Language",
+      "ASL",
+      "Deaf history",
+      "National Film Registry"
+    ],
+    "collections": [
+      "earlyfilm"
+    ],
+    "demos": [
+      "hands",
+      "pose",
+      "tracking"
+    ],
+    "date": "1913",
+    "creators": [
+      "George Veditz",
+      "National Association of the Deaf"
+    ],
+    "rights": {
+      "status": "public-domain",
+      "license": "PD-US-expired",
+      "license_url": "https://commons.wikimedia.org/wiki/Template:PD-US-expired"
+    },
+    "credit": "George Veditz / National Association of the Deaf, 1913. Preservation of the Sign Language. Wikimedia Commons. Public domain.",
+    "in": 560.0,
+    "out": 575.0,
+    "duration": 15.0,
+    "width": 320,
+    "height": 240,
+    "aspect_ratio": "4:3",
+    "bytes": 121358,
+    "thumb": "items/veditz-preservation-of-the-sign-language-1913/clips/03.thumb.webp",
+    "media": "items/veditz-preservation-of-the-sign-language-1913/clips/03.webm",
+    "parent_media": "items/veditz-preservation-of-the-sign-language-1913/media.webm#t=560.0,575.0",
+    "url": "https://languel.github.io/mediatheque/items/veditz-preservation-of-the-sign-language-1913/clips/03.webm",
+    "added": "2026-11-27"
   },
   {
     "id": "watkins-cathedral-rock-1861",

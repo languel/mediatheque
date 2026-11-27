@@ -1,0 +1,188 @@
+{
+  "id": "lumiere-danse-tyrolienne-1896",
+  "title": "Danse tyrolienne (Lumière, 1896)",
+  "kind": "video",
+  "status": "published",
+  "summary": "Couples in Tyrolean dress dance in a ring, filmed for the Lumière Cinématographe.",
+  "description": "Short film directed by Constant Girel and produced by the Société Lumière.",
+  "tags": [
+    "person",
+    "group",
+    "fullbody",
+    "dance",
+    "movement",
+    "short",
+    "early-film",
+    "archival",
+    "bw",
+    "silent",
+    "static-camera",
+    "landscape-format"
+  ],
+  "keywords": [
+    "Lumière",
+    "folk dance",
+    "Tyrol"
+  ],
+  "collections": [
+    "earlyfilm"
+  ],
+  "demos": [
+    "pose",
+    "tracking",
+    "motion-trails"
+  ],
+  "creators": [
+    {
+      "name": "Constant Girel",
+      "role": "director"
+    }
+  ],
+  "date": "1896",
+  "source": {
+    "url": "https://commons.wikimedia.org/wiki/File:Danse_tyrolienne_-_court_m%C3%A9trage_1896.webm",
+    "origin": "https://commons.wikimedia.org/wiki/File:Danse_tyrolienne_-_court_m%C3%A9trage_1896.webm",
+    "archive": "Société Lumière / Wikimedia Commons",
+    "retrieved": "2026-11-27",
+    "via": null
+  },
+  "rights": {
+    "status": "public-domain",
+    "license": "PD-old-70",
+    "license_url": "https://commons.wikimedia.org/wiki/Template:PD-old-70",
+    "credit": "Constant Girel, 1896. Danse tyrolienne. Société Lumière / Wikimedia Commons. Public domain.",
+    "notes": "Public domain early movement study with clear archival provenance. Audio removed on ingest (a music track added to a later video release); upstream file sha256 092c7dc63cecac1607b27d695a031deaeab9e5557ff00bef407cc17184ec642c."
+  },
+  "files": {
+    "media": {
+      "path": "media.webm",
+      "type": "video/webm",
+      "bytes": 3671992,
+      "sha256": "e254b88fce746bc8440f79dd785a2d04170e0f72a28d29c170875b7484fd3bb3",
+      "duration": 40.68,
+      "width": 1280,
+      "height": 720,
+      "fps": 25.0,
+      "motion_curve": [
+        8.39,
+        8.18,
+        9.96,
+        9.47,
+        6.55,
+        7.84,
+        9.76,
+        8.47,
+        6.36,
+        6.76,
+        8.06,
+        8.2,
+        7.62,
+        7.4,
+        8.3,
+        8.59
+      ]
+    },
+    "proxy": {
+      "path": "proxy.webm",
+      "type": "video/webm",
+      "bytes": 1422545,
+      "sha256": "dbfbc1787c6ca8f0d795372fb6ae96523ca3472bf4d7072facaaad00da56ca91"
+    },
+    "poster": {
+      "path": "poster.webp",
+      "type": "image/webp",
+      "bytes": 28402,
+      "sha256": "5eebc38884132e37f59a7105cd9bb11b3d8a34f2fe2f822a975b0f85498139e8",
+      "width": 1280,
+      "height": 720
+    },
+    "thumb": {
+      "path": "thumb.webp",
+      "type": "image/webp",
+      "bytes": 12054,
+      "sha256": "efd07f29f4897a575fb9686e93ab8f1ccdb66a3777b57f8f6142726d7d5c2a27",
+      "width": 480,
+      "height": 480
+    },
+    "original": {
+      "path": "original.webm",
+      "type": "video/webm",
+      "bytes": 4841114,
+      "sha256": "c91ac5a1030726bb9aed980293230cf2a1883850c8102dd7e41f488f8b0b8624",
+      "kept": true
+    }
+  },
+  "provenance": [
+    {
+      "step": "obtained",
+      "from": "https://commons.wikimedia.org/wiki/File:Danse_tyrolienne_-_court_m%C3%A9trage_1896.webm",
+      "date": "2026-11-27",
+      "sha256": "c91ac5a1030726bb9aed980293230cf2a1883850c8102dd7e41f488f8b0b8624"
+    },
+    {
+      "step": "derived",
+      "file": "media.webm",
+      "tool": "ffmpeg 9.1",
+      "args": "-vf scale='min(1280,iw)':-2 -c:v libvpx-vp9 -crf 33 -b:v 0 -row-mt 1 -cpu-used 4 -c:a libopus -b:a 96k",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "derived",
+      "file": "proxy.webm",
+      "tool": "ffmpeg 9.1",
+      "args": "-vf fps=15,scale='min(768,iw)':-2 -c:v libvpx-vp9 -crf 35 -b:v 0 -row-mt 1 -cpu-used 4 -an",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "derived",
+      "file": "poster.webp",
+      "tool": "ffmpeg 9.1 + Pillow",
+      "args": "-ss 4.07 -frames:v 1 -> webp",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "derived",
+      "file": "thumb.webp",
+      "tool": "Pillow",
+      "args": "center-crop 480x480 webp",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "probe 1.0",
+      "model": "ffprobe+pillow+trimesh",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "scenes 1.0",
+      "model": "ffmpeg-scene+silence",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "flow 1.0",
+      "model": "ffmpeg-rawgray-flow",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "audio 1.0",
+      "model": "ffmpeg-pcm+onset-bpm",
+      "date": "2026-11-27"
+    }
+  ],
+  "added": "2026-11-27",
+  "updated": "2026-11-27",
+  "proposed": {
+    "flow": {
+      "analyzer": "flow",
+      "version": "1.0",
+      "confidence": 0.85,
+      "date": "2026-11-27",
+      "tags": [],
+      "mean_motion": 8.14,
+      "border_motion": 1.85
+    }
+  }
+}

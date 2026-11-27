@@ -1,0 +1,196 @@
+{
+  "id": "lumiere-repas-de-bebe-1895",
+  "title": "Repas de bébé (Lumière, 1895)",
+  "kind": "video",
+  "status": "published",
+  "summary": "Auguste Lumière, his wife and their baby at breakfast in a garden; a spoon, a biscuit, a cup.",
+  "description": "One of the ten films of the first public Lumière screening (Paris, December 1895).",
+  "tags": [
+    "person",
+    "group",
+    "upper-body",
+    "hands",
+    "front",
+    "gesture",
+    "short",
+    "early-film",
+    "archival",
+    "bw",
+    "silent",
+    "static-camera",
+    "landscape-format",
+    "movement"
+  ],
+  "keywords": [
+    "Lumière",
+    "breakfast",
+    "baby"
+  ],
+  "collections": [
+    "earlyfilm"
+  ],
+  "demos": [
+    "hands",
+    "pose",
+    "tracking"
+  ],
+  "creators": [
+    {
+      "name": "Louis Lumière",
+      "role": "director"
+    },
+    {
+      "name": "Auguste Lumière",
+      "role": "performer"
+    }
+  ],
+  "date": "1895",
+  "source": {
+    "url": "https://commons.wikimedia.org/wiki/File:Repas_de_b%C3%A9b%C3%A9.webm",
+    "origin": "https://commons.wikimedia.org/wiki/File:Repas_de_b%C3%A9b%C3%A9.webm",
+    "archive": "Société Lumière / Wikimedia Commons",
+    "retrieved": "2026-11-27",
+    "via": null
+  },
+  "rights": {
+    "status": "public-domain",
+    "license": "PD-old-70",
+    "license_url": "https://commons.wikimedia.org/wiki/Template:PD-old-70",
+    "credit": "Louis Lumière, 1895. Repas de bébé. Société Lumière / Wikimedia Commons. Public domain.",
+    "notes": "Public domain early movement study with clear archival provenance. Audio removed on ingest (a music track added to a later video release); upstream file sha256 d0e8571e083f7899b91350bce06963be8816c46643648a2adfd4f676f59a0a19."
+  },
+  "files": {
+    "media": {
+      "path": "media.webm",
+      "type": "video/webm",
+      "bytes": 10214753,
+      "sha256": "7e7ac2905119a8fb20b3d7dcacb4d70e3a06fb8a6d59f04424aba7e6b4b23e99",
+      "duration": 39.542,
+      "width": 468,
+      "height": 360,
+      "fps": 24.0,
+      "motion_curve": [
+        7.87,
+        8.42,
+        10.59,
+        12.35,
+        12.88,
+        11.27,
+        13.88,
+        8.88,
+        8.7,
+        13.31,
+        11.64,
+        10.28,
+        10.41,
+        11.5,
+        13.37,
+        10.58
+      ]
+    },
+    "proxy": {
+      "path": "proxy.webm",
+      "type": "video/webm",
+      "bytes": 2313202,
+      "sha256": "1f39ac34b80e6506284a3d4b70b0261ae27d74759d03630ed0054d8aa35ca05c"
+    },
+    "poster": {
+      "path": "poster.webp",
+      "type": "image/webp",
+      "bytes": 22298,
+      "sha256": "1ebed59f3775cb7c63cc6086fc91fcb13f4415747b5b0b6d323dadd6a6a13780",
+      "width": 468,
+      "height": 360
+    },
+    "thumb": {
+      "path": "thumb.webp",
+      "type": "image/webp",
+      "bytes": 20252,
+      "sha256": "ffb76657c1e593e26a8f0b40398d0e3b838aa469493f720b257682a3f45d12b6",
+      "width": 480,
+      "height": 480
+    },
+    "original": {
+      "path": "original.webm",
+      "type": "video/webm",
+      "bytes": 10214753,
+      "sha256": "7e7ac2905119a8fb20b3d7dcacb4d70e3a06fb8a6d59f04424aba7e6b4b23e99",
+      "kept": true
+    }
+  },
+  "provenance": [
+    {
+      "step": "obtained",
+      "from": "https://commons.wikimedia.org/wiki/File:Repas_de_b%C3%A9b%C3%A9.webm",
+      "date": "2026-11-27",
+      "sha256": "7e7ac2905119a8fb20b3d7dcacb4d70e3a06fb8a6d59f04424aba7e6b4b23e99"
+    },
+    {
+      "step": "derived",
+      "file": "media.webm",
+      "tool": "copy (web-ready source)",
+      "args": "cp lumiere-repas-de-bebe-1895.webm media.webm",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "derived",
+      "file": "proxy.webm",
+      "tool": "ffmpeg 9.1",
+      "args": "-vf fps=15,scale='min(768,iw)':-2 -c:v libvpx-vp9 -crf 35 -b:v 0 -row-mt 1 -cpu-used 4 -an",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "derived",
+      "file": "poster.webp",
+      "tool": "ffmpeg 9.1 + Pillow",
+      "args": "-ss 3.95 -frames:v 1 -> webp",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "derived",
+      "file": "thumb.webp",
+      "tool": "Pillow",
+      "args": "center-crop 480x480 webp",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "probe 1.0",
+      "model": "ffprobe+pillow+trimesh",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "scenes 1.0",
+      "model": "ffmpeg-scene+silence",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "flow 1.0",
+      "model": "ffmpeg-rawgray-flow",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "audio 1.0",
+      "model": "ffmpeg-pcm+onset-bpm",
+      "date": "2026-11-27"
+    }
+  ],
+  "added": "2026-11-27",
+  "updated": "2026-11-27",
+  "proposed": {
+    "flow": {
+      "analyzer": "flow",
+      "version": "1.0",
+      "confidence": 0.85,
+      "date": "2026-11-27",
+      "tags": [
+        "moving-camera"
+      ],
+      "mean_motion": 10.93,
+      "border_motion": 9.48
+    }
+  }
+}
