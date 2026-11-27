@@ -366,38 +366,6 @@
       "credit": "Louis Lumière, 1895. La Sortie de l'Usine Lumière à Lyon. Cinématographe Lumière. Public domain."
     },
     {
-      "id": "edison-may-irwin-kiss-1896",
-      "title": "The May Irwin Kiss",
-      "creator": "William K.L. Dickson & Thomas Edison",
-      "creator_role": "director",
-      "date": "1896",
-      "kind": "video",
-      "era": "early-film",
-      "status": "review",
-      "tags": [
-        "person",
-        "pair",
-        "face",
-        "movement",
-        "short",
-        "early-film",
-        "archival",
-        "bw",
-        "silent",
-        "static-camera"
-      ],
-      "demos": ["facial-landmarks", "optical-flow", "loop"],
-      "summary": "May Irwin and John C. Rice reenacting the final scene from the stage musical The Widow Jones, the first romantic kiss shown on film.",
-      "description": "Filmed in April 1896 at the Edison Black Maria studio for the Raff & Gammon Vitascope. Recorded onto 35mm film and later preserved via the Library of Congress paper print collection.",
-      "archive": "Library of Congress Motion Picture, Broadcasting and Recorded Sound Division",
-      "origin_url": "https://www.loc.gov/item/00694134/",
-      "commons_file": "File:May Irwin Kiss.webm",
-      "download_url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/May_Irwin_Kiss.webm",
-      "rights_status": "public-domain",
-      "license": "PD-US-expired",
-      "credit": "William K. L. Dickson, 1896. The Kiss (The May Irwin Kiss). Edison Manufacturing Co. / Library of Congress. Public domain."
-    },
-    {
       "id": "muybridge-buffalo-galloping-1887",
       "title": "Buffalo Galloping — Animal Locomotion (Plate 700)",
       "creator": "Eadweard Muybridge",
