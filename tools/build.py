@@ -238,6 +238,15 @@ def format_aspect_ratio_str(w: Any, h: Any) -> str | None:
     return f"1:{round(1 / val, 2)}"
 
 
+CARDINAL_RACK = "https://languel.github.io/cardinal-webmcp/"
+
+
+def cardinal_open_url(patch_url: str) -> str:
+    """The classroom Cardinal rack, opening this patch (its loader fetches ?patchurl=)."""
+    from urllib.parse import quote
+    return f"{CARDINAL_RACK}?patchurl={quote(patch_url, safe='')}"
+
+
 def compact_item_entry(item: dict[str, Any], base_url: str) -> dict[str, Any]:
     item_id = item["id"]
     files = item.get("files", {})
@@ -317,6 +326,12 @@ def compact_item_entry(item: dict[str, Any], base_url: str) -> dict[str, Any]:
         entry["sequence"] = item["sequence"]
     if item.get("clips"):
         entry["clips_count"] = len(item["clips"])
+    if item.get("kind") == "patch":
+        entry["modules"] = media_info.get("modules")
+        entry["module_count"] = media_info.get("module_count")
+        entry["cable_count"] = media_info.get("cable_count")
+        if primary_stream_rel:
+            entry["open_url"] = cardinal_open_url(f"{base_url}/items/{item_id}/{primary_stream_rel}")
 
     return entry
 
@@ -446,6 +461,8 @@ def generate_llms_txt(
         f"   - Media fragment on full work: `{base_url}/items/<id>/media.webm#t=<in>,<out>`",
         f"   - Square thumbnail (480px WebP): `{base_url}/items/<id>/thumb.webp`",
         f"   - Detail page in gallery: `{base_url}/site/index.html#/<id>` (or `#/<id>/<nn>` for clips)",
+        f"   - Modular patch (`kind == \"patch\"`): `{base_url}/items/<id>/media.vcv`; open it in the classroom Cardinal rack with",
+        f"     `{CARDINAL_RACK}?patchurl=<URL-encoded media.vcv URL>` (the catalog's `open_url`)",
         f"2. **jsDelivr CDN (Versioned, cached, up to 20 MB)**:",
         f"   - `{jsdelivr_url}/items/<id>/media.<ext>`",
         f"3. **GitHub Raw (Fallback)**:",

@@ -109,6 +109,12 @@
     return ROOT_PREFIX + relPath.replace(/^\/+/, "");
   }
 
+  // Modular patches (kind "patch") open in the classroom Cardinal rack, which loads ?patchurl=<a .vcv URL>.
+  const CARDINAL_RACK = "https://languel.github.io/cardinal-webmcp/";
+  function cardinalOpenUrl(patchUrl) {
+    return `${CARDINAL_RACK}?patchurl=${encodeURIComponent(patchUrl)}`;
+  }
+
   function resolveAbsoluteUrl(relPath) {
     if (!relPath) return "";
     if (relPath.startsWith("http://") || relPath.startsWith("https://")) return relPath;
@@ -1095,7 +1101,7 @@
             <div class="media-card__badges">
               <div class="badge-group">
                 ${isClip ? `<span class="card-badge card-badge--clip">Clip ${String(entry.n).padStart(2, "0")}</span>` : ""}
-                ${entry.bvh || (entry.tags && entry.tags.includes("mocap")) ? `<span class="card-badge card-badge--mocap">Mocap</span>` : entry.kind === "sdf" ? `<span class="card-badge card-badge--sdf">SDF / Math</span>` : `<span class="card-badge">${escapeHtml(entry.kind)}</span>`}
+                ${entry.bvh || (entry.tags && entry.tags.includes("mocap")) ? `<span class="card-badge card-badge--mocap">Mocap</span>` : entry.kind === "sdf" ? `<span class="card-badge card-badge--sdf">SDF / Math</span>` : entry.kind === "patch" ? `<span class="card-badge card-badge--patch">Cardinal</span>` : `<span class="card-badge">${escapeHtml(entry.kind)}</span>`}
                 ${entry.math_type ? `<span class="card-badge">${escapeHtml(entry.math_type)}</span>` : ""}
                 ${entry.aspect_ratio ? `<span class="card-badge">${escapeHtml(entry.aspect_ratio)}</span>` : ""}
                 ${dur ? `<span class="card-badge">${escapeHtml(dur)}</span>` : ""}
@@ -1488,6 +1494,8 @@
       htmlSnippet += `<img src="${streamUrl}" width="${canvasW}" height="${canvasH}"${arStyle} crossorigin="anonymous" alt="${title}" />`;
     } else if (item.kind === "audio") {
       htmlSnippet += `<audio src="${streamUrl}" crossorigin="anonymous" controls></audio>`;
+    } else if (item.kind === "patch") {
+      htmlSnippet += `<a href="${cardinalOpenUrl(streamUrl)}" target="_blank" rel="noopener">Open ${title} in Cardinal</a>`;
     } else if (item.kind === "model") {
       htmlSnippet += `<script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.5.0/model-viewer.min.js"><\/script>\n<model-viewer src="${streamUrl}" camera-controls auto-rotate></model-viewer>`;
     } else if (item.kind === "sdf") {
@@ -1512,6 +1520,8 @@
       p5Snippet += `let img;\nfunction preload() {\n  img = loadImage("${streamUrl}");\n}\nfunction setup() {\n  createCanvas(img.width, img.height);\n  image(img, 0, 0);\n}`;
     } else if (item.kind === "model") {
       p5Snippet += `// Use Three.js GLTFLoader or model-viewer for .glb files:\nconst MODEL_URL = "${streamUrl}";`;
+    } else if (item.kind === "patch") {
+      p5Snippet += `// A Cardinal (VCV Rack) patch: open it in the classroom rack, or load the .vcv file in Cardinal or VCV Rack.\nconst PATCH_URL = "${streamUrl}";\nconst OPEN_IN_CARDINAL = "${cardinalOpenUrl(streamUrl)}";`;
     } else if (item.kind === "sdf") {
       p5Snippet += `// Mathematical surface: ${item.formula || title}\nfunction setup() {\n  createCanvas(600, 600, WEBGL);\n}\nfunction draw() {\n  background(20);\n  orbitControl();\n}`;
     } else {
@@ -1526,6 +1536,8 @@
       } else {
         threeSnippet += `import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";\n\nconst loader = new GLTFLoader();\nloader.load("${streamUrl}", (gltf) => {\n  scene.add(gltf.scene);\n});`;
       }
+    } else if (item.kind === "patch") {
+      threeSnippet += `// A Cardinal (VCV Rack) patch: a JSON file of modules and cables.\nconst patch = await (await fetch("${streamUrl}")).json();\nconsole.log(patch.modules.map((m) => m.model), patch.cables.length);`;
     } else if (item.kind === "splat") {
       threeSnippet += `import { SplatMesh } from "@sparkjsdev/spark";\n\nconst splat = new SplatMesh({ url: "${streamUrl}" });\nscene.add(splat);`;
     } else if (item.kind === "sdf") {
@@ -2091,6 +2103,23 @@
             <button type="button" class="btn-small" id="btn-open-fullwindow" data-entry-id="${escapeHtml(item.id)}" data-tooltip="Open full-window preview with carousel (F)">⛶ Full Window</button>
           </div>
           <span>Sanitized SVG Vector</span>
+        </div>
+      `;
+    } else if (item.kind === "patch") {
+      const patchUrl = resolveAbsoluteUrl(mediaRel);
+      const media = files.media || {};
+      const mods = media.modules || [];
+      viewerHtml = `
+        <div class="viewer-stage" style="flex-direction: column; gap: 1rem; padding: 1.5rem;">
+          <img src="${escapeHtml(resolveAssetUrl(posterRel))}" alt="Diagram of the patch: modules and cables" style="max-height: 360px; width: 100%; object-fit: contain;" />
+          <div style="display:flex; gap:0.6rem; flex-wrap:wrap; justify-content:center;">
+            <a class="btn-small btn-small--primary" href="${escapeHtml(cardinalOpenUrl(patchUrl))}" target="_blank" rel="noopener" data-tooltip="Open this patch in the classroom Cardinal rack (a new tab)">▶ Open in Cardinal</a>
+            <a class="btn-small" href="${escapeHtml(patchUrl)}" download data-tooltip="Download the .vcv file for Cardinal or VCV Rack">↓ Download .vcv</a>
+          </div>
+          <div style="font-family: var(--mono); font-size: 0.8rem; color: var(--muted); text-align:center; max-width: 720px;">
+            ${escapeHtml(String(media.module_count ?? mods.length))} modules · ${escapeHtml(String(media.cable_count ?? "?"))} cables${mods.length ? `<br/>${mods.map((m) => escapeHtml(m)).join(" · ")}` : ""}
+          </div>
+          <div style="font-size: 0.78rem; color: var(--muted); text-align:center;">The diagram shows where modules sit and what is cabled to what; port positions are approximate. Cardinal may need a click on the rack before it plays sound.</div>
         </div>
       `;
     } else if (item.kind === "text") {

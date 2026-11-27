@@ -1,0 +1,123 @@
+{
+  "id": "cardinal-detuned-drone",
+  "title": "Detuned drone (Cardinal patch)",
+  "kind": "patch",
+  "status": "published",
+  "summary": "Three sawtooth oscillators, two slightly out of tune and one a fifth up, mixed, filtered with a slow LFO sweep, and echoed by a delay.",
+  "description": "No sequencer: the drone sounds as soon as the rack runs. The two near-unison VCOs beat against each other; the LFO (about 8 seconds a cycle) opens and closes the VCF; the Delay adds echoes. Try detuning the VCOs further, or speeding up the LFO. Open it in the classroom Cardinal rack (the button on its page), then click the rack once so the browser lets it play.",
+  "tags": [
+    "cardinal",
+    "standard-modules",
+    "subtractive",
+    "effects",
+    "generative",
+    "drone",
+    "tonal",
+    "contemporary"
+  ],
+  "keywords": [
+    "Cardinal",
+    "VCV Rack",
+    "modular synthesizer",
+    "patch"
+  ],
+  "collections": [
+    "cardinal"
+  ],
+  "demos": [
+    "modular"
+  ],
+  "creators": [
+    {
+      "name": "Mediathèque (tools/make_cardinal_patches.py)",
+      "role": "patch author"
+    }
+  ],
+  "date": "2026",
+  "source": {
+    "url": "https://github.com/languel/mediatheque/blob/main/tools/make_cardinal_patches.py",
+    "origin": "https://github.com/languel/mediatheque/blob/main/tools/make_cardinal_patches.py",
+    "archive": "Mediathèque",
+    "retrieved": "2026-11-27",
+    "via": null
+  },
+  "rights": {
+    "status": "public-domain",
+    "license": "CC0-1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit": "Detuned drone (Cardinal patch). Made for Mediathèque, 2026. CC0.",
+    "notes": "A patch file (settings and cables), dedicated to the public domain (CC0 1.0). Cardinal and its modules are under their own licences."
+  },
+  "files": {
+    "media": {
+      "path": "media.vcv",
+      "type": "application/json",
+      "bytes": 4099,
+      "sha256": "b92ed33096246f6ce3b6ab8352337b1870e606e21907ec95f7baa9113188b6a9",
+      "modules": [
+        "Fundamental/VCO",
+        "Fundamental/VCMixer",
+        "Fundamental/LFO",
+        "Fundamental/VCF",
+        "Fundamental/Delay",
+        "Cardinal/HostAudio2",
+        "Fundamental/Scope"
+      ],
+      "module_count": 9,
+      "cable_count": 9,
+      "rack_version": "2.4.1"
+    },
+    "original": {
+      "path": "original.vcv",
+      "type": "application/json",
+      "bytes": 4099,
+      "sha256": "b92ed33096246f6ce3b6ab8352337b1870e606e21907ec95f7baa9113188b6a9",
+      "kept": true
+    },
+    "poster": {
+      "path": "poster.webp",
+      "type": "image/webp",
+      "bytes": 15148,
+      "sha256": "94c7a91ef4bf8a1cd1d7d6495fa6672ebea1bd20e03db74f3b79b7a5d8a197cc",
+      "width": 960,
+      "height": 540
+    },
+    "thumb": {
+      "path": "thumb.webp",
+      "type": "image/webp",
+      "bytes": 8850,
+      "sha256": "f960af63f78e507bece15f6809cd15a8c846c08c15e52c49f5f026b7ce3389aa",
+      "width": 480,
+      "height": 480
+    }
+  },
+  "provenance": [
+    {
+      "step": "obtained",
+      "from": "https://github.com/languel/mediatheque/blob/main/tools/make_cardinal_patches.py",
+      "date": "2026-11-27",
+      "sha256": "b92ed33096246f6ce3b6ab8352337b1870e606e21907ec95f7baa9113188b6a9"
+    },
+    {
+      "step": "derived",
+      "file": "media.vcv",
+      "tool": "copy",
+      "args": "patch checked (JSON with modules, or Zstandard) and copied",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "probe 1.0",
+      "model": "ffprobe+pillow+trimesh",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "render 1.1",
+      "model": "software-zbuffer+splat+svg+sdf",
+      "date": "2026-11-27"
+    }
+  ],
+  "added": "2026-11-27",
+  "updated": "2026-11-27"
+}

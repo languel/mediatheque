@@ -867,6 +867,327 @@
     "added": "2026-11-27"
   },
   {
+    "id": "cardinal-detuned-drone",
+    "type": "item",
+    "title": "Detuned drone (Cardinal patch)",
+    "kind": "patch",
+    "status": "published",
+    "summary": "Three sawtooth oscillators, two slightly out of tune and one a fifth up, mixed, filtered with a slow LFO sweep, and echoed by a delay.",
+    "tags": [
+      "cardinal",
+      "standard-modules",
+      "subtractive",
+      "effects",
+      "generative",
+      "drone",
+      "tonal",
+      "contemporary"
+    ],
+    "keywords": [
+      "Cardinal",
+      "VCV Rack",
+      "modular synthesizer",
+      "patch"
+    ],
+    "collections": [
+      "cardinal"
+    ],
+    "demos": [
+      "modular"
+    ],
+    "date": "2026",
+    "creators": [
+      "Mediathèque (tools/make_cardinal_patches.py)"
+    ],
+    "creator_roles": [
+      {
+        "name": "Mediathèque (tools/make_cardinal_patches.py)",
+        "role": "patch author"
+      }
+    ],
+    "rights": {
+      "status": "public-domain",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "credit": "Detuned drone (Cardinal patch). Made for Mediathèque, 2026. CC0.",
+    "source_url": "https://github.com/languel/mediatheque/blob/main/tools/make_cardinal_patches.py",
+    "archive": "Mediathèque",
+    "thumb": "items/cardinal-detuned-drone/thumb.webp",
+    "poster": "items/cardinal-detuned-drone/poster.webp",
+    "media": "items/cardinal-detuned-drone/media.vcv",
+    "video_media": "items/cardinal-detuned-drone/media.vcv",
+    "proxy": null,
+    "original": "items/cardinal-detuned-drone/original.vcv",
+    "width": null,
+    "height": null,
+    "aspect_ratio": null,
+    "duration": null,
+    "fps": null,
+    "frames": null,
+    "triangles": null,
+    "splats": null,
+    "formula": null,
+    "math_type": null,
+    "bvh": null,
+    "bytes": 4099,
+    "url": "https://languel.github.io/mediatheque/items/cardinal-detuned-drone/media.vcv",
+    "added": "2026-11-27",
+    "modules": [
+      "Fundamental/VCO",
+      "Fundamental/VCMixer",
+      "Fundamental/LFO",
+      "Fundamental/VCF",
+      "Fundamental/Delay",
+      "Cardinal/HostAudio2",
+      "Fundamental/Scope"
+    ],
+    "module_count": 9,
+    "cable_count": 9,
+    "open_url": "https://languel.github.io/cardinal-webmcp/?patchurl=https%3A%2F%2Flanguel.github.io%2Fmediatheque%2Fitems%2Fcardinal-detuned-drone%2Fmedia.vcv"
+  },
+  {
+    "id": "cardinal-fm-filter-sequence",
+    "type": "item",
+    "title": "FM filter sequence (Cardinal starter patch)",
+    "kind": "patch",
+    "status": "published",
+    "summary": "The classroom's first Cardinal patch: an 8-step sequencer plays two oscillators, one frequency-modulating the other, through a filter moved by an LFO and an envelope.",
+    "tags": [
+      "cardinal",
+      "standard-modules",
+      "sequencer",
+      "fm-synthesis",
+      "subtractive",
+      "starter",
+      "music",
+      "tonal",
+      "contemporary"
+    ],
+    "keywords": [
+      "Cardinal",
+      "VCV Rack",
+      "modular synthesizer",
+      "patch"
+    ],
+    "collections": [
+      "cardinal"
+    ],
+    "demos": [
+      "modular"
+    ],
+    "date": "2026",
+    "creators": [
+      "languel"
+    ],
+    "creator_roles": [
+      {
+        "name": "languel",
+        "role": "patch author"
+      }
+    ],
+    "rights": {
+      "status": "public-domain",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "credit": "languel, 2026. FM filter sequence (Cardinal starter patch). languel/cardinal-webmcp. CC0.",
+    "source_url": "https://github.com/languel/cardinal-webmcp/blob/main/patches/fm-filter-sequence.vcv",
+    "archive": "languel/cardinal-webmcp",
+    "thumb": "items/cardinal-fm-filter-sequence/thumb.webp",
+    "poster": "items/cardinal-fm-filter-sequence/poster.webp",
+    "media": "items/cardinal-fm-filter-sequence/media.vcv",
+    "video_media": "items/cardinal-fm-filter-sequence/media.vcv",
+    "proxy": null,
+    "original": "items/cardinal-fm-filter-sequence/original.vcv",
+    "width": null,
+    "height": null,
+    "aspect_ratio": null,
+    "duration": null,
+    "fps": null,
+    "frames": null,
+    "triangles": null,
+    "splats": null,
+    "formula": null,
+    "math_type": null,
+    "bvh": null,
+    "bytes": 5359,
+    "url": "https://languel.github.io/mediatheque/items/cardinal-fm-filter-sequence/media.vcv",
+    "added": "2026-11-27",
+    "modules": [
+      "Fundamental/SEQ3",
+      "Fundamental/VCO",
+      "Fundamental/LFO",
+      "Fundamental/VCF",
+      "Fundamental/ADSR",
+      "Fundamental/VCA-1",
+      "Cardinal/HostAudio2",
+      "Fundamental/Scope"
+    ],
+    "module_count": 9,
+    "cable_count": 10,
+    "open_url": "https://languel.github.io/cardinal-webmcp/?patchurl=https%3A%2F%2Flanguel.github.io%2Fmediatheque%2Fitems%2Fcardinal-fm-filter-sequence%2Fmedia.vcv"
+  },
+  {
+    "id": "cardinal-noise-hihats",
+    "type": "item",
+    "title": "Noise hi-hats (Cardinal patch)",
+    "kind": "patch",
+    "status": "published",
+    "summary": "Percussion from noise: white noise through a highpass filter, cut short by an envelope; the sequencer sets the rhythm and each step's brightness.",
+    "tags": [
+      "cardinal",
+      "standard-modules",
+      "sequencer",
+      "noise-source",
+      "starter",
+      "percussion",
+      "contemporary"
+    ],
+    "keywords": [
+      "Cardinal",
+      "VCV Rack",
+      "modular synthesizer",
+      "patch"
+    ],
+    "collections": [
+      "cardinal"
+    ],
+    "demos": [
+      "modular"
+    ],
+    "date": "2026",
+    "creators": [
+      "Mediathèque (tools/make_cardinal_patches.py)"
+    ],
+    "creator_roles": [
+      {
+        "name": "Mediathèque (tools/make_cardinal_patches.py)",
+        "role": "patch author"
+      }
+    ],
+    "rights": {
+      "status": "public-domain",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "credit": "Noise hi-hats (Cardinal patch). Made for Mediathèque, 2026. CC0.",
+    "source_url": "https://github.com/languel/mediatheque/blob/main/tools/make_cardinal_patches.py",
+    "archive": "Mediathèque",
+    "thumb": "items/cardinal-noise-hihats/thumb.webp",
+    "poster": "items/cardinal-noise-hihats/poster.webp",
+    "media": "items/cardinal-noise-hihats/media.vcv",
+    "video_media": "items/cardinal-noise-hihats/media.vcv",
+    "proxy": null,
+    "original": "items/cardinal-noise-hihats/original.vcv",
+    "width": null,
+    "height": null,
+    "aspect_ratio": null,
+    "duration": null,
+    "fps": null,
+    "frames": null,
+    "triangles": null,
+    "splats": null,
+    "formula": null,
+    "math_type": null,
+    "bvh": null,
+    "bytes": 4494,
+    "url": "https://languel.github.io/mediatheque/items/cardinal-noise-hihats/media.vcv",
+    "added": "2026-11-27",
+    "modules": [
+      "Fundamental/SEQ3",
+      "Fundamental/Noise",
+      "Fundamental/VCF",
+      "Fundamental/ADSR",
+      "Fundamental/VCA-1",
+      "Cardinal/HostAudio2",
+      "Fundamental/Scope"
+    ],
+    "module_count": 7,
+    "cable_count": 8,
+    "open_url": "https://languel.github.io/cardinal-webmcp/?patchurl=https%3A%2F%2Flanguel.github.io%2Fmediatheque%2Fitems%2Fcardinal-noise-hihats%2Fmedia.vcv"
+  },
+  {
+    "id": "cardinal-subtractive-bassline",
+    "type": "item",
+    "title": "Subtractive bass line (Cardinal patch)",
+    "kind": "patch",
+    "status": "published",
+    "summary": "A sequenced bass line: a sawtooth through a resonant lowpass filter, one envelope opening both the filter and the amplifier on each note.",
+    "tags": [
+      "cardinal",
+      "standard-modules",
+      "sequencer",
+      "subtractive",
+      "starter",
+      "music",
+      "tonal",
+      "contemporary"
+    ],
+    "keywords": [
+      "Cardinal",
+      "VCV Rack",
+      "modular synthesizer",
+      "patch"
+    ],
+    "collections": [
+      "cardinal"
+    ],
+    "demos": [
+      "modular"
+    ],
+    "date": "2026",
+    "creators": [
+      "Mediathèque (tools/make_cardinal_patches.py)"
+    ],
+    "creator_roles": [
+      {
+        "name": "Mediathèque (tools/make_cardinal_patches.py)",
+        "role": "patch author"
+      }
+    ],
+    "rights": {
+      "status": "public-domain",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "credit": "Subtractive bass line (Cardinal patch). Made for Mediathèque, 2026. CC0.",
+    "source_url": "https://github.com/languel/mediatheque/blob/main/tools/make_cardinal_patches.py",
+    "archive": "Mediathèque",
+    "thumb": "items/cardinal-subtractive-bassline/thumb.webp",
+    "poster": "items/cardinal-subtractive-bassline/poster.webp",
+    "media": "items/cardinal-subtractive-bassline/media.vcv",
+    "video_media": "items/cardinal-subtractive-bassline/media.vcv",
+    "proxy": null,
+    "original": "items/cardinal-subtractive-bassline/original.vcv",
+    "width": null,
+    "height": null,
+    "aspect_ratio": null,
+    "duration": null,
+    "fps": null,
+    "frames": null,
+    "triangles": null,
+    "splats": null,
+    "formula": null,
+    "math_type": null,
+    "bvh": null,
+    "bytes": 4736,
+    "url": "https://languel.github.io/mediatheque/items/cardinal-subtractive-bassline/media.vcv",
+    "added": "2026-11-27",
+    "modules": [
+      "Fundamental/SEQ3",
+      "Fundamental/VCO",
+      "Fundamental/VCF",
+      "Fundamental/ADSR",
+      "Fundamental/VCA-1",
+      "Cardinal/HostAudio2",
+      "Fundamental/Scope"
+    ],
+    "module_count": 7,
+    "cable_count": 9,
+    "open_url": "https://languel.github.io/cardinal-webmcp/?patchurl=https%3A%2F%2Flanguel.github.io%2Fmediatheque%2Fitems%2Fcardinal-subtractive-bassline%2Fmedia.vcv"
+  },
+  {
     "id": "cmu-ballet-arabesque-05-03",
     "type": "item",
     "title": "Arabesque Penchée & Folding Arms (CMU Mocap 05_03)",

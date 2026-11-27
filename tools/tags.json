@@ -112,7 +112,7 @@
     },
     "format": {
       "label": "Format & geometry",
-      "kinds": ["video", "animation", "image", "audio", "model", "splat", "vector", "text", "sdf"],
+      "kinds": ["video", "animation", "image", "audio", "model", "splat", "vector", "text", "sdf", "patch"],
       "tags": {
         "short": "Duration 10 seconds or under",
         "loop-friendly": "Works cleanly when played in a continuous loop",
@@ -125,7 +125,7 @@
     },
     "era": {
       "label": "Era & source",
-      "kinds": ["video", "animation", "image", "audio", "model", "splat", "vector", "text", "sdf"],
+      "kinds": ["video", "animation", "image", "audio", "model", "splat", "vector", "text", "sdf", "patch"],
       "tags": {
         "early-film": "Early cinema (c. 1888–1915, Edison, Lumière, Marey, Demenÿ)",
         "chronophotography": "Sequential motion-capture plates or strips (Muybridge, Marey)",
@@ -173,7 +173,7 @@
     },
     "sound-type": {
       "label": "Audio type",
-      "kinds": ["audio"],
+      "kinds": ["audio", "patch"],
       "tags": {
         "music": "Musical track or excerpt",
         "speech": "Spoken word or reading",
@@ -191,7 +191,7 @@
     },
     "music": {
       "label": "Music traits",
-      "kinds": ["audio"],
+      "kinds": ["audio", "patch"],
       "tags": {
         "tempo-slow": "Slow tempo (<90 BPM)",
         "tempo-mid": "Moderate tempo (90–130 BPM)",
@@ -280,6 +280,22 @@
         "manifold": "Topological manifold or non-orientable surface (Klein bottle, Mobius)",
         "raymarching": "Volumetric GLSL raymarching distance field"
       }
+    },
+    "patch": {
+      "label": "Modular Patch",
+      "kinds": ["patch"],
+      "tags": {
+        "cardinal": "A Cardinal (VCV Rack) patch that opens in the classroom Cardinal rack",
+        "standard-modules": "Uses only modules every Cardinal build has (Fundamental and Cardinal's own)",
+        "livecode": "Needs the livecode modules (Code, Shader, Strudel, P5, Three), only in a build that has them",
+        "sequencer": "A step sequencer plays the patch by itself",
+        "subtractive": "Subtractive synthesis: a bright oscillator shaped by a filter and envelopes",
+        "fm-synthesis": "Frequency modulation: one oscillator bends another's pitch",
+        "noise-source": "Built on a noise generator",
+        "effects": "Includes an effect such as a delay",
+        "generative": "Keeps changing by itself without a player",
+        "starter": "A first patch for class: few modules, every cable visible"
+      }
     }
   },
   "demos": {
@@ -321,6 +337,7 @@
     "photogrammetry": "3D reconstruction and spatial capture inspection",
     "rigging": "Skeletal animation and procedural character motion",
     "mocap": "Interactive 3D motion capture playback, joint kinematics, and retargeting",
-    "bvh-loader": "Biovision Hierarchy (.bvh) mocap parsing and skeleton animation"
+    "bvh-loader": "Biovision Hierarchy (.bvh) mocap parsing and skeleton animation",
+    "modular": "Modular synthesis: modules joined by cables (Cardinal / VCV Rack patches)"
   }
 }

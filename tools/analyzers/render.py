@@ -15,7 +15,7 @@ from typing import Any
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 
-KINDS = ["model", "splat", "vector", "text", "sdf"]
+KINDS = ["model", "splat", "vector", "text", "sdf", "patch"]
 VERSION = "1.1"
 MODEL = "software-zbuffer+splat+svg+sdf"
 
@@ -35,6 +35,8 @@ def analyze(item_dir: Path, item: dict[str, Any], source_file: Path) -> dict[str
         render_text_preview(source_file, poster_path, thumb_path)
     elif kind == "sdf":
         render_sdf_preview(source_file, poster_path, thumb_path)
+    elif kind == "patch":
+        render_patch_preview(source_file, poster_path, thumb_path)
 
     return {
         "measured_tags": [],
@@ -555,6 +557,96 @@ def render_sdf_preview(sdf_path: Path, poster_path: Path, thumb_path: Path) -> N
         _save_square_thumb(im, thumb_path, 480)
     except Exception as exc:
         _save_fallback_card("SDF / MATH", sdf_path.stem, poster_path, thumb_path)
+
+
+# Panel widths in HP (1 HP = 15 px in Rack) for common modules; others are drawn 8 HP wide.
+PATCH_MODULE_HP = {"SEQ3": 22, "VCO": 9, "LFO": 9, "VCF": 7, "ADSR": 9, "VCA-1": 3, "VCA": 6, "HostAudio2": 8, "Scope": 13,
+                   "Noise": 3, "VCMixer": 10, "Mixer": 5, "Delay": 8, "8vert": 7, "Random": 9, "Merge": 5, "Split": 5}
+
+
+def _patch_font(size: int):
+    for name in ("/System/Library/Fonts/Menlo.ttc", "/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf"):
+        try:
+            return ImageFont.truetype(name, size)
+        except Exception:
+            continue
+    try:
+        return ImageFont.load_default(size)
+    except TypeError:
+        return ImageFont.load_default()
+
+
+def render_patch_preview(patch_path: Path, poster_path: Path, thumb_path: Path) -> None:
+    """A diagram of a Cardinal / VCV Rack patch: each module a panel where the patch places it, each cable a
+    sagging curve in its own colour. Port positions are not in the file, so cables meet the panels at evenly
+    spaced points (inputs on the left half, outputs on the right): a picture of the patch, not a screenshot."""
+    try:
+        data = patch_path.read_bytes()
+        if data[:4] == b"\x28\xb5\x2f\xfd":
+            raise ValueError("Zstandard-packed patch")
+        patch = json.loads(data.decode("utf-8"))
+        mods = patch.get("modules", [])
+        if not mods:
+            raise ValueError("no modules")
+    except Exception:
+        _save_fallback_card("PATCH", patch_path.stem, poster_path, thumb_path)
+        return
+
+    HP, ROW = 15, 380
+    boxes = {}
+    for m in mods:
+        x, row = (m.get("pos") or [0, 0])[:2]
+        w = PATCH_MODULE_HP.get(m.get("model"), 8)
+        boxes[m["id"]] = (x * HP, row * ROW, w * HP, ROW, m.get("model", "?"))
+    x0 = min(b[0] for b in boxes.values()); y0 = min(b[1] for b in boxes.values())
+    x1 = max(b[0] + b[2] for b in boxes.values()); y1 = max(b[1] + b[3] for b in boxes.values())
+    W, H, pad = 960, 540, 40
+    scale = min((W - 2 * pad) / (x1 - x0), (H - 2 * pad) / (y1 - y0))
+    ox = (W - (x1 - x0) * scale) / 2 - x0 * scale
+    oy = (H - (y1 - y0) * scale) / 2 - y0 * scale
+    S = lambda x, y: (ox + x * scale, oy + y * scale)
+
+    im = Image.new("RGB", (W, H), (24, 24, 26))
+    draw = ImageDraw.Draw(im, "RGBA")
+    font = _patch_font(max(10, int(13 * min(1.6, scale * 2.2))))
+    for x, y, w, h, name in boxes.values():
+        (ax, ay), (bx, by) = S(x, y), S(x + w, y + h)
+        draw.rectangle([ax + 1, ay, bx - 1, by], fill=(206, 204, 198), outline=(90, 90, 90), width=1)
+        draw.rectangle([ax + 1, ay, bx - 1, ay + 6 * scale], fill=(150, 148, 142))
+        label = name if draw.textlength(name, font=font) < (bx - ax - 4) else name[: max(1, int((bx - ax) / (font.size * 0.62)))]
+        draw.text(((ax + bx) / 2, ay + 10 * scale), label, fill=(30, 30, 30), font=font, anchor="mt")
+        for k in range(4):                                   # jacks, to read as a panel
+            for side in (0.3, 0.7):
+                cx, cy = ax + (bx - ax) * side, ay + (by - ay) * (0.55 + 0.1 * k)
+                r = max(2, 4 * scale)
+                draw.ellipse([cx - r, cy - r, cx + r, cy + r], fill=(60, 60, 60))
+
+    def port(mid, pid, out):
+        x, y, w, h, _ = boxes[mid]
+        return S(x + w * (0.72 if out else 0.28), y + h * (0.5 + 0.06 * (pid % 7)))
+
+    for c in patch.get("cables", []):
+        if c.get("outputModuleId") not in boxes or c.get("inputModuleId") not in boxes:
+            continue
+        (ax, ay) = port(c["outputModuleId"], c.get("outputId", 0), True)
+        (bx, by) = port(c["inputModuleId"], c.get("inputId", 0), False)
+        col = c.get("color", "#e2ba5f").lstrip("#")
+        rgb = tuple(int(col[i:i + 2], 16) for i in (0, 2, 4)) if len(col) == 6 else (226, 186, 95)
+        sag = 40 + 0.25 * abs(bx - ax)
+        pts = []
+        for i in range(33):
+            t = i / 32
+            mx, my = (ax + bx) / 2, max(ay, by) + sag
+            px = (1 - t) ** 2 * ax + 2 * (1 - t) * t * mx + t * t * bx
+            py = (1 - t) ** 2 * ay + 2 * (1 - t) * t * my + t * t * by
+            pts.append((px, py))
+        draw.line(pts, fill=rgb + (230,), width=max(3, int(5 * scale)), joint="curve")
+        for (px, py) in (pts[0], pts[-1]):
+            r = max(3, 6 * scale)
+            draw.ellipse([px - r, py - r, px + r, py + r], fill=rgb + (255,))
+
+    im.save(poster_path, "WEBP", quality=88)
+    _save_square_thumb(im, thumb_path, 480)
 
 
 def _save_fallback_card(label: str, title: str, poster_path: Path, thumb_path: Path) -> None:

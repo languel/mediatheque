@@ -1,0 +1,125 @@
+{
+  "id": "cardinal-fm-filter-sequence",
+  "title": "FM filter sequence (Cardinal starter patch)",
+  "kind": "patch",
+  "status": "published",
+  "summary": "The classroom's first Cardinal patch: an 8-step sequencer plays two oscillators, one frequency-modulating the other, through a filter moved by an LFO and an envelope.",
+  "description": "SEQ3 sends pitch to two VCOs (an octave apart); the first modulates the second's frequency (FM). The sound goes through a VCF whose cutoff an LFO sweeps, then a VCA opened by an ADSR on each step. Fundamental and Cardinal modules only. Open it in the classroom Cardinal rack (the button on its page), then click the rack once so the browser lets it play.",
+  "tags": [
+    "cardinal",
+    "standard-modules",
+    "sequencer",
+    "fm-synthesis",
+    "subtractive",
+    "starter",
+    "music",
+    "tonal",
+    "contemporary"
+  ],
+  "keywords": [
+    "Cardinal",
+    "VCV Rack",
+    "modular synthesizer",
+    "patch"
+  ],
+  "collections": [
+    "cardinal"
+  ],
+  "demos": [
+    "modular"
+  ],
+  "creators": [
+    {
+      "name": "languel",
+      "role": "patch author"
+    }
+  ],
+  "date": "2026",
+  "source": {
+    "url": "https://github.com/languel/cardinal-webmcp/blob/main/patches/fm-filter-sequence.vcv",
+    "origin": "https://github.com/languel/cardinal-webmcp/blob/main/patches/fm-filter-sequence.vcv",
+    "archive": "languel/cardinal-webmcp",
+    "retrieved": "2026-11-27",
+    "via": null
+  },
+  "rights": {
+    "status": "public-domain",
+    "license": "CC0-1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit": "languel, 2026. FM filter sequence (Cardinal starter patch). languel/cardinal-webmcp. CC0.",
+    "notes": "A patch file (settings and cables), dedicated to the public domain (CC0 1.0). Cardinal and its modules are under their own licences."
+  },
+  "files": {
+    "media": {
+      "path": "media.vcv",
+      "type": "application/json",
+      "bytes": 5359,
+      "sha256": "5fb30cecb10289ca7ef9979332e4bf7d2b4fce50c1d540a70ce8b6c093e6f461",
+      "modules": [
+        "Fundamental/SEQ3",
+        "Fundamental/VCO",
+        "Fundamental/LFO",
+        "Fundamental/VCF",
+        "Fundamental/ADSR",
+        "Fundamental/VCA-1",
+        "Cardinal/HostAudio2",
+        "Fundamental/Scope"
+      ],
+      "module_count": 9,
+      "cable_count": 10,
+      "rack_version": "2.4.1"
+    },
+    "original": {
+      "path": "original.vcv",
+      "type": "application/json",
+      "bytes": 5359,
+      "sha256": "5fb30cecb10289ca7ef9979332e4bf7d2b4fce50c1d540a70ce8b6c093e6f461",
+      "kept": true
+    },
+    "poster": {
+      "path": "poster.webp",
+      "type": "image/webp",
+      "bytes": 15188,
+      "sha256": "810984b6b4d77437df8a3787a025881b811b9d1cd56bb51f1bcbdc84683d6c3d",
+      "width": 960,
+      "height": 540
+    },
+    "thumb": {
+      "path": "thumb.webp",
+      "type": "image/webp",
+      "bytes": 9804,
+      "sha256": "87668a63887806baac3e30bc4acd5e934727b7002d610a34830a42515141fc31",
+      "width": 480,
+      "height": 480
+    }
+  },
+  "provenance": [
+    {
+      "step": "obtained",
+      "from": "https://github.com/languel/cardinal-webmcp/blob/main/patches/fm-filter-sequence.vcv",
+      "date": "2026-11-27",
+      "sha256": "5fb30cecb10289ca7ef9979332e4bf7d2b4fce50c1d540a70ce8b6c093e6f461"
+    },
+    {
+      "step": "derived",
+      "file": "media.vcv",
+      "tool": "copy",
+      "args": "patch checked (JSON with modules, or Zstandard) and copied",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "probe 1.0",
+      "model": "ffprobe+pillow+trimesh",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "render 1.1",
+      "model": "software-zbuffer+splat+svg+sdf",
+      "date": "2026-11-27"
+    }
+  ],
+  "added": "2026-11-27",
+  "updated": "2026-11-27"
+}

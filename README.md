@@ -82,6 +82,14 @@ python3 -m http.server 8000
 # Open http://localhost:8000/site/
 ```
 
+## Sound and modular patches
+
+- **Sound** (collection `sound`): public-domain recordings used in the Artist Model Studio sound lessons (Edison cylinders of 1888, the Voyager Golden Record, NASA sonifications), and samples synthesized by `tools/synth_samples.py` (CC0): test signals, noise, plucked strings, drums, a drum loop, a bell, a drone and an impulse response. Loops are seamless in `original.wav` (the mp3 adds a little silence at the start).
+  ```bash
+  .venv/bin/python tools/synth_samples.py   # writes inbox/synth-*.wav with sidecars; then ingest as usual
+  ```
+- **Cardinal patches** (kind `patch`, collection `cardinal`): `.vcv` patches for [Cardinal](https://github.com/languel/cardinal-webmcp), the browser build of VCV Rack used in class. Each opens in the classroom rack from its page (**Open in Cardinal**, the catalog's `open_url`: `https://languel.github.io/cardinal-webmcp/?patchurl=<URL-encoded media.vcv URL>`). The basic patches use only Fundamental and Cardinal modules, so they open in any Cardinal; they are written by `tools/make_cardinal_patches.py`. Ingest reads a patch's modules and cables and draws a diagram of it for its thumbnail.
+
 ## Rights
 
 Mediathèque is a US-based personal and teaching archive, and its rights are assessed under US law. Every item says what it is and where it came from (`rights` and `source` in its `item.json`, shown in the gallery).

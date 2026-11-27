@@ -1,0 +1,258 @@
+{
+  "version": "2.4.1",
+  "zoom": 0.82,
+  "gridOffset": [
+    -2,
+    -0.12
+  ],
+  "modules": [
+    {
+      "id": 1,
+      "plugin": "Fundamental",
+      "model": "VCO",
+      "version": "2.0",
+      "params": [
+        {
+          "id": 2,
+          "value": -24
+        }
+      ],
+      "pos": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 2,
+      "plugin": "Fundamental",
+      "model": "VCO",
+      "version": "2.0",
+      "params": [
+        {
+          "id": 2,
+          "value": -23.85
+        }
+      ],
+      "pos": [
+        10,
+        0
+      ]
+    },
+    {
+      "id": 3,
+      "plugin": "Fundamental",
+      "model": "VCO",
+      "version": "2.0",
+      "params": [
+        {
+          "id": 2,
+          "value": -17.1
+        }
+      ],
+      "pos": [
+        20,
+        0
+      ]
+    },
+    {
+      "id": 4,
+      "plugin": "Fundamental",
+      "model": "VCMixer",
+      "version": "2.0",
+      "params": [
+        {
+          "id": 0,
+          "value": 0.8
+        },
+        {
+          "id": 1,
+          "value": 0.9
+        },
+        {
+          "id": 2,
+          "value": 0.9
+        },
+        {
+          "id": 3,
+          "value": 0.7
+        }
+      ],
+      "pos": [
+        30,
+        0
+      ]
+    },
+    {
+      "id": 5,
+      "plugin": "Fundamental",
+      "model": "LFO",
+      "version": "2.0",
+      "params": [
+        {
+          "id": 0,
+          "value": 0
+        },
+        {
+          "id": 2,
+          "value": -3.0
+        }
+      ],
+      "pos": [
+        41,
+        0
+      ]
+    },
+    {
+      "id": 6,
+      "plugin": "Fundamental",
+      "model": "VCF",
+      "version": "2.0",
+      "params": [
+        {
+          "id": 0,
+          "value": 0.42
+        },
+        {
+          "id": 2,
+          "value": 0.35
+        },
+        {
+          "id": 3,
+          "value": 0.4
+        }
+      ],
+      "pos": [
+        51,
+        0
+      ]
+    },
+    {
+      "id": 7,
+      "plugin": "Fundamental",
+      "model": "Delay",
+      "version": "2.0",
+      "params": [
+        {
+          "id": 1,
+          "value": 0.55
+        },
+        {
+          "id": 2,
+          "value": 0.45
+        },
+        {
+          "id": 3,
+          "value": 0.35
+        }
+      ],
+      "pos": [
+        59,
+        0
+      ]
+    },
+    {
+      "id": 8,
+      "plugin": "Cardinal",
+      "model": "HostAudio2",
+      "version": "2.0",
+      "params": [
+        {
+          "id": 0,
+          "value": 0.25
+        }
+      ],
+      "pos": [
+        68,
+        0
+      ],
+      "data": {
+        "dcFilter": true
+      }
+    },
+    {
+      "id": 9,
+      "plugin": "Fundamental",
+      "model": "Scope",
+      "version": "2.0",
+      "params": [],
+      "pos": [
+        77,
+        0
+      ]
+    }
+  ],
+  "cables": [
+    {
+      "id": 1,
+      "outputModuleId": 1,
+      "outputId": 2,
+      "inputModuleId": 4,
+      "inputId": 1,
+      "color": "#74b5f4"
+    },
+    {
+      "id": 2,
+      "outputModuleId": 2,
+      "outputId": 2,
+      "inputModuleId": 4,
+      "inputId": 2,
+      "color": "#74b5f4"
+    },
+    {
+      "id": 3,
+      "outputModuleId": 3,
+      "outputId": 2,
+      "inputModuleId": 4,
+      "inputId": 3,
+      "color": "#74b5f4"
+    },
+    {
+      "id": 4,
+      "outputModuleId": 4,
+      "outputId": 0,
+      "inputModuleId": 6,
+      "inputId": 3,
+      "color": "#74b5f4"
+    },
+    {
+      "id": 5,
+      "outputModuleId": 5,
+      "outputId": 0,
+      "inputModuleId": 6,
+      "inputId": 0,
+      "color": "#90cc78"
+    },
+    {
+      "id": 6,
+      "outputModuleId": 6,
+      "outputId": 0,
+      "inputModuleId": 7,
+      "inputId": 4,
+      "color": "#74b5f4"
+    },
+    {
+      "id": 7,
+      "outputModuleId": 7,
+      "outputId": 0,
+      "inputModuleId": 8,
+      "inputId": 0,
+      "color": "#74b5f4"
+    },
+    {
+      "id": 8,
+      "outputModuleId": 7,
+      "outputId": 0,
+      "inputModuleId": 8,
+      "inputId": 1,
+      "color": "#74b5f4"
+    },
+    {
+      "id": 9,
+      "outputModuleId": 7,
+      "outputId": 0,
+      "inputModuleId": 9,
+      "inputId": 0,
+      "color": "#74b5f4"
+    }
+  ]
+}

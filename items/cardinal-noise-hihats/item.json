@@ -1,0 +1,122 @@
+{
+  "id": "cardinal-noise-hihats",
+  "title": "Noise hi-hats (Cardinal patch)",
+  "kind": "patch",
+  "status": "published",
+  "summary": "Percussion from noise: white noise through a highpass filter, cut short by an envelope; the sequencer sets the rhythm and each step's brightness.",
+  "description": "SEQ3 runs sixteenth notes at 120 bpm with one step off; its trigger fires a fast ADSR on a VCA, and its first row of knobs moves the VCF cutoff per step, so some hits are bright and some dull. No oscillators: every sound starts as Noise. Open it in the classroom Cardinal rack (the button on its page), then click the rack once so the browser lets it play.",
+  "tags": [
+    "cardinal",
+    "standard-modules",
+    "sequencer",
+    "noise-source",
+    "starter",
+    "percussion",
+    "contemporary"
+  ],
+  "keywords": [
+    "Cardinal",
+    "VCV Rack",
+    "modular synthesizer",
+    "patch"
+  ],
+  "collections": [
+    "cardinal"
+  ],
+  "demos": [
+    "modular"
+  ],
+  "creators": [
+    {
+      "name": "Mediathèque (tools/make_cardinal_patches.py)",
+      "role": "patch author"
+    }
+  ],
+  "date": "2026",
+  "source": {
+    "url": "https://github.com/languel/mediatheque/blob/main/tools/make_cardinal_patches.py",
+    "origin": "https://github.com/languel/mediatheque/blob/main/tools/make_cardinal_patches.py",
+    "archive": "Mediathèque",
+    "retrieved": "2026-11-27",
+    "via": null
+  },
+  "rights": {
+    "status": "public-domain",
+    "license": "CC0-1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit": "Noise hi-hats (Cardinal patch). Made for Mediathèque, 2026. CC0.",
+    "notes": "A patch file (settings and cables), dedicated to the public domain (CC0 1.0). Cardinal and its modules are under their own licences."
+  },
+  "files": {
+    "media": {
+      "path": "media.vcv",
+      "type": "application/json",
+      "bytes": 4494,
+      "sha256": "c6746e77def5d730a02872e35b1fee8a04fe9c08540e4373c10a0551d4f6436f",
+      "modules": [
+        "Fundamental/SEQ3",
+        "Fundamental/Noise",
+        "Fundamental/VCF",
+        "Fundamental/ADSR",
+        "Fundamental/VCA-1",
+        "Cardinal/HostAudio2",
+        "Fundamental/Scope"
+      ],
+      "module_count": 7,
+      "cable_count": 8,
+      "rack_version": "2.4.1"
+    },
+    "original": {
+      "path": "original.vcv",
+      "type": "application/json",
+      "bytes": 4494,
+      "sha256": "c6746e77def5d730a02872e35b1fee8a04fe9c08540e4373c10a0551d4f6436f",
+      "kept": true
+    },
+    "poster": {
+      "path": "poster.webp",
+      "type": "image/webp",
+      "bytes": 14482,
+      "sha256": "bbeab3024d01d85620844409e6d47a240c52e85576ab30c6253c5f06024c9916",
+      "width": 960,
+      "height": 540
+    },
+    "thumb": {
+      "path": "thumb.webp",
+      "type": "image/webp",
+      "bytes": 10400,
+      "sha256": "48ea8ef0c1860d321183372c5ec780532baccfde41ec5edf8dfbfda7f8410994",
+      "width": 480,
+      "height": 480
+    }
+  },
+  "provenance": [
+    {
+      "step": "obtained",
+      "from": "https://github.com/languel/mediatheque/blob/main/tools/make_cardinal_patches.py",
+      "date": "2026-11-27",
+      "sha256": "c6746e77def5d730a02872e35b1fee8a04fe9c08540e4373c10a0551d4f6436f"
+    },
+    {
+      "step": "derived",
+      "file": "media.vcv",
+      "tool": "copy",
+      "args": "patch checked (JSON with modules, or Zstandard) and copied",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "probe 1.0",
+      "model": "ffprobe+pillow+trimesh",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "render 1.1",
+      "model": "software-zbuffer+splat+svg+sdf",
+      "date": "2026-11-27"
+    }
+  ],
+  "added": "2026-11-27",
+  "updated": "2026-11-27"
+}

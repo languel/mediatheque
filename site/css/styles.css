@@ -607,6 +607,12 @@ kbd {
   color: #f3e8ff;
 }
 
+.card-badge--patch {
+  background: rgba(120, 70, 30, 0.88);
+  border-color: rgba(242, 166, 98, 0.4);
+  color: #ffeedd;
+}
+
 .card-badge--mocap {
   background: rgba(35, 75, 125, 0.88);
   border-color: rgba(125, 185, 255, 0.35);

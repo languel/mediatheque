@@ -82,6 +82,7 @@ KIND_BY_EXT: dict[str, str] = {
     ".pdf": "text",
     ".glsl": "sdf",
     ".wgsl": "sdf",
+    ".vcv": "patch",
 }
 
 MIME_BY_EXT: dict[str, str] = {
@@ -110,6 +111,7 @@ MIME_BY_EXT: dict[str, str] = {
     ".zip": "application/zip",
     ".json": "application/json",
     ".glsl": "text/x-glsl",
+    ".vcv": "application/json",
     ".wgsl": "text/x-wgsl",
 }
 
@@ -782,6 +784,32 @@ def derive_text(
     return {"media": make_file_record(media_path, media_name)}
 
 
+ZSTD_MAGIC = b"\x28\xb5\x2f\xfd"
+
+
+def read_patch(path: Path) -> dict[str, Any] | None:
+    """A Cardinal / VCV Rack patch as JSON, or None when it is Zstandard-compressed (Rack 2's packed format)."""
+    data = path.read_bytes()
+    if data[:4] == ZSTD_MAGIC:
+        return None
+    patch = json.loads(data.decode("utf-8"))
+    if not isinstance(patch, dict) or not isinstance(patch.get("modules"), list):
+        raise ValueError(f"{path.name} is not a Cardinal/VCV patch (no modules list)")
+    return patch
+
+
+def derive_patch(
+    src: Path, item_dir: Path, cfg: dict[str, Any], provenance: list[dict[str, Any]]
+) -> dict[str, Any]:
+    """A modular patch (.vcv) is kept as it is: checked to be a patch, then copied as media.vcv."""
+    today = str(date.today())
+    read_patch(src)
+    media_path = item_dir / "media.vcv"
+    shutil.copy2(src, media_path)
+    provenance.append({"step": "derived", "file": "media.vcv", "tool": "copy", "args": "patch checked (JSON with modules, or Zstandard) and copied", "date": today})
+    return {"media": make_file_record(media_path, "media.vcv")}
+
+
 def _make_square_thumb(src_img: Path, thumb_path: Path, size: int = 480) -> None:
     with Image.open(src_img) as im:
         rgb = im.convert("RGB")
@@ -1096,6 +1124,8 @@ def ingest_file(
         files = derive_vector(file_path, item_dir, cfg, provenance)
     elif kind == "text":
         files = derive_text(file_path, item_dir, cfg, provenance)
+    elif kind == "patch":
+        files = derive_patch(file_path, item_dir, cfg, provenance)
     else:
         files = {}
 

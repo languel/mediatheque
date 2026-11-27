@@ -1,0 +1,123 @@
+{
+  "id": "cardinal-subtractive-bassline",
+  "title": "Subtractive bass line (Cardinal patch)",
+  "kind": "patch",
+  "status": "published",
+  "summary": "A sequenced bass line: a sawtooth through a resonant lowpass filter, one envelope opening both the filter and the amplifier on each note.",
+  "description": "SEQ3 (eighth notes at 120 bpm, a C minor line over two octaves) plays a VCO's sawtooth into a VCF with high resonance; the ADSR opens the filter (the 'wow') and the VCA together. Turn the VCF's cutoff and resonance, or the ADSR's decay, to hear subtractive synthesis. Open it in the classroom Cardinal rack (the button on its page), then click the rack once so the browser lets it play.",
+  "tags": [
+    "cardinal",
+    "standard-modules",
+    "sequencer",
+    "subtractive",
+    "starter",
+    "music",
+    "tonal",
+    "contemporary"
+  ],
+  "keywords": [
+    "Cardinal",
+    "VCV Rack",
+    "modular synthesizer",
+    "patch"
+  ],
+  "collections": [
+    "cardinal"
+  ],
+  "demos": [
+    "modular"
+  ],
+  "creators": [
+    {
+      "name": "Mediathèque (tools/make_cardinal_patches.py)",
+      "role": "patch author"
+    }
+  ],
+  "date": "2026",
+  "source": {
+    "url": "https://github.com/languel/mediatheque/blob/main/tools/make_cardinal_patches.py",
+    "origin": "https://github.com/languel/mediatheque/blob/main/tools/make_cardinal_patches.py",
+    "archive": "Mediathèque",
+    "retrieved": "2026-11-27",
+    "via": null
+  },
+  "rights": {
+    "status": "public-domain",
+    "license": "CC0-1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit": "Subtractive bass line (Cardinal patch). Made for Mediathèque, 2026. CC0.",
+    "notes": "A patch file (settings and cables), dedicated to the public domain (CC0 1.0). Cardinal and its modules are under their own licences."
+  },
+  "files": {
+    "media": {
+      "path": "media.vcv",
+      "type": "application/json",
+      "bytes": 4736,
+      "sha256": "7a4f8afab74006eee96cbaccbd035cea784b4a3e54fcd0a70e707612f6dc290a",
+      "modules": [
+        "Fundamental/SEQ3",
+        "Fundamental/VCO",
+        "Fundamental/VCF",
+        "Fundamental/ADSR",
+        "Fundamental/VCA-1",
+        "Cardinal/HostAudio2",
+        "Fundamental/Scope"
+      ],
+      "module_count": 7,
+      "cable_count": 9,
+      "rack_version": "2.4.1"
+    },
+    "original": {
+      "path": "original.vcv",
+      "type": "application/json",
+      "bytes": 4736,
+      "sha256": "7a4f8afab74006eee96cbaccbd035cea784b4a3e54fcd0a70e707612f6dc290a",
+      "kept": true
+    },
+    "poster": {
+      "path": "poster.webp",
+      "type": "image/webp",
+      "bytes": 14198,
+      "sha256": "ec0cb6c34b60086016628d57aecdbac6ebdfe1dcf88792ddbb9dc05185822f7d",
+      "width": 960,
+      "height": 540
+    },
+    "thumb": {
+      "path": "thumb.webp",
+      "type": "image/webp",
+      "bytes": 9952,
+      "sha256": "377c3a5145d74285537b8808e79bd2402e4c330a9ec07103d2aa2d7d328a838f",
+      "width": 480,
+      "height": 480
+    }
+  },
+  "provenance": [
+    {
+      "step": "obtained",
+      "from": "https://github.com/languel/mediatheque/blob/main/tools/make_cardinal_patches.py",
+      "date": "2026-11-27",
+      "sha256": "7a4f8afab74006eee96cbaccbd035cea784b4a3e54fcd0a70e707612f6dc290a"
+    },
+    {
+      "step": "derived",
+      "file": "media.vcv",
+      "tool": "copy",
+      "args": "patch checked (JSON with modules, or Zstandard) and copied",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "probe 1.0",
+      "model": "ffprobe+pillow+trimesh",
+      "date": "2026-11-27"
+    },
+    {
+      "step": "analyzed",
+      "tool": "render 1.1",
+      "model": "software-zbuffer+splat+svg+sdf",
+      "date": "2026-11-27"
+    }
+  ],
+  "added": "2026-11-27",
+  "updated": "2026-11-27"
+}

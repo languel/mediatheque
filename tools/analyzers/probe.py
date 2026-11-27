@@ -134,6 +134,33 @@ def analyze(item_dir: Path, item: dict[str, Any], source_file: Path) -> dict[str
             except Exception:
                 pass
 
+    elif kind == "patch":
+        data = source_file.read_bytes()
+        if data[:4] != b"\x28\xb5\x2f\xfd":            # plain JSON (a Zstandard-packed patch is left unread)
+            try:
+                patch = json.loads(data.decode("utf-8"))
+                mods = patch.get("modules", [])
+                names = list(dict.fromkeys(f"{m.get('plugin')}/{m.get('model')}" for m in mods))
+                plugins = sorted({m.get("plugin") for m in mods})
+                measured_fields["modules"] = names
+                measured_fields["module_count"] = len(mods)
+                measured_fields["cable_count"] = len(patch.get("cables", []))
+                measured_fields["rack_version"] = patch.get("version")
+                measured_tags.append("cardinal")
+                if set(plugins) <= {"Fundamental", "Cardinal", "Core"}:
+                    measured_tags.append("standard-modules")
+                if "livecode" in plugins:
+                    measured_tags.append("livecode")
+                models = {m.get("model") for m in mods}
+                if models & {"SEQ3", "Sequencer", "Steps", "Seq"}:
+                    measured_tags.append("sequencer")
+                if "Noise" in models:
+                    measured_tags.append("noise-source")
+                if models & {"Delay", "Reverb", "Chorus"}:
+                    measured_tags.append("effects")
+            except Exception as exc:
+                proposals["note"] = f"patch probe partial: {exc}"
+
     return {
         "measured_tags": list(dict.fromkeys(measured_tags)),
         "measured_fields": measured_fields,
