@@ -701,6 +701,14 @@ kbd {
   flex-shrink: 0;
 }
 
+.card-open-btn {
+  margin-left: auto;
+  text-decoration: none;
+  color: #ffeedd;
+  border-color: rgba(242, 166, 98, 0.5);
+  background: rgba(120, 70, 30, 0.6);
+}
+
 .card-copy-btn:hover {
   border-color: var(--line-strong);
   color: var(--text);

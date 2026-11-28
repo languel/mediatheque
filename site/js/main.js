@@ -114,6 +114,22 @@
   function cardinalOpenUrl(patchUrl) {
     return `${CARDINAL_RACK}?patchurl=${encodeURIComponent(patchUrl)}`;
   }
+  // Every "Open in Cardinal" link opens one shared rack window (a plain click opens a separate window; Cmd/Ctrl-click
+  // still opens a tab). Reusing the window means a second patch reloads that window, not a second copy of the rack.
+  const CARDINAL_WINDOW = "cardinal-rack";
+  function cardinalLink(patchUrl, label, cls = "btn-small btn-small--primary", tip = "Open this patch in the classroom Cardinal rack, in a separate window") {
+    return `<a class="${cls}" href="${escapeHtml(cardinalOpenUrl(patchUrl))}" target="${CARDINAL_WINDOW}" data-cardinal-open data-tooltip="${escapeHtml(tip)}">${label}</a>`;
+  }
+  document.addEventListener("click", (e) => {
+    const a = e.target.closest && e.target.closest("a[data-cardinal-open]");
+    if (!a || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
+    e.preventDefault();
+    e.stopPropagation();
+    const w = Math.min(1600, screen.availWidth - 40), h = Math.min(1000, screen.availHeight - 60);
+    const win = window.open(a.href, CARDINAL_WINDOW, `popup,width=${w},height=${h}`);
+    if (win) win.focus();
+    else window.location.href = a.href;  // popups blocked: open it here instead
+  }, true);
 
   function resolveAbsoluteUrl(relPath) {
     if (!relPath) return "";
@@ -520,13 +536,12 @@
         </div>
       `;
     } else if (entry.kind === "patch") {
-      const openUrl = entry.open_url || cardinalOpenUrl(resolveAbsoluteUrl(entry.media));
       els.zenMediaStage.innerHTML = `
         <div style="display:flex; flex-direction:column; align-items:center; gap:1.2rem; color:var(--copy); width:min(90vw, 1100px);">
           <img src="${escapeHtml(resolveAssetUrl(entry.poster || entry.thumb))}" alt="Diagram of ${escapeHtml(entry.title)}" style="width:100%; max-height:60vh; object-fit:contain;" />
           <h2 style="font-size:1.25rem; margin:0; text-align:center;">${escapeHtml(entry.title)}</h2>
           <div style="display:flex; gap:0.6rem;">
-            <a class="btn-small btn-small--primary" href="${escapeHtml(openUrl)}" target="_blank" rel="noopener">▶ Open in Cardinal</a>
+            ${cardinalLink(resolveAbsoluteUrl(entry.media), "▶ Open in Cardinal")}
             <a class="btn-small" href="${escapeHtml(mediaUrl)}" download>↓ Download .vcv</a>
           </div>
         </div>
@@ -1161,6 +1176,7 @@
                   .map((t) => `<span class="tag-mini">${escapeHtml(t)}</span>`)
                   .join("")}
               </div>
+              ${entry.kind === "patch" ? cardinalLink(streamUrl, "▶ Cardinal", "card-copy-btn card-open-btn", "Open in the classroom Cardinal rack, in a separate window") : ""}
               <button
                 type="button"
                 class="card-copy-btn"
@@ -2133,7 +2149,7 @@
         <div class="viewer-stage" style="flex-direction: column; gap: 1rem; padding: 1.5rem;">
           <img src="${escapeHtml(resolveAssetUrl(posterRel))}" alt="Diagram of the patch: modules and cables" style="max-height: 360px; width: 100%; object-fit: contain;" />
           <div style="display:flex; gap:0.6rem; flex-wrap:wrap; justify-content:center;">
-            <a class="btn-small btn-small--primary" href="${escapeHtml(cardinalOpenUrl(patchUrl))}" target="_blank" rel="noopener" data-tooltip="Open this patch in the classroom Cardinal rack (a new tab)">▶ Open in Cardinal</a>
+            ${cardinalLink(patchUrl, "▶ Open in Cardinal")}
             <a class="btn-small" href="${escapeHtml(patchUrl)}" download data-tooltip="Download the .vcv file for Cardinal or VCV Rack">↓ Download .vcv</a>
           </div>
           <div style="font-family: var(--mono); font-size: 0.8rem; color: var(--muted); text-align:center; max-width: 720px;">
