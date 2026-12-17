@@ -1,0 +1,154 @@
+{
+  "id": "dickson-greeting-1891",
+  "title": "Dickson Greeting (1891)",
+  "kind": "video",
+  "status": "published",
+  "summary": "Dickson passes a hat between hands and gestures toward the camera. Repeated takes with black gaps test reacquisition.",
+  "description": "Dickson passes a hat between hands and gestures toward the camera. Repeated takes with black gaps test reacquisition. Silent picture excerpt from [Dickson greeting], 15–26 seconds of the archive copy.",
+  "tags": [
+    "solo",
+    "person",
+    "single",
+    "movement",
+    "bw",
+    "silent",
+    "early-film",
+    "archival",
+    "short",
+    "landscape-format",
+    "hands",
+    "upper-body",
+    "gesture"
+  ],
+  "keywords": [
+    "solo performance",
+    "acting reference",
+    "[Dickson greeting]",
+    "W. K. L. Dickson"
+  ],
+  "collections": [
+    "earlyfilm"
+  ],
+  "demos": [
+    "hands",
+    "pose"
+  ],
+  "creators": [
+    {
+      "name": "Thomas A. Edison, Inc.",
+      "role": "production"
+    },
+    {
+      "name": "W. K. L. Dickson",
+      "role": "performer"
+    }
+  ],
+  "date": "1891",
+  "source": {
+    "url": "https://www.loc.gov/item/00694118/",
+    "origin": "https://www.loc.gov/item/00694118/",
+    "archive": "Library of Congress",
+    "retrieved": "2026-12-17",
+    "via": null
+  },
+  "rights": {
+    "status": "public-domain",
+    "license": "PD-US-expired",
+    "license_url": "https://commons.wikimedia.org/wiki/Template:PD-US-expired",
+    "credit": "[Dickson greeting] (1891), Thomas A. Edison, Inc. via Library of Congress.",
+    "notes": "U.S. public domain based on original publication year. Picture only. No soundtrack rights claimed."
+  },
+  "files": {
+    "media": {
+      "path": "media.mp4",
+      "type": "video/mp4",
+      "bytes": 1343464,
+      "sha256": "6496483a144723fbebd98d3d91c9e68d78ccd09066ac001e45048895f85d9573",
+      "duration": 11.0,
+      "width": 1024,
+      "height": 768,
+      "fps": 24.0
+    },
+    "proxy": {
+      "path": "proxy.webm",
+      "type": "video/webm",
+      "bytes": 205149,
+      "sha256": "c18a5f2b0a2288e55b8efc51c70f8a0e5d80440c67fc7d6ef405e96a76ebfa05"
+    },
+    "poster": {
+      "path": "poster.webp",
+      "type": "image/webp",
+      "bytes": 18062,
+      "sha256": "9644394c08ca6e65880825180f4eec006a7e33a23c72d79eceb624b8f48e4ea7",
+      "width": 1024,
+      "height": 768
+    },
+    "thumb": {
+      "path": "thumb.webp",
+      "type": "image/webp",
+      "bytes": 7386,
+      "sha256": "e646f815de79551efc5101590b4e94d7de792b6b25d05f06434bfcc9cca83778",
+      "width": 480,
+      "height": 480
+    },
+    "original": {
+      "path": "original.mp4",
+      "type": "video/mp4",
+      "bytes": 1343464,
+      "sha256": "6496483a144723fbebd98d3d91c9e68d78ccd09066ac001e45048895f85d9573",
+      "kept": true
+    }
+  },
+  "provenance": [
+    {
+      "step": "obtained",
+      "date": "2026-12-17",
+      "sha256": "909b6d47c82be1be30d6a0419cb407269d634d3525c9163dba6bee48aa452825",
+      "from": "https://tile.loc.gov/storage-services/service/mbrs/ntscrm/02774267/02774267.mp4"
+    },
+    {
+      "step": "derived",
+      "file": "original.mp4",
+      "date": "2026-12-17",
+      "tool": "ffmpeg",
+      "args": "-ss 15 -i input -t 11 -an -c:v libx264 -vf scale=1024:768 -crf 22 -preset fast -pix_fmt yuv420p -movflags +faststart",
+      "sha256": "6496483a144723fbebd98d3d91c9e68d78ccd09066ac001e45048895f85d9573"
+    },
+    {
+      "step": "derived",
+      "file": "media.mp4",
+      "tool": "copy (web-ready source)",
+      "args": "cp 00694118.mp4 media.mp4",
+      "date": "2026-12-17"
+    },
+    {
+      "step": "derived",
+      "file": "proxy.webm",
+      "tool": "ffmpeg 9.1",
+      "args": "-vf fps=15,scale='min(768,iw)':-2 -c:v libvpx-vp9 -crf 35 -b:v 0 -row-mt 1 -cpu-used 4 -an",
+      "date": "2026-12-17"
+    },
+    {
+      "step": "derived",
+      "file": "poster.webp",
+      "tool": "ffmpeg 9.1 + Pillow",
+      "args": "-ss 1.1 -frames:v 1 -> webp",
+      "date": "2026-12-17"
+    },
+    {
+      "step": "derived",
+      "file": "thumb.webp",
+      "tool": "Pillow",
+      "args": "center-crop 480x480 webp",
+      "date": "2026-12-17"
+    },
+    {
+      "step": "analyzed",
+      "tool": "probe 1.0",
+      "model": "ffprobe+pillow+trimesh",
+      "date": "2026-12-17"
+    }
+  ],
+  "added": "2026-12-17",
+  "updated": "2026-12-17"
+}

@@ -788,6 +788,242 @@
     "added": "2026-11-01"
   },
   {
+    "id": "betsy-ross-dance-1903",
+    "type": "item",
+    "title": "Betsy Ross Dance (1903)",
+    "kind": "video",
+    "status": "published",
+    "summary": "Little Anita kicks and pivots in a ruffled skirt. Feet approach the bottom edge and the skirt hides the hip line.",
+    "tags": [
+      "solo",
+      "body",
+      "person",
+      "single",
+      "movement",
+      "bw",
+      "silent",
+      "early-film",
+      "archival",
+      "short",
+      "landscape-format",
+      "fullbody",
+      "dance",
+      "fast"
+    ],
+    "keywords": [
+      "solo performance",
+      "acting reference",
+      "Betsy Ross dance",
+      "Little Anita"
+    ],
+    "collections": [
+      "earlyfilm"
+    ],
+    "demos": [
+      "pose",
+      "optical-flow"
+    ],
+    "date": "1903",
+    "creators": [
+      "American Mutoscope and Biograph Company",
+      "Little Anita"
+    ],
+    "creator_roles": [
+      {
+        "name": "American Mutoscope and Biograph Company",
+        "role": "production"
+      },
+      {
+        "name": "Little Anita",
+        "role": "performer"
+      }
+    ],
+    "rights": {
+      "status": "public-domain",
+      "license": "PD-US-expired",
+      "license_url": "https://commons.wikimedia.org/wiki/Template:PD-US-expired"
+    },
+    "credit": "Betsy Ross dance (1903), American Mutoscope and Biograph Company via Library of Congress.",
+    "source_url": "https://www.loc.gov/item/96520345/",
+    "archive": "Library of Congress",
+    "thumb": "items/betsy-ross-dance-1903/thumb.webp",
+    "poster": "items/betsy-ross-dance-1903/poster.webp",
+    "media": "items/betsy-ross-dance-1903/media.mp4",
+    "video_media": "items/betsy-ross-dance-1903/media.mp4",
+    "proxy": "items/betsy-ross-dance-1903/proxy.webm",
+    "original": "items/betsy-ross-dance-1903/original.mp4",
+    "width": 1024,
+    "height": 768,
+    "aspect_ratio": "4:3",
+    "duration": 20.0,
+    "fps": 24.0,
+    "frames": null,
+    "triangles": null,
+    "splats": null,
+    "formula": null,
+    "math_type": null,
+    "bvh": null,
+    "bytes": 10543770,
+    "url": "https://languel.github.io/mediatheque/items/betsy-ross-dance-1903/media.mp4",
+    "added": "2026-12-17"
+  },
+  {
+    "id": "bicycle-trick-riding-1899",
+    "type": "item",
+    "title": "Bicycle Trick Riding, No. 2 (1899)",
+    "kind": "video",
+    "status": "published",
+    "summary": "A cyclist dismounts, remounts and balances through a turn. The bicycle intermittently hides the legs.",
+    "tags": [
+      "solo",
+      "body",
+      "person",
+      "single",
+      "movement",
+      "bw",
+      "silent",
+      "early-film",
+      "archival",
+      "short",
+      "landscape-format",
+      "fullbody",
+      "sport"
+    ],
+    "keywords": [
+      "solo performance",
+      "acting reference",
+      "Bicycle trick riding, no. 2",
+      "Eugene A. Neidert"
+    ],
+    "collections": [
+      "earlyfilm"
+    ],
+    "demos": [
+      "pose",
+      "optical-flow"
+    ],
+    "date": "1899",
+    "creators": [
+      "Thomas A. Edison, Inc.",
+      "Eugene A. Neidert"
+    ],
+    "creator_roles": [
+      {
+        "name": "Thomas A. Edison, Inc.",
+        "role": "production"
+      },
+      {
+        "name": "Eugene A. Neidert",
+        "role": "performer"
+      }
+    ],
+    "rights": {
+      "status": "public-domain",
+      "license": "PD-US-expired",
+      "license_url": "https://commons.wikimedia.org/wiki/Template:PD-US-expired"
+    },
+    "credit": "Bicycle trick riding, no. 2 (1899), Thomas A. Edison, Inc. via Library of Congress.",
+    "source_url": "https://www.loc.gov/item/96515569/",
+    "archive": "Library of Congress",
+    "thumb": "items/bicycle-trick-riding-1899/thumb.webp",
+    "poster": "items/bicycle-trick-riding-1899/poster.webp",
+    "media": "items/bicycle-trick-riding-1899/media.mp4",
+    "video_media": "items/bicycle-trick-riding-1899/media.mp4",
+    "proxy": "items/bicycle-trick-riding-1899/proxy.webm",
+    "original": "items/bicycle-trick-riding-1899/original.mp4",
+    "width": 1024,
+    "height": 768,
+    "aspect_ratio": "4:3",
+    "duration": 22.0,
+    "fps": 24.0,
+    "frames": null,
+    "triangles": null,
+    "splats": null,
+    "formula": null,
+    "math_type": null,
+    "bvh": null,
+    "bytes": 4887723,
+    "url": "https://languel.github.io/mediatheque/items/bicycle-trick-riding-1899/media.mp4",
+    "added": "2026-12-17"
+  },
+  {
+    "id": "big-swallow-1901",
+    "type": "item",
+    "title": "The Big Swallow (1901)",
+    "kind": "video",
+    "status": "published",
+    "summary": "The speaker gestures, advances and fills the frame with his mouth. Follow the transition from upper body to an extreme facial crop.",
+    "tags": [
+      "solo",
+      "person",
+      "single",
+      "movement",
+      "bw",
+      "silent",
+      "early-film",
+      "archival",
+      "short",
+      "landscape-format",
+      "face",
+      "hands",
+      "upper-body",
+      "gesture",
+      "closeup",
+      "talk"
+    ],
+    "keywords": [
+      "solo performance",
+      "acting reference",
+      "The Big Swallow"
+    ],
+    "collections": [
+      "earlyfilm"
+    ],
+    "demos": [
+      "hands",
+      "face-expression",
+      "face-mesh"
+    ],
+    "date": "1901",
+    "creators": [
+      "James Williamson"
+    ],
+    "creator_roles": [
+      {
+        "name": "James Williamson",
+        "role": "director"
+      }
+    ],
+    "rights": {
+      "status": "public-domain",
+      "license": "PD-US-expired",
+      "license_url": "https://commons.wikimedia.org/wiki/Template:PD-US-expired"
+    },
+    "credit": "The Big Swallow (1901), James Williamson via Wikimedia Commons.",
+    "source_url": "https://commons.wikimedia.org/wiki/File:The_Big_Swallow_(1901).ogv",
+    "archive": "Wikimedia Commons",
+    "thumb": "items/big-swallow-1901/thumb.webp",
+    "poster": "items/big-swallow-1901/poster.webp",
+    "media": "items/big-swallow-1901/media.mp4",
+    "video_media": "items/big-swallow-1901/media.mp4",
+    "proxy": "items/big-swallow-1901/proxy.webm",
+    "original": "items/big-swallow-1901/original.mp4",
+    "width": 480,
+    "height": 360,
+    "aspect_ratio": "4:3",
+    "duration": 16.019,
+    "fps": 24.97,
+    "frames": null,
+    "triangles": null,
+    "splats": null,
+    "formula": null,
+    "math_type": null,
+    "bvh": null,
+    "bytes": 1787117,
+    "url": "https://languel.github.io/mediatheque/items/big-swallow-1901/media.mp4",
+    "added": "2026-12-17"
+  },
+  {
     "id": "caligari-1920-cesare-awakens",
     "type": "item",
     "title": "Das Cabinet des Dr. Caligari (The Cabinet of Dr. Caligari) (1920) · Cesare awakens",
@@ -4075,6 +4311,161 @@
     "added": "2026-11-27"
   },
   {
+    "id": "dickson-greeting-1891",
+    "type": "item",
+    "title": "Dickson Greeting (1891)",
+    "kind": "video",
+    "status": "published",
+    "summary": "Dickson passes a hat between hands and gestures toward the camera. Repeated takes with black gaps test reacquisition.",
+    "tags": [
+      "solo",
+      "person",
+      "single",
+      "movement",
+      "bw",
+      "silent",
+      "early-film",
+      "archival",
+      "short",
+      "landscape-format",
+      "hands",
+      "upper-body",
+      "gesture"
+    ],
+    "keywords": [
+      "solo performance",
+      "acting reference",
+      "[Dickson greeting]",
+      "W. K. L. Dickson"
+    ],
+    "collections": [
+      "earlyfilm"
+    ],
+    "demos": [
+      "hands",
+      "pose"
+    ],
+    "date": "1891",
+    "creators": [
+      "Thomas A. Edison, Inc.",
+      "W. K. L. Dickson"
+    ],
+    "creator_roles": [
+      {
+        "name": "Thomas A. Edison, Inc.",
+        "role": "production"
+      },
+      {
+        "name": "W. K. L. Dickson",
+        "role": "performer"
+      }
+    ],
+    "rights": {
+      "status": "public-domain",
+      "license": "PD-US-expired",
+      "license_url": "https://commons.wikimedia.org/wiki/Template:PD-US-expired"
+    },
+    "credit": "[Dickson greeting] (1891), Thomas A. Edison, Inc. via Library of Congress.",
+    "source_url": "https://www.loc.gov/item/00694118/",
+    "archive": "Library of Congress",
+    "thumb": "items/dickson-greeting-1891/thumb.webp",
+    "poster": "items/dickson-greeting-1891/poster.webp",
+    "media": "items/dickson-greeting-1891/media.mp4",
+    "video_media": "items/dickson-greeting-1891/media.mp4",
+    "proxy": "items/dickson-greeting-1891/proxy.webm",
+    "original": "items/dickson-greeting-1891/original.mp4",
+    "width": 1024,
+    "height": 768,
+    "aspect_ratio": "4:3",
+    "duration": 11.0,
+    "fps": 24.0,
+    "frames": null,
+    "triangles": null,
+    "splats": null,
+    "formula": null,
+    "math_type": null,
+    "bvh": null,
+    "bytes": 1343464,
+    "url": "https://languel.github.io/mediatheque/items/dickson-greeting-1891/media.mp4",
+    "added": "2026-12-17"
+  },
+  {
+    "id": "dull-razor-1900",
+    "type": "item",
+    "title": "A Dull Razor (1900)",
+    "kind": "video",
+    "status": "published",
+    "summary": "An exasperated shaver grimaces and pulls his cheek taut. Watch the hand crossing the jaw and the rapid changes of expression.",
+    "tags": [
+      "solo",
+      "person",
+      "single",
+      "movement",
+      "bw",
+      "silent",
+      "early-film",
+      "archival",
+      "short",
+      "landscape-format",
+      "face",
+      "hands",
+      "upper-body",
+      "gesture",
+      "work"
+    ],
+    "keywords": [
+      "solo performance",
+      "acting reference",
+      "A dull razor"
+    ],
+    "collections": [
+      "earlyfilm"
+    ],
+    "demos": [
+      "hands",
+      "face-expression",
+      "face-mesh"
+    ],
+    "date": "1900",
+    "creators": [
+      "Thomas A. Edison, Inc."
+    ],
+    "creator_roles": [
+      {
+        "name": "Thomas A. Edison, Inc.",
+        "role": "production"
+      }
+    ],
+    "rights": {
+      "status": "public-domain",
+      "license": "PD-US-expired",
+      "license_url": "https://commons.wikimedia.org/wiki/Template:PD-US-expired"
+    },
+    "credit": "A dull razor (1900), Thomas A. Edison, Inc. via Library of Congress.",
+    "source_url": "https://www.loc.gov/item/00694191/",
+    "archive": "Library of Congress",
+    "thumb": "items/dull-razor-1900/thumb.webp",
+    "poster": "items/dull-razor-1900/poster.webp",
+    "media": "items/dull-razor-1900/media.mp4",
+    "video_media": "items/dull-razor-1900/media.mp4",
+    "proxy": "items/dull-razor-1900/proxy.webm",
+    "original": "items/dull-razor-1900/original.mp4",
+    "width": 1024,
+    "height": 768,
+    "aspect_ratio": "4:3",
+    "duration": 20.0,
+    "fps": 24.0,
+    "frames": null,
+    "triangles": null,
+    "splats": null,
+    "formula": null,
+    "math_type": null,
+    "bvh": null,
+    "bytes": 13033432,
+    "url": "https://languel.github.io/mediatheque/items/dull-razor-1900/media.mp4",
+    "added": "2026-12-17"
+  },
+  {
     "id": "eadweard-muybridge-animal-locomotion-woman-dancing-fancy-1887-plate-187",
     "type": "item",
     "title": "Woman Dancing (Fancy) — Plate 187 (Muybridge, 1887)",
@@ -5159,6 +5550,87 @@
     "bytes": 2261412,
     "url": "https://languel.github.io/mediatheque/items/edison-sullivan-message-1888/media.mp3",
     "added": "2026-11-27"
+  },
+  {
+    "id": "ella-lola-1898",
+    "type": "item",
+    "title": "Turkish Dance, Ella Lola (1898)",
+    "kind": "video",
+    "status": "published",
+    "summary": "Ella Lola alternates turns and raised arm gestures. Watch how the wrists change direction as the torso turns.",
+    "tags": [
+      "solo",
+      "body",
+      "person",
+      "single",
+      "movement",
+      "bw",
+      "silent",
+      "early-film",
+      "archival",
+      "short",
+      "landscape-format",
+      "fullbody",
+      "dance",
+      "arms-raised",
+      "gesture"
+    ],
+    "keywords": [
+      "solo performance",
+      "acting reference",
+      "Turkish dance, Ella Lola",
+      "Ella Lola"
+    ],
+    "collections": [
+      "earlyfilm"
+    ],
+    "demos": [
+      "pose",
+      "optical-flow"
+    ],
+    "date": "1898",
+    "creators": [
+      "Thomas A. Edison, Inc.",
+      "Ella Lola"
+    ],
+    "creator_roles": [
+      {
+        "name": "Thomas A. Edison, Inc.",
+        "role": "production"
+      },
+      {
+        "name": "Ella Lola",
+        "role": "performer"
+      }
+    ],
+    "rights": {
+      "status": "public-domain",
+      "license": "PD-US-expired",
+      "license_url": "https://commons.wikimedia.org/wiki/Template:PD-US-expired"
+    },
+    "credit": "Turkish dance, Ella Lola (1898), Thomas A. Edison, Inc. via Library of Congress.",
+    "source_url": "https://www.loc.gov/item/96509503/",
+    "archive": "Library of Congress",
+    "thumb": "items/ella-lola-1898/thumb.webp",
+    "poster": "items/ella-lola-1898/poster.webp",
+    "media": "items/ella-lola-1898/media.mp4",
+    "video_media": "items/ella-lola-1898/media.mp4",
+    "proxy": "items/ella-lola-1898/proxy.webm",
+    "original": "items/ella-lola-1898/original.mp4",
+    "width": 1024,
+    "height": 768,
+    "aspect_ratio": "4:3",
+    "duration": 20.0,
+    "fps": 24.0,
+    "frames": null,
+    "triangles": null,
+    "splats": null,
+    "formula": null,
+    "math_type": null,
+    "bvh": null,
+    "bytes": 8475191,
+    "url": "https://languel.github.io/mediatheque/items/ella-lola-1898/media.mp4",
+    "added": "2026-12-17"
   },
   {
     "id": "enneper-minimal-surface",
@@ -9000,6 +9472,86 @@
     "added": "2026-11-01"
   },
   {
+    "id": "princess-rajah-1904",
+    "type": "item",
+    "title": "Princess Rajah Dance (1904)",
+    "kind": "video",
+    "status": "published",
+    "summary": "Princess Rajah sweeps her arms across her body and turns beside a chair. The dark skirt obscures the knees.",
+    "tags": [
+      "solo",
+      "body",
+      "person",
+      "single",
+      "movement",
+      "bw",
+      "silent",
+      "early-film",
+      "archival",
+      "short",
+      "landscape-format",
+      "fullbody",
+      "dance",
+      "gesture"
+    ],
+    "keywords": [
+      "solo performance",
+      "acting reference",
+      "Princess Rajah dance",
+      "Princess Rajah"
+    ],
+    "collections": [
+      "earlyfilm"
+    ],
+    "demos": [
+      "pose",
+      "optical-flow"
+    ],
+    "date": "1904",
+    "creators": [
+      "American Mutoscope and Biograph Company",
+      "Princess Rajah"
+    ],
+    "creator_roles": [
+      {
+        "name": "American Mutoscope and Biograph Company",
+        "role": "production"
+      },
+      {
+        "name": "Princess Rajah",
+        "role": "performer"
+      }
+    ],
+    "rights": {
+      "status": "public-domain",
+      "license": "PD-US-expired",
+      "license_url": "https://commons.wikimedia.org/wiki/Template:PD-US-expired"
+    },
+    "credit": "Princess Rajah dance (1904), American Mutoscope and Biograph Company via Library of Congress.",
+    "source_url": "https://www.loc.gov/item/96520235/",
+    "archive": "Library of Congress",
+    "thumb": "items/princess-rajah-1904/thumb.webp",
+    "poster": "items/princess-rajah-1904/poster.webp",
+    "media": "items/princess-rajah-1904/media.mp4",
+    "video_media": "items/princess-rajah-1904/media.mp4",
+    "proxy": "items/princess-rajah-1904/proxy.webm",
+    "original": "items/princess-rajah-1904/original.mp4",
+    "width": 1024,
+    "height": 768,
+    "aspect_ratio": "4:3",
+    "duration": 20.0,
+    "fps": 24.0,
+    "frames": null,
+    "triangles": null,
+    "splats": null,
+    "formula": null,
+    "math_type": null,
+    "bvh": null,
+    "bytes": 8026029,
+    "url": "https://languel.github.io/mediatheque/items/princess-rajah-1904/media.mp4",
+    "added": "2026-12-17"
+  },
+  {
     "id": "sandhole",
     "type": "item",
     "title": "Sand Hole (Gaussian Splat .spz)",
@@ -9881,6 +10433,81 @@
     "bytes": 1035564,
     "url": "https://languel.github.io/mediatheque/items/stieglitz-winter-fifth-avenue-1893/media.webp",
     "added": "2026-11-01"
+  },
+  {
+    "id": "street-acrobat-1898",
+    "type": "item",
+    "title": "Street acrobat (1898)",
+    "kind": "video",
+    "status": "published",
+    "summary": "A solo tumbler transfers weight from feet to hands and inverts against a brick wall. Limbs briefly leave the frame.",
+    "tags": [
+      "solo",
+      "body",
+      "person",
+      "single",
+      "movement",
+      "bw",
+      "silent",
+      "early-film",
+      "archival",
+      "short",
+      "landscape-format",
+      "fullbody",
+      "sport",
+      "jump",
+      "fast"
+    ],
+    "keywords": [
+      "solo performance",
+      "acting reference",
+      "A street Arab"
+    ],
+    "collections": [
+      "earlyfilm"
+    ],
+    "demos": [
+      "pose",
+      "optical-flow"
+    ],
+    "date": "1898",
+    "creators": [
+      "Thomas A. Edison, Inc."
+    ],
+    "creator_roles": [
+      {
+        "name": "Thomas A. Edison, Inc.",
+        "role": "production"
+      }
+    ],
+    "rights": {
+      "status": "public-domain",
+      "license": "PD-US-expired",
+      "license_url": "https://commons.wikimedia.org/wiki/Template:PD-US-expired"
+    },
+    "credit": "A street Arab (1898), Thomas A. Edison, Inc. via Library of Congress.",
+    "source_url": "https://www.loc.gov/item/00694377/",
+    "archive": "Library of Congress",
+    "thumb": "items/street-acrobat-1898/thumb.webp",
+    "poster": "items/street-acrobat-1898/poster.webp",
+    "media": "items/street-acrobat-1898/media.mp4",
+    "video_media": "items/street-acrobat-1898/media.mp4",
+    "proxy": "items/street-acrobat-1898/proxy.webm",
+    "original": "items/street-acrobat-1898/original.mp4",
+    "width": 1024,
+    "height": 768,
+    "aspect_ratio": "4:3",
+    "duration": 18.0,
+    "fps": 24.0,
+    "frames": null,
+    "triangles": null,
+    "splats": null,
+    "formula": null,
+    "math_type": null,
+    "bvh": null,
+    "bytes": 8432732,
+    "url": "https://languel.github.io/mediatheque/items/street-acrobat-1898/media.mp4",
+    "added": "2026-12-17"
   },
   {
     "id": "street-view-mh",

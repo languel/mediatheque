@@ -1,0 +1,151 @@
+{
+  "id": "street-acrobat-1898",
+  "title": "Street acrobat (1898)",
+  "kind": "video",
+  "status": "published",
+  "summary": "A solo tumbler transfers weight from feet to hands and inverts against a brick wall. Limbs briefly leave the frame.",
+  "description": "A solo tumbler transfers weight from feet to hands and inverts against a brick wall. Limbs briefly leave the frame. Silent picture excerpt from A street Arab, 17–35 seconds of the archive copy.",
+  "tags": [
+    "solo",
+    "body",
+    "person",
+    "single",
+    "movement",
+    "bw",
+    "silent",
+    "early-film",
+    "archival",
+    "short",
+    "landscape-format",
+    "fullbody",
+    "sport",
+    "jump",
+    "fast"
+  ],
+  "keywords": [
+    "solo performance",
+    "acting reference",
+    "A street Arab"
+  ],
+  "collections": [
+    "earlyfilm"
+  ],
+  "demos": [
+    "pose",
+    "optical-flow"
+  ],
+  "creators": [
+    {
+      "name": "Thomas A. Edison, Inc.",
+      "role": "production"
+    }
+  ],
+  "date": "1898",
+  "source": {
+    "url": "https://www.loc.gov/item/00694377/",
+    "origin": "https://www.loc.gov/item/00694377/",
+    "archive": "Library of Congress",
+    "retrieved": "2026-12-17",
+    "via": null
+  },
+  "rights": {
+    "status": "public-domain",
+    "license": "PD-US-expired",
+    "license_url": "https://commons.wikimedia.org/wiki/Template:PD-US-expired",
+    "credit": "A street Arab (1898), Thomas A. Edison, Inc. via Library of Congress.",
+    "notes": "U.S. public domain based on original publication year. Picture only. No soundtrack rights claimed."
+  },
+  "files": {
+    "media": {
+      "path": "media.mp4",
+      "type": "video/mp4",
+      "bytes": 8432732,
+      "sha256": "014fcfcc5e931e78061bbf2572a70c2bebbd79501adcfe7f29825a3cf9618421",
+      "duration": 18.0,
+      "width": 1024,
+      "height": 768,
+      "fps": 24.0
+    },
+    "proxy": {
+      "path": "proxy.webm",
+      "type": "video/webm",
+      "bytes": 1002775,
+      "sha256": "d47e53182309cce1d550977c92dda99807eff54e07908affb1f47bd81ac5f7ee"
+    },
+    "poster": {
+      "path": "poster.webp",
+      "type": "image/webp",
+      "bytes": 29124,
+      "sha256": "be6ac1e6284dc298c9d81841bd5fdb8fca4df9e8a4dec64198ba0109e3133195",
+      "width": 1024,
+      "height": 768
+    },
+    "thumb": {
+      "path": "thumb.webp",
+      "type": "image/webp",
+      "bytes": 10278,
+      "sha256": "4c764b7753aae9a994c47fd6efccbd128aedc5e9f8b4b5ada9059aa704fba483",
+      "width": 480,
+      "height": 480
+    },
+    "original": {
+      "path": "original.mp4",
+      "type": "video/mp4",
+      "bytes": 8432732,
+      "sha256": "014fcfcc5e931e78061bbf2572a70c2bebbd79501adcfe7f29825a3cf9618421",
+      "kept": true
+    }
+  },
+  "provenance": [
+    {
+      "step": "obtained",
+      "date": "2026-12-17",
+      "sha256": "ab867ab983ad65a2da871a5ebffe64bd7c5aa699a98acca1058a523dbd50be06",
+      "from": "https://tile.loc.gov/storage-services/service/mbrs/ntscrm/00012562/00012562.mp4"
+    },
+    {
+      "step": "derived",
+      "file": "original.mp4",
+      "date": "2026-12-17",
+      "tool": "ffmpeg",
+      "args": "-ss 17 -i input -t 18 -an -c:v libx264 -vf scale=1024:768 -crf 22 -preset fast -pix_fmt yuv420p -movflags +faststart",
+      "sha256": "014fcfcc5e931e78061bbf2572a70c2bebbd79501adcfe7f29825a3cf9618421"
+    },
+    {
+      "step": "derived",
+      "file": "media.mp4",
+      "tool": "copy (web-ready source)",
+      "args": "cp 00694377.mp4 media.mp4",
+      "date": "2026-12-17"
+    },
+    {
+      "step": "derived",
+      "file": "proxy.webm",
+      "tool": "ffmpeg 9.1",
+      "args": "-vf fps=15,scale='min(768,iw)':-2 -c:v libvpx-vp9 -crf 35 -b:v 0 -row-mt 1 -cpu-used 4 -an",
+      "date": "2026-12-17"
+    },
+    {
+      "step": "derived",
+      "file": "poster.webp",
+      "tool": "ffmpeg 9.1 + Pillow",
+      "args": "-ss 1.8 -frames:v 1 -> webp",
+      "date": "2026-12-17"
+    },
+    {
+      "step": "derived",
+      "file": "thumb.webp",
+      "tool": "Pillow",
+      "args": "center-crop 480x480 webp",
+      "date": "2026-12-17"
+    },
+    {
+      "step": "analyzed",
+      "tool": "probe 1.0",
+      "model": "ffprobe+pillow+trimesh",
+      "date": "2026-12-17"
+    }
+  ],
+  "added": "2026-12-17",
+  "updated": "2026-12-17"
+}

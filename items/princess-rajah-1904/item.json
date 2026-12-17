@@ -1,0 +1,155 @@
+{
+  "id": "princess-rajah-1904",
+  "title": "Princess Rajah Dance (1904)",
+  "kind": "video",
+  "status": "published",
+  "summary": "Princess Rajah sweeps her arms across her body and turns beside a chair. The dark skirt obscures the knees.",
+  "description": "Princess Rajah sweeps her arms across her body and turns beside a chair. The dark skirt obscures the knees. Silent picture excerpt from Princess Rajah dance, 22–42 seconds of the archive copy.",
+  "tags": [
+    "solo",
+    "body",
+    "person",
+    "single",
+    "movement",
+    "bw",
+    "silent",
+    "early-film",
+    "archival",
+    "short",
+    "landscape-format",
+    "fullbody",
+    "dance",
+    "gesture"
+  ],
+  "keywords": [
+    "solo performance",
+    "acting reference",
+    "Princess Rajah dance",
+    "Princess Rajah"
+  ],
+  "collections": [
+    "earlyfilm"
+  ],
+  "demos": [
+    "pose",
+    "optical-flow"
+  ],
+  "creators": [
+    {
+      "name": "American Mutoscope and Biograph Company",
+      "role": "production"
+    },
+    {
+      "name": "Princess Rajah",
+      "role": "performer"
+    }
+  ],
+  "date": "1904",
+  "source": {
+    "url": "https://www.loc.gov/item/96520235/",
+    "origin": "https://www.loc.gov/item/96520235/",
+    "archive": "Library of Congress",
+    "retrieved": "2026-12-17",
+    "via": null
+  },
+  "rights": {
+    "status": "public-domain",
+    "license": "PD-US-expired",
+    "license_url": "https://commons.wikimedia.org/wiki/Template:PD-US-expired",
+    "credit": "Princess Rajah dance (1904), American Mutoscope and Biograph Company via Library of Congress.",
+    "notes": "U.S. public domain based on original publication year. Picture only. No soundtrack rights claimed."
+  },
+  "files": {
+    "media": {
+      "path": "media.mp4",
+      "type": "video/mp4",
+      "bytes": 8026029,
+      "sha256": "541c20ff551022ced450b49c7f37e11a3e1d24688ec00b13276d5b2eaeffefbe",
+      "duration": 20.0,
+      "width": 1024,
+      "height": 768,
+      "fps": 24.0
+    },
+    "proxy": {
+      "path": "proxy.webm",
+      "type": "video/webm",
+      "bytes": 1783685,
+      "sha256": "3bbe1967f2246c71303ef266c17292f949f2068f5918bd1f970c142b73bed17e"
+    },
+    "poster": {
+      "path": "poster.webp",
+      "type": "image/webp",
+      "bytes": 51204,
+      "sha256": "4264f17e9928c82c11f32d0ce5a5d14c00d56554f7a2a879d9735aa2bd836fe3",
+      "width": 1024,
+      "height": 768
+    },
+    "thumb": {
+      "path": "thumb.webp",
+      "type": "image/webp",
+      "bytes": 19808,
+      "sha256": "bec1b0bb7048c9a83a918c4823860f433ce4deb9e43f8bbb31efcb606d84c32d",
+      "width": 480,
+      "height": 480
+    },
+    "original": {
+      "path": "original.mp4",
+      "type": "video/mp4",
+      "bytes": 8026029,
+      "sha256": "541c20ff551022ced450b49c7f37e11a3e1d24688ec00b13276d5b2eaeffefbe",
+      "kept": true
+    }
+  },
+  "provenance": [
+    {
+      "step": "obtained",
+      "date": "2026-12-17",
+      "sha256": "f37538ae8606cd0925d0f22999c08b3e846c7a812ad0c19e989cc637ab16ef13",
+      "from": "https://tile.loc.gov/storage-services/service/mbrs/ntscrm/00046339/00046339.mp4"
+    },
+    {
+      "step": "derived",
+      "file": "original.mp4",
+      "date": "2026-12-17",
+      "tool": "ffmpeg",
+      "args": "-ss 22 -i input -t 20 -an -c:v libx264 -vf scale=1024:768 -crf 22 -preset fast -pix_fmt yuv420p -movflags +faststart",
+      "sha256": "541c20ff551022ced450b49c7f37e11a3e1d24688ec00b13276d5b2eaeffefbe"
+    },
+    {
+      "step": "derived",
+      "file": "media.mp4",
+      "tool": "copy (web-ready source)",
+      "args": "cp 96520235.mp4 media.mp4",
+      "date": "2026-12-17"
+    },
+    {
+      "step": "derived",
+      "file": "proxy.webm",
+      "tool": "ffmpeg 9.1",
+      "args": "-vf fps=15,scale='min(768,iw)':-2 -c:v libvpx-vp9 -crf 35 -b:v 0 -row-mt 1 -cpu-used 4 -an",
+      "date": "2026-12-17"
+    },
+    {
+      "step": "derived",
+      "file": "poster.webp",
+      "tool": "ffmpeg 9.1 + Pillow",
+      "args": "-ss 2.0 -frames:v 1 -> webp",
+      "date": "2026-12-17"
+    },
+    {
+      "step": "derived",
+      "file": "thumb.webp",
+      "tool": "Pillow",
+      "args": "center-crop 480x480 webp",
+      "date": "2026-12-17"
+    },
+    {
+      "step": "analyzed",
+      "tool": "probe 1.0",
+      "model": "ffprobe+pillow+trimesh",
+      "date": "2026-12-17"
+    }
+  ],
+  "added": "2026-12-17",
+  "updated": "2026-12-17"
+}

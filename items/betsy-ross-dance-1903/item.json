@@ -1,0 +1,155 @@
+{
+  "id": "betsy-ross-dance-1903",
+  "title": "Betsy Ross Dance (1903)",
+  "kind": "video",
+  "status": "published",
+  "summary": "Little Anita kicks and pivots in a ruffled skirt. Feet approach the bottom edge and the skirt hides the hip line.",
+  "description": "Little Anita kicks and pivots in a ruffled skirt. Feet approach the bottom edge and the skirt hides the hip line. Silent picture excerpt from Betsy Ross dance, 24–44 seconds of the archive copy.",
+  "tags": [
+    "solo",
+    "body",
+    "person",
+    "single",
+    "movement",
+    "bw",
+    "silent",
+    "early-film",
+    "archival",
+    "short",
+    "landscape-format",
+    "fullbody",
+    "dance",
+    "fast"
+  ],
+  "keywords": [
+    "solo performance",
+    "acting reference",
+    "Betsy Ross dance",
+    "Little Anita"
+  ],
+  "collections": [
+    "earlyfilm"
+  ],
+  "demos": [
+    "pose",
+    "optical-flow"
+  ],
+  "creators": [
+    {
+      "name": "American Mutoscope and Biograph Company",
+      "role": "production"
+    },
+    {
+      "name": "Little Anita",
+      "role": "performer"
+    }
+  ],
+  "date": "1903",
+  "source": {
+    "url": "https://www.loc.gov/item/96520345/",
+    "origin": "https://www.loc.gov/item/96520345/",
+    "archive": "Library of Congress",
+    "retrieved": "2026-12-17",
+    "via": null
+  },
+  "rights": {
+    "status": "public-domain",
+    "license": "PD-US-expired",
+    "license_url": "https://commons.wikimedia.org/wiki/Template:PD-US-expired",
+    "credit": "Betsy Ross dance (1903), American Mutoscope and Biograph Company via Library of Congress.",
+    "notes": "U.S. public domain based on original publication year. Picture only. No soundtrack rights claimed."
+  },
+  "files": {
+    "media": {
+      "path": "media.mp4",
+      "type": "video/mp4",
+      "bytes": 10543770,
+      "sha256": "a78353e1fe8d2f6774b700044788b2af6084b1f2911ee52b288c72ce98e90350",
+      "duration": 20.0,
+      "width": 1024,
+      "height": 768,
+      "fps": 24.0
+    },
+    "proxy": {
+      "path": "proxy.webm",
+      "type": "video/webm",
+      "bytes": 1919379,
+      "sha256": "0a78469f8e12bdd1f01d68bc0a09d47667d8771c90341c25c8d382cb5728a72b"
+    },
+    "poster": {
+      "path": "poster.webp",
+      "type": "image/webp",
+      "bytes": 48962,
+      "sha256": "9986bf855598b9974b7bb44f42adcd39463b88d862822de3f0399a44b68ab5b1",
+      "width": 1024,
+      "height": 768
+    },
+    "thumb": {
+      "path": "thumb.webp",
+      "type": "image/webp",
+      "bytes": 19148,
+      "sha256": "18aa6252807cc1f9f6296adc1bc7a7e387461cecef9c57b346fcb20e49d0ae42",
+      "width": 480,
+      "height": 480
+    },
+    "original": {
+      "path": "original.mp4",
+      "type": "video/mp4",
+      "bytes": 10543770,
+      "sha256": "a78353e1fe8d2f6774b700044788b2af6084b1f2911ee52b288c72ce98e90350",
+      "kept": true
+    }
+  },
+  "provenance": [
+    {
+      "step": "obtained",
+      "date": "2026-12-17",
+      "sha256": "bfa6420b2057b3765da48d919348df42b64f493a4111cdec86af90bc4b62bdaf",
+      "from": "https://tile.loc.gov/storage-services/service/mbrs/ntscrm/00046280/00046280.mp4"
+    },
+    {
+      "step": "derived",
+      "file": "original.mp4",
+      "date": "2026-12-17",
+      "tool": "ffmpeg",
+      "args": "-ss 24 -i input -t 20 -an -c:v libx264 -vf scale=1024:768 -crf 22 -preset fast -pix_fmt yuv420p -movflags +faststart",
+      "sha256": "a78353e1fe8d2f6774b700044788b2af6084b1f2911ee52b288c72ce98e90350"
+    },
+    {
+      "step": "derived",
+      "file": "media.mp4",
+      "tool": "copy (web-ready source)",
+      "args": "cp 96520345.mp4 media.mp4",
+      "date": "2026-12-17"
+    },
+    {
+      "step": "derived",
+      "file": "proxy.webm",
+      "tool": "ffmpeg 9.1",
+      "args": "-vf fps=15,scale='min(768,iw)':-2 -c:v libvpx-vp9 -crf 35 -b:v 0 -row-mt 1 -cpu-used 4 -an",
+      "date": "2026-12-17"
+    },
+    {
+      "step": "derived",
+      "file": "poster.webp",
+      "tool": "ffmpeg 9.1 + Pillow",
+      "args": "-ss 2.0 -frames:v 1 -> webp",
+      "date": "2026-12-17"
+    },
+    {
+      "step": "derived",
+      "file": "thumb.webp",
+      "tool": "Pillow",
+      "args": "center-crop 480x480 webp",
+      "date": "2026-12-17"
+    },
+    {
+      "step": "analyzed",
+      "tool": "probe 1.0",
+      "model": "ffprobe+pillow+trimesh",
+      "date": "2026-12-17"
+    }
+  ],
+  "added": "2026-12-17",
+  "updated": "2026-12-17"
+}

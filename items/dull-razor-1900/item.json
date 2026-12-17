@@ -1,0 +1,152 @@
+{
+  "id": "dull-razor-1900",
+  "title": "A Dull Razor (1900)",
+  "kind": "video",
+  "status": "published",
+  "summary": "An exasperated shaver grimaces and pulls his cheek taut. Watch the hand crossing the jaw and the rapid changes of expression.",
+  "description": "An exasperated shaver grimaces and pulls his cheek taut. Watch the hand crossing the jaw and the rapid changes of expression. Silent picture excerpt from A dull razor, 18–38 seconds of the archive copy.",
+  "tags": [
+    "solo",
+    "person",
+    "single",
+    "movement",
+    "bw",
+    "silent",
+    "early-film",
+    "archival",
+    "short",
+    "landscape-format",
+    "face",
+    "hands",
+    "upper-body",
+    "gesture",
+    "work"
+  ],
+  "keywords": [
+    "solo performance",
+    "acting reference",
+    "A dull razor"
+  ],
+  "collections": [
+    "earlyfilm"
+  ],
+  "demos": [
+    "hands",
+    "face-expression",
+    "face-mesh"
+  ],
+  "creators": [
+    {
+      "name": "Thomas A. Edison, Inc.",
+      "role": "production"
+    }
+  ],
+  "date": "1900",
+  "source": {
+    "url": "https://www.loc.gov/item/00694191/",
+    "origin": "https://www.loc.gov/item/00694191/",
+    "archive": "Library of Congress",
+    "retrieved": "2026-12-17",
+    "via": null
+  },
+  "rights": {
+    "status": "public-domain",
+    "license": "PD-US-expired",
+    "license_url": "https://commons.wikimedia.org/wiki/Template:PD-US-expired",
+    "credit": "A dull razor (1900), Thomas A. Edison, Inc. via Library of Congress.",
+    "notes": "U.S. public domain based on original publication year. Picture only. No soundtrack rights claimed."
+  },
+  "files": {
+    "media": {
+      "path": "media.mp4",
+      "type": "video/mp4",
+      "bytes": 13033432,
+      "sha256": "e2472836a9c85d83d8a158b1e086f8cb604f27a5c0c3a38c3c28f76cf62190a5",
+      "duration": 20.0,
+      "width": 1024,
+      "height": 768,
+      "fps": 24.0
+    },
+    "proxy": {
+      "path": "proxy.webm",
+      "type": "video/webm",
+      "bytes": 3942491,
+      "sha256": "fdcabb4ca23a5686e125157f3650f5db8aa06bcfd72bea9b89b08ecf0dcdc793"
+    },
+    "poster": {
+      "path": "poster.webp",
+      "type": "image/webp",
+      "bytes": 65116,
+      "sha256": "b1d596e503958d1b09f648ed8cdf6523e820cc494a013aed972ad2ed5dd1a032",
+      "width": 1024,
+      "height": 768
+    },
+    "thumb": {
+      "path": "thumb.webp",
+      "type": "image/webp",
+      "bytes": 25930,
+      "sha256": "ab9c89ff7e67802a628c8fdb86b0067d50bd07b417c3c4592d0361a57bcc1894",
+      "width": 480,
+      "height": 480
+    },
+    "original": {
+      "path": "original.mp4",
+      "type": "video/mp4",
+      "bytes": 13033432,
+      "sha256": "e2472836a9c85d83d8a158b1e086f8cb604f27a5c0c3a38c3c28f76cf62190a5",
+      "kept": true
+    }
+  },
+  "provenance": [
+    {
+      "step": "obtained",
+      "date": "2026-12-17",
+      "sha256": "41d4202c5103ddf8377dfd32a7b494ddfbf1342837f3fbd2cb5ae1d15baa6ae9",
+      "from": "https://tile.loc.gov/storage-services/service/mbrs/ntscrm/01202843/01202843.mp4"
+    },
+    {
+      "step": "derived",
+      "file": "original.mp4",
+      "date": "2026-12-17",
+      "tool": "ffmpeg",
+      "args": "-ss 18 -i input -t 20 -an -c:v libx264 -vf scale=1024:768 -crf 22 -preset fast -pix_fmt yuv420p -movflags +faststart",
+      "sha256": "e2472836a9c85d83d8a158b1e086f8cb604f27a5c0c3a38c3c28f76cf62190a5"
+    },
+    {
+      "step": "derived",
+      "file": "media.mp4",
+      "tool": "copy (web-ready source)",
+      "args": "cp 00694191.mp4 media.mp4",
+      "date": "2026-12-17"
+    },
+    {
+      "step": "derived",
+      "file": "proxy.webm",
+      "tool": "ffmpeg 9.1",
+      "args": "-vf fps=15,scale='min(768,iw)':-2 -c:v libvpx-vp9 -crf 35 -b:v 0 -row-mt 1 -cpu-used 4 -an",
+      "date": "2026-12-17"
+    },
+    {
+      "step": "derived",
+      "file": "poster.webp",
+      "tool": "ffmpeg 9.1 + Pillow",
+      "args": "-ss 2.0 -frames:v 1 -> webp",
+      "date": "2026-12-17"
+    },
+    {
+      "step": "derived",
+      "file": "thumb.webp",
+      "tool": "Pillow",
+      "args": "center-crop 480x480 webp",
+      "date": "2026-12-17"
+    },
+    {
+      "step": "analyzed",
+      "tool": "probe 1.0",
+      "model": "ffprobe+pillow+trimesh",
+      "date": "2026-12-17"
+    }
+  ],
+  "added": "2026-12-17",
+  "updated": "2026-12-17"
+}

@@ -26,6 +26,14 @@
         "crowd": "Large crowd or ensemble"
       }
     },
+    "performance": {
+      "label": "Performance",
+      "kinds": ["video", "animation"],
+      "tags": {
+        "solo": "A single featured performer",
+        "body": "Whole-body acting, dance or athletic movement"
+      }
+    },
     "framing": {
       "label": "Framing",
       "kinds": ["video", "animation", "image", "model"],

@@ -1,0 +1,153 @@
+{
+  "id": "big-swallow-1901",
+  "title": "The Big Swallow (1901)",
+  "kind": "video",
+  "status": "published",
+  "summary": "The speaker gestures, advances and fills the frame with his mouth. Follow the transition from upper body to an extreme facial crop.",
+  "description": "The speaker gestures, advances and fills the frame with his mouth. Follow the transition from upper body to an extreme facial crop. Silent picture excerpt from The Big Swallow, 23–39 seconds of the archive copy.",
+  "tags": [
+    "solo",
+    "person",
+    "single",
+    "movement",
+    "bw",
+    "silent",
+    "early-film",
+    "archival",
+    "short",
+    "landscape-format",
+    "face",
+    "hands",
+    "upper-body",
+    "gesture",
+    "closeup",
+    "talk"
+  ],
+  "keywords": [
+    "solo performance",
+    "acting reference",
+    "The Big Swallow"
+  ],
+  "collections": [
+    "earlyfilm"
+  ],
+  "demos": [
+    "hands",
+    "face-expression",
+    "face-mesh"
+  ],
+  "creators": [
+    {
+      "name": "James Williamson",
+      "role": "director"
+    }
+  ],
+  "date": "1901",
+  "source": {
+    "url": "https://commons.wikimedia.org/wiki/File:The_Big_Swallow_(1901).ogv",
+    "origin": "https://commons.wikimedia.org/wiki/File:The_Big_Swallow_(1901).ogv",
+    "archive": "Wikimedia Commons",
+    "retrieved": "2026-12-17",
+    "via": null
+  },
+  "rights": {
+    "status": "public-domain",
+    "license": "PD-US-expired",
+    "license_url": "https://commons.wikimedia.org/wiki/Template:PD-US-expired",
+    "credit": "The Big Swallow (1901), James Williamson via Wikimedia Commons.",
+    "notes": "U.S. public domain based on original publication year. Picture only. No soundtrack rights claimed."
+  },
+  "files": {
+    "media": {
+      "path": "media.mp4",
+      "type": "video/mp4",
+      "bytes": 1787117,
+      "sha256": "6f8c71737a014be4f024eb232a53a0757c69d412e0828e488610ec9889991286",
+      "duration": 16.019,
+      "width": 480,
+      "height": 360,
+      "fps": 24.97
+    },
+    "proxy": {
+      "path": "proxy.webm",
+      "type": "video/webm",
+      "bytes": 685256,
+      "sha256": "086f8202770cbb0ba9786ec2ba4788239d4ad540e49a66ecba6ae2dc9fa00c8b"
+    },
+    "poster": {
+      "path": "poster.webp",
+      "type": "image/webp",
+      "bytes": 8188,
+      "sha256": "a386e3723518a40e42a955e92f665236206667cd238ff2cda75dec47ddfd870f",
+      "width": 480,
+      "height": 360
+    },
+    "thumb": {
+      "path": "thumb.webp",
+      "type": "image/webp",
+      "bytes": 9038,
+      "sha256": "3231502640b5f686d437536097ce5594784f028e3669e53154cfdbf5e043750d",
+      "width": 480,
+      "height": 480
+    },
+    "original": {
+      "path": "original.mp4",
+      "type": "video/mp4",
+      "bytes": 1787117,
+      "sha256": "6f8c71737a014be4f024eb232a53a0757c69d412e0828e488610ec9889991286",
+      "kept": true
+    }
+  },
+  "provenance": [
+    {
+      "step": "obtained",
+      "date": "2026-12-17",
+      "sha256": "d4a59cfc993acc899a3db98e4c411d29d70bcde4444a11f528f68a509c613ad2",
+      "from": "https://upload.wikimedia.org/wikipedia/commons/a/af/The_Big_Swallow_%281901%29.ogv"
+    },
+    {
+      "step": "derived",
+      "file": "original.mp4",
+      "date": "2026-12-17",
+      "tool": "ffmpeg",
+      "args": "-ss 23 -i input -t 16 -an -c:v libx264 -crf 19 -preset fast -pix_fmt yuv420p -movflags +faststart",
+      "sha256": "6f8c71737a014be4f024eb232a53a0757c69d412e0828e488610ec9889991286"
+    },
+    {
+      "step": "derived",
+      "file": "media.mp4",
+      "tool": "copy (web-ready source)",
+      "args": "cp big.mp4 media.mp4",
+      "date": "2026-12-17"
+    },
+    {
+      "step": "derived",
+      "file": "proxy.webm",
+      "tool": "ffmpeg 9.1",
+      "args": "-vf fps=15,scale='min(768,iw)':-2 -c:v libvpx-vp9 -crf 35 -b:v 0 -row-mt 1 -cpu-used 4 -an",
+      "date": "2026-12-17"
+    },
+    {
+      "step": "derived",
+      "file": "poster.webp",
+      "tool": "ffmpeg 9.1 + Pillow",
+      "args": "-ss 1.6 -frames:v 1 -> webp",
+      "date": "2026-12-17"
+    },
+    {
+      "step": "derived",
+      "file": "thumb.webp",
+      "tool": "Pillow",
+      "args": "center-crop 480x480 webp",
+      "date": "2026-12-17"
+    },
+    {
+      "step": "analyzed",
+      "tool": "probe 1.0",
+      "model": "ffprobe+pillow+trimesh",
+      "date": "2026-12-17"
+    }
+  ],
+  "added": "2026-12-17",
+  "updated": "2026-12-17"
+}

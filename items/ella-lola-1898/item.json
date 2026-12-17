@@ -1,0 +1,156 @@
+{
+  "id": "ella-lola-1898",
+  "title": "Turkish Dance, Ella Lola (1898)",
+  "kind": "video",
+  "status": "published",
+  "summary": "Ella Lola alternates turns and raised arm gestures. Watch how the wrists change direction as the torso turns.",
+  "description": "Ella Lola alternates turns and raised arm gestures. Watch how the wrists change direction as the torso turns. Silent picture excerpt from Turkish dance, Ella Lola, 17–37 seconds of the archive copy.",
+  "tags": [
+    "solo",
+    "body",
+    "person",
+    "single",
+    "movement",
+    "bw",
+    "silent",
+    "early-film",
+    "archival",
+    "short",
+    "landscape-format",
+    "fullbody",
+    "dance",
+    "arms-raised",
+    "gesture"
+  ],
+  "keywords": [
+    "solo performance",
+    "acting reference",
+    "Turkish dance, Ella Lola",
+    "Ella Lola"
+  ],
+  "collections": [
+    "earlyfilm"
+  ],
+  "demos": [
+    "pose",
+    "optical-flow"
+  ],
+  "creators": [
+    {
+      "name": "Thomas A. Edison, Inc.",
+      "role": "production"
+    },
+    {
+      "name": "Ella Lola",
+      "role": "performer"
+    }
+  ],
+  "date": "1898",
+  "source": {
+    "url": "https://www.loc.gov/item/96509503/",
+    "origin": "https://www.loc.gov/item/96509503/",
+    "archive": "Library of Congress",
+    "retrieved": "2026-12-17",
+    "via": null
+  },
+  "rights": {
+    "status": "public-domain",
+    "license": "PD-US-expired",
+    "license_url": "https://commons.wikimedia.org/wiki/Template:PD-US-expired",
+    "credit": "Turkish dance, Ella Lola (1898), Thomas A. Edison, Inc. via Library of Congress.",
+    "notes": "U.S. public domain based on original publication year. Picture only. No soundtrack rights claimed."
+  },
+  "files": {
+    "media": {
+      "path": "media.mp4",
+      "type": "video/mp4",
+      "bytes": 8475191,
+      "sha256": "45413d16ad2e8844e4598b80de55ed3e4b482daea206376adcff5c566258f6cf",
+      "duration": 20.0,
+      "width": 1024,
+      "height": 768,
+      "fps": 24.0
+    },
+    "proxy": {
+      "path": "proxy.webm",
+      "type": "video/webm",
+      "bytes": 1628279,
+      "sha256": "66c2e5fffe5b92e4cc5657a6d2985e8d72cb95ac3053ebec533c9331d5cb3ab1"
+    },
+    "poster": {
+      "path": "poster.webp",
+      "type": "image/webp",
+      "bytes": 26224,
+      "sha256": "f5de53adf06967f5d4eb017fabc5c05325b4866a2b0da2fbdffbd438c3b0a8d2",
+      "width": 1024,
+      "height": 768
+    },
+    "thumb": {
+      "path": "thumb.webp",
+      "type": "image/webp",
+      "bytes": 11340,
+      "sha256": "27df966094688a7457ffa3c2cd11cfdcd295670e98f547afd67a19af95d50d60",
+      "width": 480,
+      "height": 480
+    },
+    "original": {
+      "path": "original.mp4",
+      "type": "video/mp4",
+      "bytes": 8475191,
+      "sha256": "45413d16ad2e8844e4598b80de55ed3e4b482daea206376adcff5c566258f6cf",
+      "kept": true
+    }
+  },
+  "provenance": [
+    {
+      "step": "obtained",
+      "date": "2026-12-17",
+      "sha256": "f8c25f782835663e7bf6897c9ca480cc322c3a8cad524b4433121e7a063f4fb4",
+      "from": "https://tile.loc.gov/storage-services/service/mbrs/ntscrm/00046355/00046355.mp4"
+    },
+    {
+      "step": "derived",
+      "file": "original.mp4",
+      "date": "2026-12-17",
+      "tool": "ffmpeg",
+      "args": "-ss 17 -i input -t 20 -an -c:v libx264 -vf scale=1024:768 -crf 22 -preset fast -pix_fmt yuv420p -movflags +faststart",
+      "sha256": "45413d16ad2e8844e4598b80de55ed3e4b482daea206376adcff5c566258f6cf"
+    },
+    {
+      "step": "derived",
+      "file": "media.mp4",
+      "tool": "copy (web-ready source)",
+      "args": "cp 96509503.mp4 media.mp4",
+      "date": "2026-12-17"
+    },
+    {
+      "step": "derived",
+      "file": "proxy.webm",
+      "tool": "ffmpeg 9.1",
+      "args": "-vf fps=15,scale='min(768,iw)':-2 -c:v libvpx-vp9 -crf 35 -b:v 0 -row-mt 1 -cpu-used 4 -an",
+      "date": "2026-12-17"
+    },
+    {
+      "step": "derived",
+      "file": "poster.webp",
+      "tool": "ffmpeg 9.1 + Pillow",
+      "args": "-ss 2.0 -frames:v 1 -> webp",
+      "date": "2026-12-17"
+    },
+    {
+      "step": "derived",
+      "file": "thumb.webp",
+      "tool": "Pillow",
+      "args": "center-crop 480x480 webp",
+      "date": "2026-12-17"
+    },
+    {
+      "step": "analyzed",
+      "tool": "probe 1.0",
+      "model": "ffprobe+pillow+trimesh",
+      "date": "2026-12-17"
+    }
+  ],
+  "added": "2026-12-17",
+  "updated": "2026-12-17"
+}

@@ -1,0 +1,154 @@
+{
+  "id": "bicycle-trick-riding-1899",
+  "title": "Bicycle Trick Riding, No. 2 (1899)",
+  "kind": "video",
+  "status": "published",
+  "summary": "A cyclist dismounts, remounts and balances through a turn. The bicycle intermittently hides the legs.",
+  "description": "A cyclist dismounts, remounts and balances through a turn. The bicycle intermittently hides the legs. Silent picture excerpt from Bicycle trick riding, no. 2, 15–37 seconds of the archive copy.",
+  "tags": [
+    "solo",
+    "body",
+    "person",
+    "single",
+    "movement",
+    "bw",
+    "silent",
+    "early-film",
+    "archival",
+    "short",
+    "landscape-format",
+    "fullbody",
+    "sport"
+  ],
+  "keywords": [
+    "solo performance",
+    "acting reference",
+    "Bicycle trick riding, no. 2",
+    "Eugene A. Neidert"
+  ],
+  "collections": [
+    "earlyfilm"
+  ],
+  "demos": [
+    "pose",
+    "optical-flow"
+  ],
+  "creators": [
+    {
+      "name": "Thomas A. Edison, Inc.",
+      "role": "production"
+    },
+    {
+      "name": "Eugene A. Neidert",
+      "role": "performer"
+    }
+  ],
+  "date": "1899",
+  "source": {
+    "url": "https://www.loc.gov/item/96515569/",
+    "origin": "https://www.loc.gov/item/96515569/",
+    "archive": "Library of Congress",
+    "retrieved": "2026-12-17",
+    "via": null
+  },
+  "rights": {
+    "status": "public-domain",
+    "license": "PD-US-expired",
+    "license_url": "https://commons.wikimedia.org/wiki/Template:PD-US-expired",
+    "credit": "Bicycle trick riding, no. 2 (1899), Thomas A. Edison, Inc. via Library of Congress.",
+    "notes": "U.S. public domain based on original publication year. Picture only. No soundtrack rights claimed."
+  },
+  "files": {
+    "media": {
+      "path": "media.mp4",
+      "type": "video/mp4",
+      "bytes": 4887723,
+      "sha256": "8c88bc32916f5080d3398fa51c169d5f1809c72fa52f4e6ad6b8d1d03b7242a7",
+      "duration": 22.0,
+      "width": 1024,
+      "height": 768,
+      "fps": 24.0
+    },
+    "proxy": {
+      "path": "proxy.webm",
+      "type": "video/webm",
+      "bytes": 753900,
+      "sha256": "38532c4c7d0019fdd7fc0a717626f3dfde1eb55eaaa1e64c284123ffe0c064c2"
+    },
+    "poster": {
+      "path": "poster.webp",
+      "type": "image/webp",
+      "bytes": 17172,
+      "sha256": "010b54ec9da627f36b209b861a75b7fa40d13f2d74ae3a6ce771d3cd138b52f7",
+      "width": 1024,
+      "height": 768
+    },
+    "thumb": {
+      "path": "thumb.webp",
+      "type": "image/webp",
+      "bytes": 6582,
+      "sha256": "99dfdf3db86b754abd0fb005e2c3183af7e6675b385d5093c774d3453d280fde",
+      "width": 480,
+      "height": 480
+    },
+    "original": {
+      "path": "original.mp4",
+      "type": "video/mp4",
+      "bytes": 4887723,
+      "sha256": "8c88bc32916f5080d3398fa51c169d5f1809c72fa52f4e6ad6b8d1d03b7242a7",
+      "kept": true
+    }
+  },
+  "provenance": [
+    {
+      "step": "obtained",
+      "date": "2026-12-17",
+      "sha256": "04b396b49b648451ede1569ece2085cfadb4599c8fa523541e7540511107d7ab",
+      "from": "https://tile.loc.gov/storage-services/service/mbrs/ntscrm/00046281/00046281.mp4"
+    },
+    {
+      "step": "derived",
+      "file": "original.mp4",
+      "date": "2026-12-17",
+      "tool": "ffmpeg",
+      "args": "-ss 15 -i input -t 22 -an -c:v libx264 -vf scale=1024:768 -crf 22 -preset fast -pix_fmt yuv420p -movflags +faststart",
+      "sha256": "8c88bc32916f5080d3398fa51c169d5f1809c72fa52f4e6ad6b8d1d03b7242a7"
+    },
+    {
+      "step": "derived",
+      "file": "media.mp4",
+      "tool": "copy (web-ready source)",
+      "args": "cp 96515569.mp4 media.mp4",
+      "date": "2026-12-17"
+    },
+    {
+      "step": "derived",
+      "file": "proxy.webm",
+      "tool": "ffmpeg 9.1",
+      "args": "-vf fps=15,scale='min(768,iw)':-2 -c:v libvpx-vp9 -crf 35 -b:v 0 -row-mt 1 -cpu-used 4 -an",
+      "date": "2026-12-17"
+    },
+    {
+      "step": "derived",
+      "file": "poster.webp",
+      "tool": "ffmpeg 9.1 + Pillow",
+      "args": "-ss 2.2 -frames:v 1 -> webp",
+      "date": "2026-12-17"
+    },
+    {
+      "step": "derived",
+      "file": "thumb.webp",
+      "tool": "Pillow",
+      "args": "center-crop 480x480 webp",
+      "date": "2026-12-17"
+    },
+    {
+      "step": "analyzed",
+      "tool": "probe 1.0",
+      "model": "ffprobe+pillow+trimesh",
+      "date": "2026-12-17"
+    }
+  ],
+  "added": "2026-12-17",
+  "updated": "2026-12-17"
+}
