@@ -10,6 +10,8 @@
         "vehicle": "Car, train, aircraft, boat, or machine in motion",
         "landscape": "Natural outdoor scenery or terrain",
         "cityscape": "Urban street, buildings, or exterior architecture",
+        "pratt": "Pratt Institute spaces and related media",
+        "gallery": "Gallery or exhibition space",
         "interior": "Indoor room, gallery, studio, or stage",
         "abstract": "Non-figurative geometry, signal, or visual study",
         "text-content": "Prominent typography, signage, or score notation",

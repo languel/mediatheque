@@ -1,0 +1,107 @@
+{
+  "id": "dda-spatial",
+  "title": "DDA-Spatial",
+  "kind": "model",
+  "status": "published",
+  "summary": "Approximate model of the Spatial Computing space at Pratt Institute with a concrete floor.",
+  "description": "Approximate model of the Spatial Computing space at Pratt Institute with a concrete floor. The room measures approximately 8.78 × 6.48 m with a 3.34 m ceiling. The model includes the overhead pipe grid and ventilation duct. Confirm rigging locations on site.",
+  "tags": [
+    "pratt",
+    "gallery"
+  ],
+  "keywords": [
+    "Pratt Institute",
+    "architecture",
+    "interior",
+    "GLB",
+    "installation planning"
+  ],
+  "collections": [
+    "spatial"
+  ],
+  "demos": [
+    "3d-viewer"
+  ],
+  "creators": [],
+  "date": null,
+  "source": {
+    "url": "https://languel.github.io/mediatheque/items/dda-spatial/media.glb",
+    "origin": null,
+    "archive": "Mediathèque",
+    "retrieved": "2026-12-18",
+    "via": null
+  },
+  "rights": {
+    "status": "public-domain",
+    "license": "CC0-1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit": "DDA-Spatial (approximate 3D model). CC0 1.0.",
+    "notes": ""
+  },
+  "files": {
+    "media": {
+      "path": "media.glb",
+      "type": "model/gltf-binary",
+      "bytes": 7623608,
+      "sha256": "ed44b3db7a8c2e449486f2155f2ca3bc2bb959ab31912f30c8834bb98a27c17a"
+    },
+    "original": {
+      "path": "original.glb",
+      "type": "model/gltf-binary",
+      "bytes": 7623608,
+      "sha256": "ed44b3db7a8c2e449486f2155f2ca3bc2bb959ab31912f30c8834bb98a27c17a",
+      "kept": true
+    },
+    "poster": {
+      "path": "poster.webp",
+      "type": "image/webp",
+      "bytes": 32218,
+      "sha256": "7348ea1421e3c79f897d8307d4feb026940044ff46e9205eb383cbaecb5e0a2c",
+      "width": 960,
+      "height": 640
+    },
+    "thumb": {
+      "path": "thumb.webp",
+      "type": "image/webp",
+      "bytes": 10928,
+      "sha256": "3d13bccfd7c9a922b71417e952ede28c17a8fc82e717f5066ce042af5ca483b2",
+      "width": 480,
+      "height": 320
+    }
+  },
+  "provenance": [
+    {
+      "step": "obtained",
+      "from": "dda-spatial.glb",
+      "date": "2026-12-18",
+      "sha256": "ed44b3db7a8c2e449486f2155f2ca3bc2bb959ab31912f30c8834bb98a27c17a"
+    },
+    {
+      "step": "derived",
+      "file": "media.glb",
+      "tool": "copy",
+      "args": "cp dda-spatial.glb media.glb",
+      "date": "2026-12-18"
+    },
+    {
+      "step": "analyzed",
+      "tool": "probe 1.0",
+      "model": "ffprobe+pillow+trimesh",
+      "date": "2026-12-18"
+    },
+    {
+      "step": "analyzed",
+      "tool": "render 1.1",
+      "model": "software-zbuffer+splat+svg+sdf",
+      "date": "2026-12-18"
+    }
+  ],
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "triangles": 9248,
+  "bbox": [
+    6.48,
+    3.34,
+    8.78
+  ]
+}

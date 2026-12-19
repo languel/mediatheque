@@ -1,0 +1,107 @@
+{
+  "id": "dda-gallery",
+  "title": "DDA-Gallery",
+  "kind": "model",
+  "status": "published",
+  "summary": "Approximate model of the DDA Gallery at Pratt Institute with a concrete floor.",
+  "description": "Approximate model of the DDA Gallery at Pratt Institute with a concrete floor. The gallery is approximately 8.06 m deep. It widens from 7.39 m at the lobby to 9.47 m at the street windows, including the side recesses. The 2.66 m ceiling rises to 3.44 m at the windows.",
+  "tags": [
+    "pratt",
+    "gallery"
+  ],
+  "keywords": [
+    "Pratt Institute",
+    "architecture",
+    "interior",
+    "GLB",
+    "installation planning"
+  ],
+  "collections": [
+    "spatial"
+  ],
+  "demos": [
+    "3d-viewer"
+  ],
+  "creators": [],
+  "date": null,
+  "source": {
+    "url": "https://languel.github.io/mediatheque/items/dda-gallery/media.glb",
+    "origin": null,
+    "archive": "Mediathèque",
+    "retrieved": "2026-12-18",
+    "via": null
+  },
+  "rights": {
+    "status": "public-domain",
+    "license": "CC0-1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit": "DDA-Gallery (approximate 3D model). CC0 1.0.",
+    "notes": ""
+  },
+  "files": {
+    "media": {
+      "path": "media.glb",
+      "type": "model/gltf-binary",
+      "bytes": 4281900,
+      "sha256": "6243b4a132eef3b57d5755e554b55e15fd00d4d702afaac7d370857fa8aeb885"
+    },
+    "original": {
+      "path": "original.glb",
+      "type": "model/gltf-binary",
+      "bytes": 4281900,
+      "sha256": "6243b4a132eef3b57d5755e554b55e15fd00d4d702afaac7d370857fa8aeb885",
+      "kept": true
+    },
+    "poster": {
+      "path": "poster.webp",
+      "type": "image/webp",
+      "bytes": 22282,
+      "sha256": "016ba7b1091cbca376cfdf90146c558a92fada2e3c06a76b9374b81417846b67",
+      "width": 960,
+      "height": 640
+    },
+    "thumb": {
+      "path": "thumb.webp",
+      "type": "image/webp",
+      "bytes": 6526,
+      "sha256": "dbea825388a764d4d07ab4a41ece8d81ce9a3f2ad8cabea0fc08847acc219a8c",
+      "width": 480,
+      "height": 320
+    }
+  },
+  "provenance": [
+    {
+      "step": "obtained",
+      "from": "dda-gallery.glb",
+      "date": "2026-12-18",
+      "sha256": "6243b4a132eef3b57d5755e554b55e15fd00d4d702afaac7d370857fa8aeb885"
+    },
+    {
+      "step": "derived",
+      "file": "media.glb",
+      "tool": "copy",
+      "args": "cp dda-gallery.glb media.glb",
+      "date": "2026-12-18"
+    },
+    {
+      "step": "analyzed",
+      "tool": "probe 1.0",
+      "model": "ffprobe+pillow+trimesh",
+      "date": "2026-12-18"
+    },
+    {
+      "step": "analyzed",
+      "tool": "render 1.1",
+      "model": "software-zbuffer+splat+svg+sdf",
+      "date": "2026-12-18"
+    }
+  ],
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "triangles": 1232,
+  "bbox": [
+    8.07,
+    3.44,
+    9.47
+  ]
+}

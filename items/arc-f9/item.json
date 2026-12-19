@@ -1,0 +1,107 @@
+{
+  "id": "arc-f9",
+  "title": "ARC-F9",
+  "kind": "model",
+  "status": "published",
+  "summary": "Approximate model of the ARC F9 projection room at Pratt Institute with a white floor.",
+  "description": "Approximate model of the ARC F9 projection room at Pratt Institute with a white floor. The room measures approximately 8.13 × 6.71 m with a 2.63 m ceiling. The model includes a ceiling-mounted projector for projection studies.",
+  "tags": [
+    "pratt",
+    "gallery"
+  ],
+  "keywords": [
+    "Pratt Institute",
+    "architecture",
+    "interior",
+    "GLB",
+    "installation planning"
+  ],
+  "collections": [
+    "spatial"
+  ],
+  "demos": [
+    "3d-viewer"
+  ],
+  "creators": [],
+  "date": null,
+  "source": {
+    "url": "https://languel.github.io/mediatheque/items/arc-f9/media.glb",
+    "origin": null,
+    "archive": "Mediathèque",
+    "retrieved": "2026-12-18",
+    "via": null
+  },
+  "rights": {
+    "status": "public-domain",
+    "license": "CC0-1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit": "ARC-F9 (approximate 3D model). CC0 1.0.",
+    "notes": ""
+  },
+  "files": {
+    "media": {
+      "path": "media.glb",
+      "type": "model/gltf-binary",
+      "bytes": 881620,
+      "sha256": "196fab85f580dc8645d1eae5ee5a5a61a55073acd1b8837925fb2550d6ec76af"
+    },
+    "original": {
+      "path": "original.glb",
+      "type": "model/gltf-binary",
+      "bytes": 881620,
+      "sha256": "196fab85f580dc8645d1eae5ee5a5a61a55073acd1b8837925fb2550d6ec76af",
+      "kept": true
+    },
+    "poster": {
+      "path": "poster.webp",
+      "type": "image/webp",
+      "bytes": 11090,
+      "sha256": "d73d205816f603b5211f703ce90c168d47386e27cd34bf6ca44b90afe027ae8f",
+      "width": 960,
+      "height": 600
+    },
+    "thumb": {
+      "path": "thumb.webp",
+      "type": "image/webp",
+      "bytes": 4548,
+      "sha256": "123e8a678bf6c5158761e1722ee489a95eb4df693ee24742a29963ed141d4b1c",
+      "width": 480,
+      "height": 300
+    }
+  },
+  "provenance": [
+    {
+      "step": "obtained",
+      "from": "arc-f9.glb",
+      "date": "2026-12-18",
+      "sha256": "196fab85f580dc8645d1eae5ee5a5a61a55073acd1b8837925fb2550d6ec76af"
+    },
+    {
+      "step": "derived",
+      "file": "media.glb",
+      "tool": "copy",
+      "args": "cp arc-f9.glb media.glb",
+      "date": "2026-12-18"
+    },
+    {
+      "step": "analyzed",
+      "tool": "probe 1.0",
+      "model": "ffprobe+pillow+trimesh",
+      "date": "2026-12-18"
+    },
+    {
+      "step": "analyzed",
+      "tool": "render 1.1",
+      "model": "software-zbuffer+splat+svg+sdf",
+      "date": "2026-12-18"
+    }
+  ],
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "triangles": 23644,
+  "bbox": [
+    6.713,
+    2.63,
+    8.129
+  ]
+}

@@ -559,6 +559,62 @@
     "added": "2026-10-18"
   },
   {
+    "id": "arc-f9",
+    "type": "item",
+    "title": "ARC-F9",
+    "kind": "model",
+    "status": "published",
+    "summary": "Approximate model of the ARC F9 projection room at Pratt Institute with a white floor.",
+    "tags": [
+      "pratt",
+      "gallery"
+    ],
+    "keywords": [
+      "Pratt Institute",
+      "architecture",
+      "interior",
+      "GLB",
+      "installation planning"
+    ],
+    "collections": [
+      "spatial"
+    ],
+    "demos": [
+      "3d-viewer"
+    ],
+    "date": null,
+    "creators": [],
+    "creator_roles": [],
+    "rights": {
+      "status": "public-domain",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "credit": "ARC-F9 (approximate 3D model). CC0 1.0.",
+    "source_url": "https://languel.github.io/mediatheque/items/arc-f9/media.glb",
+    "archive": "Mediathèque",
+    "thumb": "items/arc-f9/thumb.webp",
+    "poster": "items/arc-f9/poster.webp",
+    "media": "items/arc-f9/media.glb",
+    "video_media": "items/arc-f9/media.glb",
+    "proxy": null,
+    "original": "items/arc-f9/original.glb",
+    "width": null,
+    "height": null,
+    "aspect_ratio": null,
+    "duration": null,
+    "fps": null,
+    "frames": null,
+    "triangles": 23644,
+    "splats": null,
+    "formula": null,
+    "math_type": null,
+    "bvh": null,
+    "bytes": 881620,
+    "url": "https://languel.github.io/mediatheque/items/arc-f9/media.glb",
+    "added": "2026-12-18"
+  },
+  {
     "id": "arcf9-1-poly",
     "type": "item",
     "title": "Architectural Coffered Vault Fragment (3D Scan GLB)",
@@ -3979,6 +4035,118 @@
     "parent_media": "items/danse-serpentine-lumiere-1897/media.webm#t=18.0,24.5",
     "url": "https://languel.github.io/mediatheque/items/danse-serpentine-lumiere-1897/clips/02.webm",
     "added": "2026-10-18"
+  },
+  {
+    "id": "dda-gallery",
+    "type": "item",
+    "title": "DDA-Gallery",
+    "kind": "model",
+    "status": "published",
+    "summary": "Approximate model of the DDA Gallery at Pratt Institute with a concrete floor.",
+    "tags": [
+      "pratt",
+      "gallery"
+    ],
+    "keywords": [
+      "Pratt Institute",
+      "architecture",
+      "interior",
+      "GLB",
+      "installation planning"
+    ],
+    "collections": [
+      "spatial"
+    ],
+    "demos": [
+      "3d-viewer"
+    ],
+    "date": null,
+    "creators": [],
+    "creator_roles": [],
+    "rights": {
+      "status": "public-domain",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "credit": "DDA-Gallery (approximate 3D model). CC0 1.0.",
+    "source_url": "https://languel.github.io/mediatheque/items/dda-gallery/media.glb",
+    "archive": "Mediathèque",
+    "thumb": "items/dda-gallery/thumb.webp",
+    "poster": "items/dda-gallery/poster.webp",
+    "media": "items/dda-gallery/media.glb",
+    "video_media": "items/dda-gallery/media.glb",
+    "proxy": null,
+    "original": "items/dda-gallery/original.glb",
+    "width": null,
+    "height": null,
+    "aspect_ratio": null,
+    "duration": null,
+    "fps": null,
+    "frames": null,
+    "triangles": 1232,
+    "splats": null,
+    "formula": null,
+    "math_type": null,
+    "bvh": null,
+    "bytes": 4281900,
+    "url": "https://languel.github.io/mediatheque/items/dda-gallery/media.glb",
+    "added": "2026-12-18"
+  },
+  {
+    "id": "dda-spatial",
+    "type": "item",
+    "title": "DDA-Spatial",
+    "kind": "model",
+    "status": "published",
+    "summary": "Approximate model of the Spatial Computing space at Pratt Institute with a concrete floor.",
+    "tags": [
+      "pratt",
+      "gallery"
+    ],
+    "keywords": [
+      "Pratt Institute",
+      "architecture",
+      "interior",
+      "GLB",
+      "installation planning"
+    ],
+    "collections": [
+      "spatial"
+    ],
+    "demos": [
+      "3d-viewer"
+    ],
+    "date": null,
+    "creators": [],
+    "creator_roles": [],
+    "rights": {
+      "status": "public-domain",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "credit": "DDA-Spatial (approximate 3D model). CC0 1.0.",
+    "source_url": "https://languel.github.io/mediatheque/items/dda-spatial/media.glb",
+    "archive": "Mediathèque",
+    "thumb": "items/dda-spatial/thumb.webp",
+    "poster": "items/dda-spatial/poster.webp",
+    "media": "items/dda-spatial/media.glb",
+    "video_media": "items/dda-spatial/media.glb",
+    "proxy": null,
+    "original": "items/dda-spatial/original.glb",
+    "width": null,
+    "height": null,
+    "aspect_ratio": null,
+    "duration": null,
+    "fps": null,
+    "frames": null,
+    "triangles": 9248,
+    "splats": null,
+    "formula": null,
+    "math_type": null,
+    "bvh": null,
+    "bytes": 7623608,
+    "url": "https://languel.github.io/mediatheque/items/dda-spatial/media.glb",
+    "added": "2026-12-18"
   },
   {
     "id": "ddagallery-empty-dark",

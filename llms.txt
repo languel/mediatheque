@@ -5,7 +5,7 @@
 > `Access-Control-Allow-Origin: *` so any browser sketch, Genereti node, p5.js
 > canvas, Three.js scene, or student assignment can stream or download by stable URL.
 
-Published inventory: 151 items (15 animation, 21 audio, 17 image, 39 model, 4 patch, 6 sdf, 7 splat, 42 video) and 18 clips.
+Published inventory: 154 items (15 animation, 21 audio, 17 image, 42 model, 4 patch, 6 sdf, 7 splat, 42 video) and 18 clips.
 
 ## 1. Machine-Readable Indexes (Never Scrape HTML)
 
@@ -42,7 +42,7 @@ All endpoints send `Access-Control-Allow-Origin: *`:
 ## 3. Controlled Vocabulary (`tags` & `demos`)
 
 ### Facets and Allowed Tags
-- **subject** (video/animation/image/model/splat/vector/sdf): `person`, `animal`, `object`, `vehicle`, `landscape`, `cityscape`, `interior`, `abstract`, `text-content`, `pattern`
+- **subject** (video/animation/image/model/splat/vector/sdf): `person`, `animal`, `object`, `vehicle`, `landscape`, `cityscape`, `pratt`, `gallery`, `interior`, `abstract`, `text-content`, `pattern`
 - **people** (video/animation/image): `single`, `pair`, `group`, `crowd`
 - **performance** (video/animation): `solo`, `body`
 - **framing** (video/animation/image/model): `fullbody`, `upper-body`, `face`, `hands`, `feet`, `closeup`, `wide`, `arms-raised`
