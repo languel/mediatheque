@@ -42,29 +42,29 @@
     "media": {
       "path": "media.glb",
       "type": "model/gltf-binary",
-      "bytes": 4281900,
-      "sha256": "6243b4a132eef3b57d5755e554b55e15fd00d4d702afaac7d370857fa8aeb885"
+      "bytes": 4259888,
+      "sha256": "fbb7905cac27dc1e2b1f29416f67ee77e8fe414bab963b86c6a6dca084cbc83e"
     },
     "original": {
       "path": "original.glb",
       "type": "model/gltf-binary",
-      "bytes": 4281900,
-      "sha256": "6243b4a132eef3b57d5755e554b55e15fd00d4d702afaac7d370857fa8aeb885",
+      "bytes": 4259888,
+      "sha256": "fbb7905cac27dc1e2b1f29416f67ee77e8fe414bab963b86c6a6dca084cbc83e",
       "kept": true
     },
     "poster": {
       "path": "poster.webp",
       "type": "image/webp",
-      "bytes": 22282,
-      "sha256": "016ba7b1091cbca376cfdf90146c558a92fada2e3c06a76b9374b81417846b67",
+      "bytes": 22242,
+      "sha256": "09518ab047e1eb0bb0e5b223193ce751bd93c10e07de8787d30ae35e4ace5fa3",
       "width": 960,
       "height": 640
     },
     "thumb": {
       "path": "thumb.webp",
       "type": "image/webp",
-      "bytes": 6526,
-      "sha256": "dbea825388a764d4d07ab4a41ece8d81ce9a3f2ad8cabea0fc08847acc219a8c",
+      "bytes": 6500,
+      "sha256": "4b8cba89e39f18da0e838329ebeb2501f16c7bc9b9553d1f109cad876d7e4fbb",
       "width": 480,
       "height": 320
     }
@@ -74,7 +74,7 @@
       "step": "obtained",
       "from": "dda-gallery.glb",
       "date": "2026-12-18",
-      "sha256": "6243b4a132eef3b57d5755e554b55e15fd00d4d702afaac7d370857fa8aeb885"
+      "sha256": "fbb7905cac27dc1e2b1f29416f67ee77e8fe414bab963b86c6a6dca084cbc83e"
     },
     {
       "step": "derived",
@@ -98,7 +98,7 @@
   ],
   "added": "2026-12-18",
   "updated": "2026-12-18",
-  "triangles": 1232,
+  "triangles": 488,
   "bbox": [
     8.07,
     3.44,
